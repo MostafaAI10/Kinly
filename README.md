@@ -1,4 +1,4 @@
-# Kinly Synthetic Dataset (MVP)
+# Kinly Dataset (MVP)
 
 Version: 1.0.0  
 Generated: 2026-12-18  
