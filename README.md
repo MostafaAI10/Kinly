@@ -16,9 +16,9 @@ Families create a care file for the person receiving care, publish care requests
 
 Three AI/ML capabilities support the platform:
 
-1. **Caregiver Matching and Ranking** — ranks eligible caregivers for a care request and provides human-readable reasons.
-2. **Care-History Handoff Summary** — turns recent care records and visit notes into a structured handoff summary.
-3. **Fee Recommendation** — estimates a low, median, and high fee range and indicates whether an offer is below, within, or above that range.
+1. **Caregiver Matching and Ranking**: ranks eligible caregivers for a care request and provides human-readable reasons.
+2. **Care-History Handoff Summary**: turns recent care records and visit notes into a structured handoff summary.
+3. **Fee Recommendation**: estimates a low, median, and high fee range and indicates whether an offer is below, within, or above that range.
 
 The project target is a complete MVP with documented datasets, preprocessing, trained and evaluated models, REST APIs, and an integrated bilingual web application.
 
