@@ -1,0 +1,67 @@
+{
+  "service": "handoff-summary",
+  "owner": "Nayra Ahmed",
+  "endpoint": "POST /api/v1/handoff/{care_file_id}",
+  "compatibility_alias": "POST /handoff/{care_file_id}",
+  "external_integration_env": "HANDOFF_SERVICE_URL",
+  "llm_gateway_env": ["LLM_API_BASE_URL", "LLM_API_KEY", "LLM_MODEL"],
+  "internal_auth_header": "X-Internal-API-Key",
+  "datasets_branch_files": [
+    "handoff/care_files.csv",
+    "handoff/visit_notes.csv",
+    "handoff/medication_records.csv",
+    "handoff/handoff_evaluations.csv"
+  ],
+  "security_invariants": [
+    "Server-side PII redaction strips names, Egyptian phone numbers, 14-digit National IDs, emails, and exact addresses BEFORE calling external services or LLMs.",
+    "Only family owner or currently authorised verified caregiver may call this endpoint; Platform Admin receives 403 Forbidden.",
+    "Every cited source_note_id is validated against retrieved window note IDs; unknown/hallucinated note IDs are rejected.",
+    "Missing sections MUST return 'not recorded' (EN) or 'غير مسجل' (AR) rather than guessing."
+  ],
+  "request_schema_example": {
+    "language": "ar",
+    "window": 10
+  },
+  "response_schema_example": {
+    "handoff_id": "770e8400-e29b-41d4-a716-446655440222",
+    "care_file_id": "880e8400-e29b-41d4-a716-446655440333",
+    "language": "ar",
+    "window": 10,
+    "current_status": [
+      {
+        "text": "[2026-12-17] أفادت الأسرة بوجود نوم متقطع ليلًا.",
+        "source_note_ids": ["DEMO-VN002"]
+      }
+    ],
+    "medication_changes": [
+      {
+        "text": "Medication-B (1 tablet, evening) — الحالة: changed",
+        "source_note_ids": ["DEMO-VN002"]
+      }
+    ],
+    "watch_items": [
+      {
+        "text": "[2026-12-17] أفادت الأسرة بوجود نوم متقطع ليلًا.",
+        "source_note_ids": ["DEMO-VN002"]
+      }
+    ],
+    "changes_since_last_visit": [
+      {
+        "text": "تغيّر الوسم المسجل من 'unchanged' إلى 'needs_follow_up' في 2026-12-17.",
+        "source_note_ids": ["DEMO-VN001", "DEMO-VN002"]
+      }
+    ],
+    "open_questions": [
+      {
+        "text": "غير مسجل",
+        "source_note_ids": []
+      }
+    ],
+    "sources": ["DEMO-VN001", "DEMO-VN002"],
+    "valid_source_reference_rate": 1.0,
+    "pii_redactions_count": 0,
+    "model_version": "handoff-extractive-grounded-v1.0.0",
+    "source_mode": "baseline_fallback",
+    "disclaimer": "ملخص دعم قرار يستند فقط إلى ملاحظات الزيارات المسجلة في كينلي. لا يُعد هذا الملخص نصيحة طبية أو تشخيصًا أو علاجًا، وهو يدعم التسليم المباشر بين مقدمي الرعاية ولا يحل محله."
+  }
+}

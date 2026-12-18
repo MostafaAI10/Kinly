@@ -1,0 +1,76 @@
+{
+  "service": "caregiver-matching",
+  "owner": "Mostafa Abdelhamed",
+  "endpoint": "POST /api/v1/match",
+  "compatibility_alias": "POST /match",
+  "external_integration_env": "MATCHING_SERVICE_URL",
+  "internal_auth_header": "X-Internal-API-Key",
+  "datasets_branch_files": [
+    "matching/caregivers.csv",
+    "matching/care_requests.csv",
+    "matching/matching_pairs.csv"
+  ],
+  "request_schema_example": {
+    "care_request_id": "550e8400-e29b-41d4-a716-446655440000",
+    "top_n": 10,
+    "language": "en",
+    "record_impressions": true
+  },
+  "backend_to_ml_service_payload_example": {
+    "care_request_id": "550e8400-e29b-41d4-a716-446655440000",
+    "top_n": 10,
+    "language": "en",
+    "request": {
+      "area": "Nasr City",
+      "governorate": "Cairo",
+      "required_skills": ["medication_reminders", "mobility_support"],
+      "requested_days": ["Mon", "Wed", "Sat"],
+      "requested_shift_type": "day",
+      "hours_per_shift": 8,
+      "max_distance_km": 15,
+      "budget_egp": 700.0,
+      "patient_language": "Arabic"
+    },
+    "candidates": [
+      {
+        "caregiver_id": "660e8400-e29b-41d4-a716-446655440111",
+        "area": "Nasr City",
+        "governorate": "Cairo",
+        "experience_years": 9,
+        "specialties": ["medication_reminders", "mobility_support"],
+        "available_days": ["Mon", "Tue", "Wed", "Sat"],
+        "available_shift_types": ["day", "flexible"],
+        "languages": ["Arabic", "English"],
+        "hourly_fee_egp": 240.0,
+        "rating": 4.85,
+        "response_rate": 0.92,
+        "past_case_count": 32
+      }
+    ]
+  },
+  "response_schema_example": {
+    "care_request_id": "550e8400-e29b-41d4-a716-446655440000",
+    "model_version": "matching-rule-baseline-v1.0.0",
+    "source_mode": "baseline_fallback",
+    "eligible_count": 1,
+    "total_verified_evaluated": 3,
+    "disclaimer": "AI/ML ranking suggestions are decision support only (trained/evaluated on synthetic MVP data). Families make the final selection.",
+    "results": [
+      {
+        "caregiver_id": "660e8400-e29b-41d4-a716-446655440111",
+        "external_ref": "DEMO-CG01",
+        "full_name": "Synthetic Nurse Amira",
+        "area": "Nasr City",
+        "hourly_fee_egp": "240.00",
+        "rating_avg": "4.85",
+        "score": 0.8921,
+        "rank": 1,
+        "reasons": [
+          "Covers 2 of 2 required skills",
+          "Available for 100% of requested days",
+          "Matches day shift schedule"
+        ]
+      }
+    ]
+  }
+}

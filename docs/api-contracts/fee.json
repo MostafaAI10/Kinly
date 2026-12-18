@@ -1,0 +1,42 @@
+{
+  "service": "fee-recommendation",
+  "owner": "Omar Nasr",
+  "endpoint": "POST /api/v1/price",
+  "compatibility_alias": "POST /price",
+  "external_integration_env": "FEE_SERVICE_URL",
+  "internal_auth_header": "X-Internal-API-Key",
+  "datasets_branch_files": [
+    "fee_recommendation/fee_requests.csv",
+    "fee_recommendation/area_pricing.csv",
+    "fee_recommendation/caregiver_pricing_history.csv"
+  ],
+  "request_schema_example": {
+    "care_request_id": "550e8400-e29b-41d4-a716-446655440000",
+    "offer_rate_egp": 650,
+    "language": "en"
+  },
+  "response_schema_example": {
+    "low": 556.16,
+    "median": 632.0,
+    "high": 720.48,
+    "currency": "EGP",
+    "signal": "within",
+    "compared_amount_egp": 650.0,
+    "area_median_baseline_egp": 420.0,
+    "drivers": [
+      {
+        "factor": "hours_per_shift",
+        "impact_egp": 304.0,
+        "description": "8h base shift duration"
+      },
+      {
+        "factor": "care_complexity",
+        "impact_egp": 112.0,
+        "description": "Care complexity level: medium"
+      }
+    ],
+    "model_version": "fee-baseline-v1.0.0",
+    "source_mode": "baseline_fallback",
+    "disclaimer": "Synthetic MVP guidance range in EGP, not a binding price. Final rates are agreed directly between the family and caregiver."
+  }
+}

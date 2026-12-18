@@ -1,0 +1,17 @@
+.git
+.gitignore
+.env
+.env.*
+**/.venv
+**/venv
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/.ruff_cache
+**/.coverage
+**/htmlcov
+*.pdf
+*.log
+pgdata
+minio_data
+redis_data
