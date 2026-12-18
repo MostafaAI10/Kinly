@@ -1,7 +1,5 @@
 # Kinly Dataset (MVP)
-
-Version: 1.0.0  
-Generated: 2026-12-18  
+  
 Seed: 20261218  
 Scope: Synthetic-only data for the Kinly ML Graduation Project.
 
