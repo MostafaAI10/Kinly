@@ -1,6 +1,6 @@
 # Kinly - Trusted Home Care, Continuous Care Records
 
-> An ML-powered home-care platform that connects families with verified caregivers and helps maintain continuity of care through shared, permission-controlled records.
+> An AI-powered home-care platform that connects families with verified caregivers and helps maintain continuity of care through shared, permission-controlled records.
 
 **Project:** ML Graduation Project  
 **Institution:** Elsewedy University of Technology  
@@ -301,7 +301,55 @@ These are integration examples, not a substitute for the final OpenAPI specifica
 
 ## 6. Data & Model Artifact Standards
 
+### Dataset ownership and location
+
+All team-owned synthetic datasets are maintained in a dedicated Git branch named **`Datasets`**. Each AI/ML owner should use the CSV files listed below as the starting dataset for their feature. The folder names and filenames are case-sensitive and should remain consistent so that preprocessing scripts and integrations can reference them reliably.
+
+| Owner | AI/ML feature | Dataset directory in the `Datasets` branch | CSV files to use |
+|---|---|---|---|
+| **Mostafa Abdelhamed** | Caregiver Matching and Ranking | `matching/` | `caregivers.csv`, `care_requests.csv`, `matching_pairs.csv` |
+| **Nayra Ahmed** | Care-History Handoff Summary | `handoff/` | `care_files.csv`, `visit_notes.csv`, `medication_records.csv`, `handoff_evaluations.csv` |
+| **Omar Nasr** | Fee Recommendation | `fee_recommendation/` | `fee_requests.csv`, `area_pricing.csv`, `caregiver_pricing_history.csv` |
+
+**Where to find the files**
+
+After switching to the **`Datasets`** branch, open the relevant directory:
+
+```text
+Datasets branch
+├── matching/
+│   ├── caregivers.csv
+│   ├── care_requests.csv
+│   └── matching_pairs.csv
+│
+├── handoff/
+│   ├── care_files.csv
+│   ├── visit_notes.csv
+│   ├── medication_records.csv
+│   └── handoff_evaluations.csv
+│
+└── fee_recommendation/
+    ├── fee_requests.csv
+    ├── area_pricing.csv
+    └── caregiver_pricing_history.csv
+```
+
+**Dataset usage notes**
+
+- **Mostafa:** Use `matching_pairs.csv` as the main candidate-pair table for ranking experiments. Join it to `care_requests.csv` using `request_id` and to `caregivers.csv` using `caregiver_id`. Apply the hard eligibility filters before ranking. Keep all candidate pairs belonging to the same request in the same data split.
+- **Nayra:** Use `care_files.csv` as the care-file context, `visit_notes.csv` as the source of visit history, and `medication_records.csv` for the recorded medication context. Use `handoff_evaluations.csv` as a synthetic evaluation reference only; its rubric values are not expert-reviewed annotations. Preserve and validate source note IDs in generated summaries.
+- **Omar:** Use `fee_requests.csv` as the primary model dataset and prediction target source. Use `area_pricing.csv` for the synthetic area-median baseline and `caregiver_pricing_history.csv` for additional pricing context. All fee values are synthetic EGP estimates, not verified market prices.
+- **Momen Ayman and Steven Wael:** Use the same branch when synthetic seed data is needed for database setup, API integration, and end-to-end testing. They do not need to duplicate the AI/ML owners' datasets in separate folders.
+
+**Collaboration rules**
+
+- Treat the `Datasets` branch as the shared source of truth for the released dataset version.
+- Do not silently rename columns, IDs, or files. Discuss schema changes with the relevant feature owner and update `metadata/schema_dictionary.json`.
+- Keep generated data synthetic. Never add real patient, caregiver, identity, or private pricing records to this branch.
+- Record any dataset changes, generation seed, and version updates in the dataset documentation. Each feature owner should pin the dataset version used for experiments and report results against that version.
+
 - Use synthetic data for development, training, and demonstrations. Do not use real patient information.
+- The shared AI/ML CSV datasets are stored in the dedicated Git branch named `Datasets`; see the dataset ownership table above for each owner's exact files and paths.
 - Keep a reproducible data-generation process with a fixed random seed and a data card documenting assumptions.
 - Clean and validate generated records; standardise area, skill, and condition representations.
 - Normalise Arabic text (including diacritics and letter variants) and handle mixed Arabic/English notes.
