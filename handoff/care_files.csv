@@ -1,0 +1,251 @@
+care_file_id,patient_pseudonym,age_band,condition_categories,mobility_level,preferred_language,area,governorate,consent_flag,care_complexity,synthetic_profile
+HCF0001,PAT-0001,80-89,diabetes_monitoring;hypertension_monitoring;memory_support_need,needs_some_support,Arabic,Nasr City,Cairo,1,medium,1
+HCF0002,PAT-0002,70-79,limited_independence;memory_support_need,independent,Arabic,Alexandria East,Alexandria,1,high,1
+HCF0003,PAT-0003,90+,diabetes_monitoring;memory_support_need;postoperative_recovery,needs_substantial_support,Arabic,Suez,Suez,1,low,1
+HCF0004,PAT-0004,80-89,diabetes_monitoring;postoperative_recovery,needs_some_support,Arabic;English,Faiyum,Faiyum,1,medium,1
+HCF0005,PAT-0005,60-69,diabetes_monitoring;mobility_limitation,independent,Arabic,Faisal,Giza,1,medium,1
+HCF0006,PAT-0006,90+,frailty_support,needs_substantial_support,Arabic,Helwan,Cairo,1,medium,1
+HCF0007,PAT-0007,80-89,diabetes_monitoring,needs_substantial_support,Arabic,Minya,Minya,1,low,1
+HCF0008,PAT-0008,80-89,frailty_support,independent,Arabic,Faiyum,Faiyum,1,medium,1
+HCF0009,PAT-0009,70-79,limited_independence;memory_support_need;multiple_medications,needs_substantial_support,Arabic,Helwan,Cairo,1,low,1
+HCF0010,PAT-0010,70-79,hypertension_monitoring;memory_support_need;postoperative_recovery,needs_substantial_support,Arabic,Zamalek,Cairo,1,high,1
+HCF0011,PAT-0011,80-89,mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic,Mansoura,Dakahlia,1,high,1
+HCF0012,PAT-0012,60-69,limited_independence;postoperative_recovery,needs_some_support,Arabic,Alexandria East,Alexandria,1,high,1
+HCF0013,PAT-0013,80-89,diabetes_monitoring;limited_independence;memory_support_need,needs_some_support,Arabic,6th of October,Giza,1,medium,1
+HCF0014,PAT-0014,90+,hypertension_monitoring;memory_support_need,independent,English,10th of Ramadan,Sharqia,1,medium,1
+HCF0015,PAT-0015,70-79,frailty_support;memory_support_need,needs_substantial_support,Arabic,Shubra,Cairo,1,medium,1
+HCF0016,PAT-0016,90+,diabetes_monitoring,independent,Arabic,Minya,Minya,1,low,1
+HCF0017,PAT-0017,60-69,memory_support_need,independent,Arabic,Zagazig,Sharqia,1,medium,1
+HCF0018,PAT-0018,60-69,diabetes_monitoring;mobility_limitation;multiple_medications,independent,Arabic,Heliopolis,Cairo,1,low,1
+HCF0019,PAT-0019,90+,memory_support_need;multiple_medications,needs_substantial_support,Arabic,Ain Shams,Cairo,1,medium,1
+HCF0020,PAT-0020,70-79,memory_support_need;multiple_medications,needs_substantial_support,Arabic,Tanta,Gharbia,1,medium,1
+HCF0021,PAT-0021,80-89,diabetes_monitoring;limited_independence;multiple_medications,needs_some_support,Arabic,Dokki,Giza,1,medium,1
+HCF0022,PAT-0022,80-89,hypertension_monitoring;memory_support_need,needs_substantial_support,Arabic;English,Sheikh Zayed,Giza,1,high,1
+HCF0023,PAT-0023,60-69,frailty_support,needs_some_support,Arabic,Zamalek,Cairo,1,medium,1
+HCF0024,PAT-0024,90+,frailty_support;hypertension_monitoring;multiple_medications,needs_substantial_support,Arabic,Faiyum,Faiyum,1,high,1
+HCF0025,PAT-0025,80-89,diabetes_monitoring;postoperative_recovery,needs_substantial_support,Arabic,Heliopolis,Cairo,1,high,1
+HCF0026,PAT-0026,80-89,limited_independence,needs_substantial_support,Arabic,New Cairo,Cairo,1,medium,1
+HCF0027,PAT-0027,70-79,hypertension_monitoring;mobility_limitation;postoperative_recovery,independent,Arabic,Beni Suef,Beni Suef,1,low,1
+HCF0028,PAT-0028,80-89,diabetes_monitoring;limited_independence;postoperative_recovery,needs_substantial_support,Arabic,Haram,Giza,1,high,1
+HCF0029,PAT-0029,70-79,frailty_support,independent,English,New Cairo,Cairo,1,medium,1
+HCF0030,PAT-0030,90+,diabetes_monitoring;mobility_limitation,needs_some_support,Arabic,Faisal,Giza,1,high,1
+HCF0031,PAT-0031,60-69,frailty_support;mobility_limitation,independent,Arabic,Helwan,Cairo,1,medium,1
+HCF0032,PAT-0032,60-69,frailty_support,needs_substantial_support,Arabic,10th of Ramadan,Sharqia,1,medium,1
+HCF0033,PAT-0033,80-89,diabetes_monitoring;frailty_support;hypertension_monitoring,independent,Arabic,Faisal,Giza,1,high,1
+HCF0034,PAT-0034,80-89,frailty_support;limited_independence;memory_support_need,needs_substantial_support,Arabic,Helwan,Cairo,1,high,1
+HCF0035,PAT-0035,80-89,hypertension_monitoring,independent,Arabic;English,Zagazig,Sharqia,1,medium,1
+HCF0036,PAT-0036,70-79,hypertension_monitoring;multiple_medications,needs_some_support,Arabic,Tanta,Gharbia,1,high,1
+HCF0037,PAT-0037,80-89,hypertension_monitoring,needs_some_support,Arabic,Minya,Minya,1,high,1
+HCF0038,PAT-0038,90+,limited_independence;mobility_limitation,needs_substantial_support,Arabic,Sheikh Zayed,Giza,1,high,1
+HCF0039,PAT-0039,80-89,memory_support_need;multiple_medications,needs_substantial_support,English,Alexandria East,Alexandria,1,medium,1
+HCF0040,PAT-0040,80-89,memory_support_need;multiple_medications,independent,Arabic,New Cairo,Cairo,1,medium,1
+HCF0041,PAT-0041,60-69,hypertension_monitoring;limited_independence;mobility_limitation,independent,English,Zamalek,Cairo,1,low,1
+HCF0042,PAT-0042,60-69,limited_independence,needs_some_support,Arabic,Suez,Suez,1,medium,1
+HCF0043,PAT-0043,80-89,diabetes_monitoring;hypertension_monitoring;mobility_limitation,needs_some_support,Arabic,Sheikh Zayed,Giza,1,medium,1
+HCF0044,PAT-0044,90+,diabetes_monitoring,needs_substantial_support,Arabic,Zagazig,Sharqia,1,medium,1
+HCF0045,PAT-0045,80-89,hypertension_monitoring,needs_some_support,Arabic;English,Haram,Giza,1,low,1
+HCF0046,PAT-0046,70-79,frailty_support;hypertension_monitoring;memory_support_need,independent,Arabic,Suez,Suez,1,medium,1
+HCF0047,PAT-0047,70-79,limited_independence;postoperative_recovery,independent,Arabic;English,Ismailia,Ismailia,1,low,1
+HCF0048,PAT-0048,80-89,diabetes_monitoring;memory_support_need;postoperative_recovery,needs_some_support,Arabic;English,New Cairo,Cairo,1,medium,1
+HCF0049,PAT-0049,60-69,limited_independence;mobility_limitation,needs_substantial_support,Arabic,Tanta,Gharbia,1,medium,1
+HCF0050,PAT-0050,60-69,memory_support_need,needs_some_support,Arabic,New Cairo,Cairo,1,low,1
+HCF0051,PAT-0051,60-69,frailty_support;memory_support_need;multiple_medications,independent,Arabic,Maadi,Cairo,1,medium,1
+HCF0052,PAT-0052,60-69,multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Mansoura,Dakahlia,1,medium,1
+HCF0053,PAT-0053,90+,limited_independence,needs_substantial_support,Arabic,Maadi,Cairo,1,high,1
+HCF0054,PAT-0054,70-79,memory_support_need,needs_some_support,Arabic,Tanta,Gharbia,1,medium,1
+HCF0055,PAT-0055,70-79,diabetes_monitoring;memory_support_need;multiple_medications,independent,Arabic;English,Tanta,Gharbia,1,high,1
+HCF0056,PAT-0056,70-79,hypertension_monitoring,needs_substantial_support,Arabic,Minya,Minya,1,medium,1
+HCF0057,PAT-0057,70-79,frailty_support;hypertension_monitoring;limited_independence,independent,Arabic,Faisal,Giza,1,medium,1
+HCF0058,PAT-0058,70-79,hypertension_monitoring;limited_independence;multiple_medications,needs_substantial_support,Arabic,Beni Suef,Beni Suef,1,low,1
+HCF0059,PAT-0059,70-79,frailty_support;memory_support_need,needs_substantial_support,Arabic,Mohandessin,Giza,1,low,1
+HCF0060,PAT-0060,70-79,diabetes_monitoring;limited_independence;mobility_limitation,needs_some_support,Arabic,Shubra,Cairo,1,high,1
+HCF0061,PAT-0061,90+,hypertension_monitoring;limited_independence;memory_support_need,independent,Arabic,Suez,Suez,1,medium,1
+HCF0062,PAT-0062,80-89,hypertension_monitoring;mobility_limitation;multiple_medications,needs_some_support,Arabic,Haram,Giza,1,low,1
+HCF0063,PAT-0063,80-89,frailty_support;memory_support_need,independent,English,New Cairo,Cairo,1,medium,1
+HCF0064,PAT-0064,70-79,hypertension_monitoring;multiple_medications;postoperative_recovery,needs_some_support,Arabic,Nasr City,Cairo,1,medium,1
+HCF0065,PAT-0065,70-79,hypertension_monitoring;memory_support_need;postoperative_recovery,independent,Arabic,New Cairo,Cairo,1,high,1
+HCF0066,PAT-0066,80-89,frailty_support;limited_independence;memory_support_need,needs_substantial_support,Arabic,Shubra,Cairo,1,low,1
+HCF0067,PAT-0067,60-69,mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Mansoura,Dakahlia,1,low,1
+HCF0068,PAT-0068,80-89,frailty_support;hypertension_monitoring;memory_support_need,needs_some_support,Arabic;English,Alexandria East,Alexandria,1,low,1
+HCF0069,PAT-0069,80-89,memory_support_need,needs_some_support,Arabic,Beni Suef,Beni Suef,1,medium,1
+HCF0070,PAT-0070,80-89,hypertension_monitoring,needs_substantial_support,Arabic,Minya,Minya,1,medium,1
+HCF0071,PAT-0071,60-69,multiple_medications,needs_substantial_support,English,Minya,Minya,1,low,1
+HCF0072,PAT-0072,70-79,diabetes_monitoring;hypertension_monitoring,needs_some_support,Arabic,Dokki,Giza,1,low,1
+HCF0073,PAT-0073,90+,frailty_support;limited_independence;multiple_medications,needs_substantial_support,Arabic,Zagazig,Sharqia,1,medium,1
+HCF0074,PAT-0074,70-79,limited_independence;memory_support_need;postoperative_recovery,independent,Arabic,Mohandessin,Giza,1,high,1
+HCF0075,PAT-0075,70-79,hypertension_monitoring;memory_support_need;multiple_medications,independent,Arabic,Shubra,Cairo,1,medium,1
+HCF0076,PAT-0076,60-69,frailty_support,independent,Arabic,Dokki,Giza,1,low,1
+HCF0077,PAT-0077,60-69,multiple_medications,independent,Arabic,Beni Suef,Beni Suef,1,medium,1
+HCF0078,PAT-0078,60-69,diabetes_monitoring;memory_support_need;mobility_limitation,needs_substantial_support,Arabic,Helwan,Cairo,1,medium,1
+HCF0079,PAT-0079,60-69,limited_independence;multiple_medications,needs_some_support,Arabic,Ismailia,Ismailia,1,medium,1
+HCF0080,PAT-0080,80-89,hypertension_monitoring;mobility_limitation;multiple_medications,independent,Arabic;English,Faisal,Giza,1,medium,1
+HCF0081,PAT-0081,60-69,frailty_support;hypertension_monitoring;mobility_limitation,needs_substantial_support,Arabic;English,Alexandria East,Alexandria,1,high,1
+HCF0082,PAT-0082,70-79,frailty_support;multiple_medications,needs_substantial_support,Arabic;English,Faisal,Giza,1,medium,1
+HCF0083,PAT-0083,80-89,hypertension_monitoring,needs_substantial_support,Arabic,Mohandessin,Giza,1,medium,1
+HCF0084,PAT-0084,90+,frailty_support;hypertension_monitoring;memory_support_need,needs_some_support,Arabic,Alexandria East,Alexandria,1,high,1
+HCF0085,PAT-0085,90+,hypertension_monitoring;limited_independence;mobility_limitation,independent,Arabic,Zamalek,Cairo,1,low,1
+HCF0086,PAT-0086,70-79,frailty_support;multiple_medications;postoperative_recovery,needs_some_support,Arabic,Shubra,Cairo,1,medium,1
+HCF0087,PAT-0087,80-89,diabetes_monitoring,needs_some_support,Arabic;English,Maadi,Cairo,1,high,1
+HCF0088,PAT-0088,80-89,hypertension_monitoring,independent,Arabic,Helwan,Cairo,1,high,1
+HCF0089,PAT-0089,90+,memory_support_need,independent,Arabic,Dokki,Giza,1,high,1
+HCF0090,PAT-0090,70-79,limited_independence;mobility_limitation,needs_substantial_support,Arabic,Sheikh Zayed,Giza,1,high,1
+HCF0091,PAT-0091,90+,hypertension_monitoring;mobility_limitation,independent,English,Mohandessin,Giza,1,medium,1
+HCF0092,PAT-0092,70-79,diabetes_monitoring;frailty_support,needs_substantial_support,Arabic,Sheikh Zayed,Giza,1,medium,1
+HCF0093,PAT-0093,90+,frailty_support;hypertension_monitoring;multiple_medications,needs_substantial_support,Arabic,Alexandria East,Alexandria,1,medium,1
+HCF0094,PAT-0094,80-89,postoperative_recovery,independent,Arabic,Tanta,Gharbia,1,low,1
+HCF0095,PAT-0095,80-89,hypertension_monitoring;memory_support_need,independent,Arabic,Zamalek,Cairo,1,low,1
+HCF0096,PAT-0096,60-69,hypertension_monitoring;memory_support_need,needs_substantial_support,Arabic,Haram,Giza,1,medium,1
+HCF0097,PAT-0097,80-89,diabetes_monitoring;frailty_support,independent,Arabic,Beni Suef,Beni Suef,1,high,1
+HCF0098,PAT-0098,60-69,limited_independence;mobility_limitation,needs_substantial_support,Arabic,New Cairo,Cairo,1,high,1
+HCF0099,PAT-0099,70-79,limited_independence,needs_some_support,Arabic,Zagazig,Sharqia,1,high,1
+HCF0100,PAT-0100,80-89,frailty_support;multiple_medications,needs_some_support,Arabic,Mansoura,Dakahlia,1,medium,1
+HCF0101,PAT-0101,80-89,diabetes_monitoring,needs_substantial_support,Arabic,Minya,Minya,1,medium,1
+HCF0102,PAT-0102,70-79,multiple_medications,independent,Arabic,Faisal,Giza,1,low,1
+HCF0103,PAT-0103,80-89,hypertension_monitoring;memory_support_need,independent,Arabic,Mansoura,Dakahlia,1,low,1
+HCF0104,PAT-0104,60-69,hypertension_monitoring;postoperative_recovery,needs_substantial_support,Arabic,Mansoura,Dakahlia,1,medium,1
+HCF0105,PAT-0105,80-89,hypertension_monitoring,needs_substantial_support,Arabic,Beni Suef,Beni Suef,1,medium,1
+HCF0106,PAT-0106,70-79,diabetes_monitoring;memory_support_need,independent,Arabic,Alexandria West,Alexandria,1,medium,1
+HCF0107,PAT-0107,70-79,limited_independence;mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Ismailia,Ismailia,1,medium,1
+HCF0108,PAT-0108,90+,mobility_limitation,needs_some_support,Arabic,Haram,Giza,1,medium,1
+HCF0109,PAT-0109,80-89,mobility_limitation,needs_substantial_support,Arabic,Faiyum,Faiyum,1,medium,1
+HCF0110,PAT-0110,90+,diabetes_monitoring;frailty_support;limited_independence,needs_substantial_support,Arabic,New Cairo,Cairo,1,medium,1
+HCF0111,PAT-0111,60-69,diabetes_monitoring,needs_some_support,Arabic,Heliopolis,Cairo,1,medium,1
+HCF0112,PAT-0112,80-89,diabetes_monitoring;frailty_support,needs_substantial_support,Arabic,Zagazig,Sharqia,1,medium,1
+HCF0113,PAT-0113,80-89,frailty_support;memory_support_need;postoperative_recovery,needs_substantial_support,Arabic,Maadi,Cairo,1,high,1
+HCF0114,PAT-0114,70-79,hypertension_monitoring;limited_independence;multiple_medications,needs_substantial_support,Arabic,Heliopolis,Cairo,1,low,1
+HCF0115,PAT-0115,70-79,frailty_support;postoperative_recovery,needs_some_support,Arabic,Tanta,Gharbia,1,low,1
+HCF0116,PAT-0116,80-89,postoperative_recovery,needs_some_support,English,Zagazig,Sharqia,1,medium,1
+HCF0117,PAT-0117,70-79,limited_independence;mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic,Shubra,Cairo,1,high,1
+HCF0118,PAT-0118,70-79,frailty_support,independent,Arabic,Mansoura,Dakahlia,1,high,1
+HCF0119,PAT-0119,70-79,limited_independence;mobility_limitation,independent,Arabic,Ain Shams,Cairo,1,low,1
+HCF0120,PAT-0120,90+,memory_support_need;multiple_medications,independent,Arabic,Ain Shams,Cairo,1,high,1
+HCF0121,PAT-0121,80-89,diabetes_monitoring;memory_support_need,needs_some_support,Arabic,Ain Shams,Cairo,1,low,1
+HCF0122,PAT-0122,70-79,diabetes_monitoring,needs_substantial_support,Arabic,Ismailia,Ismailia,1,medium,1
+HCF0123,PAT-0123,70-79,frailty_support;hypertension_monitoring;limited_independence,needs_substantial_support,Arabic,Tanta,Gharbia,1,medium,1
+HCF0124,PAT-0124,90+,diabetes_monitoring;limited_independence;memory_support_need,needs_substantial_support,Arabic,Alexandria West,Alexandria,1,low,1
+HCF0125,PAT-0125,60-69,frailty_support;hypertension_monitoring;memory_support_need,independent,Arabic,Maadi,Cairo,1,medium,1
+HCF0126,PAT-0126,80-89,hypertension_monitoring;limited_independence,needs_some_support,Arabic,Dokki,Giza,1,high,1
+HCF0127,PAT-0127,80-89,hypertension_monitoring,needs_substantial_support,Arabic,10th of Ramadan,Sharqia,1,medium,1
+HCF0128,PAT-0128,60-69,multiple_medications,independent,Arabic,Faisal,Giza,1,medium,1
+HCF0129,PAT-0129,80-89,diabetes_monitoring,needs_substantial_support,Arabic,Sheikh Zayed,Giza,1,low,1
+HCF0130,PAT-0130,70-79,frailty_support;mobility_limitation,independent,Arabic,Faisal,Giza,1,low,1
+HCF0131,PAT-0131,70-79,diabetes_monitoring;limited_independence;memory_support_need,needs_substantial_support,Arabic,Zagazig,Sharqia,1,medium,1
+HCF0132,PAT-0132,80-89,mobility_limitation,needs_substantial_support,Arabic,6th of October,Giza,1,low,1
+HCF0133,PAT-0133,60-69,frailty_support;memory_support_need,needs_substantial_support,Arabic,Zamalek,Cairo,1,medium,1
+HCF0134,PAT-0134,90+,memory_support_need;multiple_medications;postoperative_recovery,independent,Arabic,6th of October,Giza,1,medium,1
+HCF0135,PAT-0135,80-89,memory_support_need;multiple_medications,needs_substantial_support,Arabic,Ismailia,Ismailia,1,medium,1
+HCF0136,PAT-0136,70-79,hypertension_monitoring,independent,Arabic,Ismailia,Ismailia,1,medium,1
+HCF0137,PAT-0137,80-89,frailty_support;mobility_limitation;multiple_medications,needs_substantial_support,Arabic,Mansoura,Dakahlia,1,medium,1
+HCF0138,PAT-0138,70-79,hypertension_monitoring;memory_support_need;mobility_limitation,needs_some_support,English,Zagazig,Sharqia,1,medium,1
+HCF0139,PAT-0139,70-79,diabetes_monitoring;limited_independence;postoperative_recovery,needs_substantial_support,Arabic,Heliopolis,Cairo,1,low,1
+HCF0140,PAT-0140,70-79,frailty_support;mobility_limitation,needs_some_support,Arabic,Helwan,Cairo,1,medium,1
+HCF0141,PAT-0141,70-79,hypertension_monitoring;limited_independence;memory_support_need,independent,Arabic,Ismailia,Ismailia,1,medium,1
+HCF0142,PAT-0142,70-79,hypertension_monitoring;memory_support_need;postoperative_recovery,needs_substantial_support,Arabic,Helwan,Cairo,1,low,1
+HCF0143,PAT-0143,60-69,diabetes_monitoring;limited_independence;memory_support_need,needs_some_support,Arabic,Mohandessin,Giza,1,medium,1
+HCF0144,PAT-0144,90+,diabetes_monitoring;hypertension_monitoring;mobility_limitation,needs_some_support,Arabic,10th of Ramadan,Sharqia,1,high,1
+HCF0145,PAT-0145,70-79,memory_support_need;postoperative_recovery,needs_substantial_support,Arabic,Tanta,Gharbia,1,high,1
+HCF0146,PAT-0146,80-89,diabetes_monitoring;hypertension_monitoring,needs_some_support,Arabic;English,Zagazig,Sharqia,1,low,1
+HCF0147,PAT-0147,70-79,mobility_limitation,independent,Arabic;English,Alexandria West,Alexandria,1,high,1
+HCF0148,PAT-0148,70-79,frailty_support;hypertension_monitoring;multiple_medications,needs_substantial_support,English,Faisal,Giza,1,low,1
+HCF0149,PAT-0149,60-69,diabetes_monitoring;frailty_support;limited_independence,needs_substantial_support,English,Mohandessin,Giza,1,medium,1
+HCF0150,PAT-0150,70-79,diabetes_monitoring;multiple_medications,needs_substantial_support,English,New Cairo,Cairo,1,low,1
+HCF0151,PAT-0151,70-79,frailty_support;multiple_medications,independent,Arabic,Heliopolis,Cairo,1,low,1
+HCF0152,PAT-0152,60-69,memory_support_need;multiple_medications,independent,Arabic;English,Tanta,Gharbia,1,medium,1
+HCF0153,PAT-0153,70-79,limited_independence;mobility_limitation;multiple_medications,needs_some_support,Arabic,New Cairo,Cairo,1,high,1
+HCF0154,PAT-0154,80-89,hypertension_monitoring,needs_some_support,Arabic,Tanta,Gharbia,1,high,1
+HCF0155,PAT-0155,70-79,hypertension_monitoring;memory_support_need;multiple_medications,independent,Arabic,Mohandessin,Giza,1,high,1
+HCF0156,PAT-0156,80-89,diabetes_monitoring,independent,Arabic,Sheikh Zayed,Giza,1,low,1
+HCF0157,PAT-0157,80-89,multiple_medications;postoperative_recovery,needs_some_support,Arabic,Ismailia,Ismailia,1,medium,1
+HCF0158,PAT-0158,80-89,memory_support_need,needs_some_support,Arabic,Ismailia,Ismailia,1,medium,1
+HCF0159,PAT-0159,80-89,diabetes_monitoring;hypertension_monitoring;limited_independence,needs_some_support,Arabic;English,New Cairo,Cairo,1,low,1
+HCF0160,PAT-0160,70-79,hypertension_monitoring;postoperative_recovery,independent,English,Zagazig,Sharqia,1,medium,1
+HCF0161,PAT-0161,60-69,diabetes_monitoring;frailty_support,needs_some_support,Arabic,Haram,Giza,1,medium,1
+HCF0162,PAT-0162,70-79,frailty_support;mobility_limitation,independent,English,Shubra,Cairo,1,medium,1
+HCF0163,PAT-0163,70-79,limited_independence,needs_substantial_support,Arabic;English,Shubra,Cairo,1,medium,1
+HCF0164,PAT-0164,80-89,frailty_support,needs_some_support,Arabic,Sheikh Zayed,Giza,1,low,1
+HCF0165,PAT-0165,80-89,mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Faiyum,Faiyum,1,medium,1
+HCF0166,PAT-0166,80-89,postoperative_recovery,independent,Arabic,Suez,Suez,1,low,1
+HCF0167,PAT-0167,80-89,memory_support_need,independent,Arabic,Ismailia,Ismailia,1,high,1
+HCF0168,PAT-0168,60-69,frailty_support;hypertension_monitoring,needs_substantial_support,Arabic,Shubra,Cairo,1,low,1
+HCF0169,PAT-0169,80-89,frailty_support;hypertension_monitoring,needs_some_support,Arabic,Tanta,Gharbia,1,medium,1
+HCF0170,PAT-0170,90+,frailty_support,needs_substantial_support,Arabic,Helwan,Cairo,1,medium,1
+HCF0171,PAT-0171,80-89,diabetes_monitoring;multiple_medications;postoperative_recovery,needs_some_support,Arabic,Alexandria East,Alexandria,1,medium,1
+HCF0172,PAT-0172,70-79,multiple_medications,independent,Arabic,Heliopolis,Cairo,1,medium,1
+HCF0173,PAT-0173,90+,frailty_support;limited_independence;mobility_limitation,needs_some_support,Arabic,Minya,Minya,1,low,1
+HCF0174,PAT-0174,90+,frailty_support;mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Beni Suef,Beni Suef,1,medium,1
+HCF0175,PAT-0175,80-89,diabetes_monitoring;frailty_support,needs_substantial_support,Arabic,Faisal,Giza,1,medium,1
+HCF0176,PAT-0176,80-89,memory_support_need,needs_some_support,Arabic,Mohandessin,Giza,1,medium,1
+HCF0177,PAT-0177,90+,memory_support_need,needs_some_support,Arabic,Minya,Minya,1,medium,1
+HCF0178,PAT-0178,60-69,mobility_limitation,independent,Arabic,10th of Ramadan,Sharqia,1,medium,1
+HCF0179,PAT-0179,60-69,hypertension_monitoring;limited_independence;memory_support_need,needs_some_support,Arabic,Mohandessin,Giza,1,low,1
+HCF0180,PAT-0180,70-79,frailty_support;hypertension_monitoring,needs_some_support,Arabic,Suez,Suez,1,medium,1
+HCF0181,PAT-0181,80-89,mobility_limitation;multiple_medications,needs_substantial_support,Arabic,Faisal,Giza,1,medium,1
+HCF0182,PAT-0182,60-69,diabetes_monitoring;postoperative_recovery,independent,Arabic,Ismailia,Ismailia,1,medium,1
+HCF0183,PAT-0183,70-79,memory_support_need;postoperative_recovery,needs_some_support,Arabic,Dokki,Giza,1,high,1
+HCF0184,PAT-0184,80-89,diabetes_monitoring;mobility_limitation,needs_some_support,Arabic,New Cairo,Cairo,1,medium,1
+HCF0185,PAT-0185,70-79,limited_independence;mobility_limitation;multiple_medications,needs_some_support,Arabic,6th of October,Giza,1,low,1
+HCF0186,PAT-0186,60-69,diabetes_monitoring;limited_independence,needs_some_support,Arabic,10th of Ramadan,Sharqia,1,high,1
+HCF0187,PAT-0187,70-79,mobility_limitation,needs_some_support,Arabic,Helwan,Cairo,1,high,1
+HCF0188,PAT-0188,80-89,memory_support_need;mobility_limitation,needs_substantial_support,Arabic,Sheikh Zayed,Giza,1,high,1
+HCF0189,PAT-0189,70-79,limited_independence;postoperative_recovery,needs_substantial_support,Arabic,Maadi,Cairo,1,high,1
+HCF0190,PAT-0190,90+,diabetes_monitoring;limited_independence,independent,Arabic,Faisal,Giza,1,high,1
+HCF0191,PAT-0191,80-89,mobility_limitation,needs_some_support,Arabic,Alexandria West,Alexandria,1,high,1
+HCF0192,PAT-0192,70-79,hypertension_monitoring;memory_support_need;multiple_medications,needs_substantial_support,English,Alexandria East,Alexandria,1,medium,1
+HCF0193,PAT-0193,60-69,diabetes_monitoring;mobility_limitation;multiple_medications,independent,English,Dokki,Giza,1,high,1
+HCF0194,PAT-0194,80-89,limited_independence;postoperative_recovery,needs_substantial_support,Arabic,Suez,Suez,1,medium,1
+HCF0195,PAT-0195,70-79,diabetes_monitoring;mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic;English,Zagazig,Sharqia,1,medium,1
+HCF0196,PAT-0196,80-89,diabetes_monitoring;frailty_support;limited_independence,needs_some_support,Arabic,New Cairo,Cairo,1,medium,1
+HCF0197,PAT-0197,90+,hypertension_monitoring,needs_substantial_support,Arabic;English,Shubra,Cairo,1,medium,1
+HCF0198,PAT-0198,90+,limited_independence;mobility_limitation,needs_some_support,Arabic;English,Dokki,Giza,1,high,1
+HCF0199,PAT-0199,80-89,memory_support_need,independent,English,Zamalek,Cairo,1,medium,1
+HCF0200,PAT-0200,70-79,mobility_limitation,independent,Arabic,Alexandria West,Alexandria,1,low,1
+HCF0201,PAT-0201,70-79,limited_independence;mobility_limitation;postoperative_recovery,needs_some_support,Arabic;English,Zamalek,Cairo,1,low,1
+HCF0202,PAT-0202,70-79,limited_independence;multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Heliopolis,Cairo,1,medium,1
+HCF0203,PAT-0203,60-69,limited_independence;memory_support_need;multiple_medications,needs_substantial_support,Arabic,Beni Suef,Beni Suef,1,medium,1
+HCF0204,PAT-0204,70-79,hypertension_monitoring;limited_independence,needs_substantial_support,Arabic,Heliopolis,Cairo,1,medium,1
+HCF0205,PAT-0205,60-69,hypertension_monitoring;postoperative_recovery,independent,Arabic;English,Sheikh Zayed,Giza,1,medium,1
+HCF0206,PAT-0206,90+,limited_independence,needs_substantial_support,Arabic,Ain Shams,Cairo,1,low,1
+HCF0207,PAT-0207,90+,hypertension_monitoring;memory_support_need;postoperative_recovery,needs_some_support,Arabic,Haram,Giza,1,low,1
+HCF0208,PAT-0208,80-89,frailty_support,needs_substantial_support,English,10th of Ramadan,Sharqia,1,medium,1
+HCF0209,PAT-0209,80-89,frailty_support,needs_substantial_support,Arabic,Faiyum,Faiyum,1,high,1
+HCF0210,PAT-0210,70-79,memory_support_need,independent,Arabic,Mohandessin,Giza,1,medium,1
+HCF0211,PAT-0211,80-89,hypertension_monitoring;memory_support_need;multiple_medications,needs_substantial_support,Arabic,Beni Suef,Beni Suef,1,medium,1
+HCF0212,PAT-0212,80-89,hypertension_monitoring;limited_independence;mobility_limitation,independent,Arabic;English,Ain Shams,Cairo,1,high,1
+HCF0213,PAT-0213,80-89,hypertension_monitoring;multiple_medications,independent,Arabic,Dokki,Giza,1,high,1
+HCF0214,PAT-0214,80-89,limited_independence;multiple_medications,independent,Arabic,Suez,Suez,1,high,1
+HCF0215,PAT-0215,60-69,frailty_support,needs_substantial_support,Arabic,Alexandria East,Alexandria,1,medium,1
+HCF0216,PAT-0216,70-79,frailty_support,needs_substantial_support,Arabic,Helwan,Cairo,1,medium,1
+HCF0217,PAT-0217,60-69,diabetes_monitoring;limited_independence,independent,Arabic,Ismailia,Ismailia,1,high,1
+HCF0218,PAT-0218,80-89,multiple_medications,needs_substantial_support,English,Dokki,Giza,1,medium,1
+HCF0219,PAT-0219,60-69,frailty_support;postoperative_recovery,needs_substantial_support,Arabic,Suez,Suez,1,high,1
+HCF0220,PAT-0220,70-79,frailty_support;hypertension_monitoring;multiple_medications,independent,Arabic,Sheikh Zayed,Giza,1,low,1
+HCF0221,PAT-0221,60-69,frailty_support,needs_substantial_support,Arabic,Suez,Suez,1,medium,1
+HCF0222,PAT-0222,80-89,hypertension_monitoring;limited_independence,independent,Arabic;English,Nasr City,Cairo,1,medium,1
+HCF0223,PAT-0223,70-79,limited_independence,needs_substantial_support,English,6th of October,Giza,1,medium,1
+HCF0224,PAT-0224,70-79,diabetes_monitoring;frailty_support;hypertension_monitoring,needs_some_support,Arabic,Mansoura,Dakahlia,1,medium,1
+HCF0225,PAT-0225,70-79,diabetes_monitoring;limited_independence;memory_support_need,needs_some_support,Arabic,Heliopolis,Cairo,1,high,1
+HCF0226,PAT-0226,80-89,diabetes_monitoring;mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic,Ain Shams,Cairo,1,medium,1
+HCF0227,PAT-0227,60-69,memory_support_need;mobility_limitation;multiple_medications,needs_substantial_support,Arabic,10th of Ramadan,Sharqia,1,low,1
+HCF0228,PAT-0228,80-89,limited_independence;mobility_limitation,independent,Arabic,New Cairo,Cairo,1,medium,1
+HCF0229,PAT-0229,60-69,diabetes_monitoring;mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Mansoura,Dakahlia,1,medium,1
+HCF0230,PAT-0230,80-89,diabetes_monitoring;limited_independence,needs_substantial_support,Arabic,10th of Ramadan,Sharqia,1,low,1
+HCF0231,PAT-0231,70-79,mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Beni Suef,Beni Suef,1,high,1
+HCF0232,PAT-0232,60-69,postoperative_recovery,needs_some_support,English,New Cairo,Cairo,1,medium,1
+HCF0233,PAT-0233,80-89,limited_independence;multiple_medications;postoperative_recovery,needs_some_support,Arabic,Tanta,Gharbia,1,medium,1
+HCF0234,PAT-0234,70-79,diabetes_monitoring;frailty_support;hypertension_monitoring,independent,Arabic,Maadi,Cairo,1,low,1
+HCF0235,PAT-0235,60-69,mobility_limitation;multiple_medications,needs_substantial_support,Arabic,New Cairo,Cairo,1,medium,1
+HCF0236,PAT-0236,70-79,mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Ismailia,Ismailia,1,medium,1
+HCF0237,PAT-0237,90+,diabetes_monitoring;memory_support_need;multiple_medications,needs_substantial_support,Arabic;English,Faiyum,Faiyum,1,high,1
+HCF0238,PAT-0238,60-69,frailty_support;mobility_limitation;multiple_medications,needs_substantial_support,English,Minya,Minya,1,low,1
+HCF0239,PAT-0239,80-89,memory_support_need;multiple_medications,needs_substantial_support,Arabic,Alexandria East,Alexandria,1,medium,1
+HCF0240,PAT-0240,90+,multiple_medications,needs_substantial_support,Arabic;English,Zamalek,Cairo,1,medium,1
+HCF0241,PAT-0241,70-79,diabetes_monitoring;multiple_medications;postoperative_recovery,independent,Arabic,Alexandria East,Alexandria,1,medium,1
+HCF0242,PAT-0242,80-89,hypertension_monitoring,needs_substantial_support,Arabic,Faiyum,Faiyum,1,medium,1
+HCF0243,PAT-0243,70-79,frailty_support;memory_support_need;postoperative_recovery,needs_some_support,Arabic,Mohandessin,Giza,1,high,1
+HCF0244,PAT-0244,70-79,limited_independence;postoperative_recovery,needs_some_support,Arabic,Beni Suef,Beni Suef,1,low,1
+HCF0245,PAT-0245,60-69,postoperative_recovery,independent,Arabic,New Cairo,Cairo,1,medium,1
+HCF0246,PAT-0246,70-79,hypertension_monitoring;multiple_medications,independent,Arabic,Maadi,Cairo,1,medium,1
+HCF0247,PAT-0247,80-89,limited_independence,needs_substantial_support,Arabic;English,Zagazig,Sharqia,1,medium,1
+HCF0248,PAT-0248,70-79,memory_support_need,needs_some_support,Arabic,Faisal,Giza,1,high,1
+HCF0249,PAT-0249,70-79,diabetes_monitoring;hypertension_monitoring;multiple_medications,needs_substantial_support,English,Helwan,Cairo,1,high,1
+HCF0250,PAT-0250,70-79,limited_independence,needs_substantial_support,Arabic,Beni Suef,Beni Suef,1,medium,1

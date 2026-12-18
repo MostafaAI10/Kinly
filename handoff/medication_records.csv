@@ -1,0 +1,751 @@
+medication_record_id,care_file_id,medication_label,dose_text,schedule_text,status,effective_date,source_note_id,synthetic_record
+MED00001,HCF0222,Medication-B,as recorded,once daily,discontinued,2026-10-24,VN00364,1
+MED00002,HCF0246,Medication-G,2 tablets,as needed,active,2026-04-22,VN00715,1
+MED00003,HCF0053,Medication-B,2 tablets,morning;evening,active,2026-05-13,VN02066,1
+MED00004,HCF0199,Medication-B,2 tablets,morning,active,2026-10-23,VN01346,1
+MED00005,HCF0090,Medication-A,as recorded,morning;evening,active,2026-09-21,VN01850,1
+MED00006,HCF0085,Medication-A,5 ml,morning;evening,active,2026-08-27,VN00433,1
+MED00007,HCF0149,Medication-G,1 tablet,evening,active,2026-03-08,VN00050,1
+MED00008,HCF0184,Medication-G,1 tablet,morning;evening,active,2026-05-29,VN01608,1
+MED00009,HCF0145,Medication-C,5 ml,morning,changed,2026-08-30,VN00935,1
+MED00010,HCF0201,Medication-F,5 ml,once daily,changed,2026-01-14,VN01847,1
+MED00011,HCF0118,Medication-G,1 tablet,as needed,discontinued,2026-06-27,VN01381,1
+MED00012,HCF0228,Medication-F,5 ml,morning,active,2026-05-05,VN01637,1
+MED00013,HCF0160,Medication-D,1 tablet,evening,active,2026-02-12,VN00610,1
+MED00014,HCF0242,Medication-D,5 ml,as needed,active,2026-07-31,VN01572,1
+MED00015,HCF0037,Medication-C,as recorded,once daily,active,2026-02-14,VN01870,1
+MED00016,HCF0109,Medication-D,1 tablet,morning;evening,active,2026-03-09,VN00263,1
+MED00017,HCF0190,Medication-D,5 ml,as needed,active,2026-01-30,VN00727,1
+MED00018,HCF0169,Medication-G,5 ml,once daily,discontinued,2026-06-25,VN01745,1
+MED00019,HCF0057,Medication-A,2 tablets,morning;evening,changed,2026-05-20,VN00697,1
+MED00020,HCF0236,Medication-F,5 ml,once daily,active,2026-03-19,VN01978,1
+MED00021,HCF0028,Medication-F,as recorded,as needed,discontinued,2026-08-13,VN01248,1
+MED00022,HCF0020,Medication-F,as recorded,morning,active,2026-07-09,VN00675,1
+MED00023,HCF0002,Medication-B,1 tablet,once daily,active,2026-03-14,VN01361,1
+MED00024,HCF0046,Medication-D,5 ml,as needed,discontinued,2026-03-14,VN01216,1
+MED00025,HCF0175,Medication-F,5 ml,morning;evening,changed,2026-07-08,VN01126,1
+MED00026,HCF0163,Medication-F,1 tablet,morning,active,2026-02-01,VN00260,1
+MED00027,HCF0178,Medication-B,5 ml,evening,changed,2026-01-13,VN01438,1
+MED00028,HCF0220,Medication-E,2 tablets,once daily,active,2026-10-20,VN01050,1
+MED00029,HCF0190,Medication-C,1 tablet,once daily,active,2026-02-19,VN01274,1
+MED00030,HCF0009,Medication-A,as recorded,evening,changed,2026-03-22,VN02318,1
+MED00031,HCF0135,Medication-B,as recorded,morning,active,2026-05-11,VN00622,1
+MED00032,HCF0087,Medication-D,5 ml,evening,active,2026-09-04,VN02129,1
+MED00033,HCF0049,Medication-D,5 ml,morning;evening,active,2026-01-22,VN00133,1
+MED00034,HCF0133,Medication-B,as recorded,morning,active,2026-01-01,VN00448,1
+MED00035,HCF0098,Medication-D,2 tablets,evening,active,2026-01-03,VN00883,1
+MED00036,HCF0104,Medication-D,5 ml,morning;evening,active,2026-09-04,VN00771,1
+MED00037,HCF0211,Medication-D,2 tablets,evening,active,2026-10-16,VN00561,1
+MED00038,HCF0042,Medication-D,5 ml,evening,active,2026-05-23,VN00947,1
+MED00039,HCF0146,Medication-G,5 ml,once daily,discontinued,2026-11-07,VN00626,1
+MED00040,HCF0073,Medication-D,5 ml,morning;evening,active,2026-08-14,VN01125,1
+MED00041,HCF0168,Medication-C,as recorded,evening,active,2026-03-03,VN00873,1
+MED00042,HCF0142,Medication-F,1 tablet,morning;evening,active,2026-12-11,VN00996,1
+MED00043,HCF0092,Medication-C,2 tablets,evening,active,2026-06-26,VN00307,1
+MED00044,HCF0200,Medication-B,2 tablets,as needed,active,2026-06-24,VN00138,1
+MED00045,HCF0186,Medication-C,as recorded,morning;evening,active,2026-07-06,VN02462,1
+MED00046,HCF0229,Medication-G,2 tablets,morning;evening,active,2026-07-31,VN02020,1
+MED00047,HCF0239,Medication-D,as recorded,once daily,active,2026-01-09,VN01927,1
+MED00048,HCF0125,Medication-G,5 ml,morning;evening,active,2026-08-17,VN01806,1
+MED00049,HCF0036,Medication-C,as recorded,morning;evening,discontinued,2026-09-09,VN00130,1
+MED00050,HCF0118,Medication-G,2 tablets,as needed,active,2026-01-15,VN01953,1
+MED00051,HCF0214,Medication-E,2 tablets,as needed,active,2026-04-30,VN01175,1
+MED00052,HCF0229,Medication-E,5 ml,as needed,active,2026-04-07,VN02389,1
+MED00053,HCF0238,Medication-C,2 tablets,morning;evening,active,2026-05-15,VN00121,1
+MED00054,HCF0208,Medication-D,2 tablets,once daily,discontinued,2026-03-14,VN02188,1
+MED00055,HCF0185,Medication-D,2 tablets,evening,active,2026-06-20,VN00071,1
+MED00056,HCF0097,Medication-B,2 tablets,once daily,active,2026-01-20,VN02293,1
+MED00057,HCF0055,Medication-D,2 tablets,as needed,changed,2026-02-12,VN00934,1
+MED00058,HCF0191,Medication-G,1 tablet,morning;evening,active,2026-01-31,VN01736,1
+MED00059,HCF0212,Medication-G,2 tablets,evening,changed,2026-01-18,VN00099,1
+MED00060,HCF0056,Medication-C,2 tablets,morning;evening,active,2026-03-07,VN00988,1
+MED00061,HCF0106,Medication-B,1 tablet,morning;evening,active,2026-02-10,VN00788,1
+MED00062,HCF0102,Medication-D,5 ml,as needed,active,2026-01-07,VN00012,1
+MED00063,HCF0049,Medication-E,1 tablet,evening,discontinued,2026-06-22,VN00133,1
+MED00064,HCF0243,Medication-B,5 ml,evening,active,2026-09-06,VN00588,1
+MED00065,HCF0128,Medication-D,1 tablet,as needed,changed,2026-07-14,VN01783,1
+MED00066,HCF0237,Medication-C,2 tablets,evening,changed,2026-02-15,VN01523,1
+MED00067,HCF0084,Medication-E,as recorded,once daily,active,2026-07-04,VN01675,1
+MED00068,HCF0205,Medication-A,as recorded,morning,active,2026-09-30,VN00061,1
+MED00069,HCF0143,Medication-C,as recorded,once daily,changed,2026-10-28,VN00420,1
+MED00070,HCF0245,Medication-D,2 tablets,morning,active,2026-10-15,VN00793,1
+MED00071,HCF0041,Medication-C,as recorded,evening,active,2026-01-29,VN00429,1
+MED00072,HCF0168,Medication-B,2 tablets,evening,active,2026-10-17,VN01541,1
+MED00073,HCF0003,Medication-D,1 tablet,once daily,active,2026-07-02,VN01289,1
+MED00074,HCF0029,Medication-B,1 tablet,evening,active,2026-10-21,VN02252,1
+MED00075,HCF0151,Medication-F,as recorded,as needed,active,2026-04-05,VN00034,1
+MED00076,HCF0037,Medication-C,5 ml,morning,active,2026-03-22,VN02435,1
+MED00077,HCF0219,Medication-E,2 tablets,once daily,active,2026-11-12,VN00678,1
+MED00078,HCF0043,Medication-D,5 ml,morning,active,2026-11-12,VN00045,1
+MED00079,HCF0102,Medication-D,2 tablets,once daily,active,2026-05-07,VN00012,1
+MED00080,HCF0212,Medication-C,2 tablets,once daily,active,2026-03-19,VN00099,1
+MED00081,HCF0064,Medication-C,5 ml,evening,active,2026-09-21,VN00442,1
+MED00082,HCF0228,Medication-A,2 tablets,morning,active,2026-05-25,VN01503,1
+MED00083,HCF0232,Medication-E,2 tablets,as needed,active,2026-01-27,VN01476,1
+MED00084,HCF0249,Medication-C,2 tablets,once daily,changed,2026-04-11,VN00607,1
+MED00085,HCF0124,Medication-A,1 tablet,morning;evening,changed,2026-12-01,VN01704,1
+MED00086,HCF0098,Medication-G,2 tablets,once daily,discontinued,2026-02-19,VN02272,1
+MED00087,HCF0134,Medication-A,as recorded,once daily,active,2026-10-02,VN00539,1
+MED00088,HCF0186,Medication-E,2 tablets,as needed,discontinued,2026-02-05,VN00957,1
+MED00089,HCF0099,Medication-G,2 tablets,morning;evening,active,2026-05-08,VN01036,1
+MED00090,HCF0168,Medication-B,1 tablet,as needed,active,2026-06-09,VN00556,1
+MED00091,HCF0181,Medication-E,2 tablets,evening,changed,2026-05-04,VN00777,1
+MED00092,HCF0030,Medication-F,5 ml,once daily,active,2026-03-04,VN00577,1
+MED00093,HCF0131,Medication-F,2 tablets,evening,active,2026-01-25,VN00254,1
+MED00094,HCF0082,Medication-F,2 tablets,once daily,active,2026-10-01,VN00740,1
+MED00095,HCF0185,Medication-E,1 tablet,morning;evening,active,2026-06-06,VN00218,1
+MED00096,HCF0145,Medication-F,as recorded,as needed,active,2026-02-03,VN02299,1
+MED00097,HCF0179,Medication-D,as recorded,as needed,active,2026-02-11,VN00394,1
+MED00098,HCF0016,Medication-F,1 tablet,once daily,changed,2026-07-31,VN01298,1
+MED00099,HCF0137,Medication-F,5 ml,morning,discontinued,2026-09-11,VN00294,1
+MED00100,HCF0053,Medication-B,1 tablet,once daily,active,2026-05-11,VN01499,1
+MED00101,HCF0159,Medication-F,2 tablets,evening,active,2026-10-21,VN01590,1
+MED00102,HCF0163,Medication-D,5 ml,morning;evening,active,2026-08-29,VN01865,1
+MED00103,HCF0149,Medication-E,1 tablet,once daily,active,2026-03-16,VN00050,1
+MED00104,HCF0211,Medication-A,as recorded,as needed,changed,2026-09-17,VN01409,1
+MED00105,HCF0001,Medication-B,as recorded,as needed,changed,2026-06-30,VN00625,1
+MED00106,HCF0059,Medication-A,5 ml,as needed,active,2026-06-10,VN01754,1
+MED00107,HCF0090,Medication-B,2 tablets,evening,discontinued,2026-02-12,VN00453,1
+MED00108,HCF0053,Medication-D,as recorded,evening,changed,2026-01-11,VN02066,1
+MED00109,HCF0235,Medication-F,2 tablets,morning,active,2026-06-27,VN02360,1
+MED00110,HCF0147,Medication-F,as recorded,morning;evening,active,2026-07-06,VN00867,1
+MED00111,HCF0241,Medication-F,5 ml,morning,active,2026-04-10,VN02045,1
+MED00112,HCF0070,Medication-B,2 tablets,morning;evening,active,2026-11-08,VN00757,1
+MED00113,HCF0244,Medication-F,as recorded,morning;evening,discontinued,2026-09-18,VN02401,1
+MED00114,HCF0011,Medication-A,2 tablets,morning;evening,active,2026-08-07,VN00573,1
+MED00115,HCF0136,Medication-E,2 tablets,morning;evening,changed,2026-11-08,VN00844,1
+MED00116,HCF0162,Medication-A,as recorded,evening,active,2026-09-02,VN00190,1
+MED00117,HCF0004,Medication-E,5 ml,morning,discontinued,2026-08-17,VN00484,1
+MED00118,HCF0131,Medication-E,2 tablets,once daily,discontinued,2026-03-31,VN00553,1
+MED00119,HCF0041,Medication-A,5 ml,morning;evening,active,2026-02-15,VN01699,1
+MED00120,HCF0207,Medication-B,1 tablet,morning;evening,discontinued,2026-11-27,VN00336,1
+MED00121,HCF0164,Medication-A,1 tablet,morning;evening,active,2026-03-02,VN00547,1
+MED00122,HCF0090,Medication-B,1 tablet,as needed,active,2026-05-09,VN01167,1
+MED00123,HCF0242,Medication-F,5 ml,once daily,active,2026-02-23,VN01572,1
+MED00124,HCF0222,Medication-F,as recorded,morning,active,2026-03-17,VN01513,1
+MED00125,HCF0142,Medication-C,2 tablets,morning,active,2026-05-10,VN02223,1
+MED00126,HCF0135,Medication-F,2 tablets,morning,active,2026-03-20,VN00581,1
+MED00127,HCF0082,Medication-C,1 tablet,morning;evening,active,2026-03-04,VN00680,1
+MED00128,HCF0202,Medication-D,as recorded,as needed,changed,2026-07-25,VN01005,1
+MED00129,HCF0085,Medication-E,5 ml,morning;evening,active,2026-06-27,VN01621,1
+MED00130,HCF0191,Medication-G,as recorded,morning,changed,2026-11-02,VN00839,1
+MED00131,HCF0144,Medication-C,1 tablet,evening,active,2026-05-25,VN02303,1
+MED00132,HCF0148,Medication-G,as recorded,evening,active,2026-10-23,VN01412,1
+MED00133,HCF0194,Medication-B,as recorded,once daily,active,2026-09-03,VN01665,1
+MED00134,HCF0206,Medication-G,2 tablets,as needed,active,2026-11-25,VN02047,1
+MED00135,HCF0179,Medication-C,1 tablet,once daily,active,2026-01-10,VN02226,1
+MED00136,HCF0129,Medication-F,1 tablet,once daily,active,2026-06-02,VN00085,1
+MED00137,HCF0145,Medication-A,as recorded,once daily,discontinued,2026-01-20,VN01059,1
+MED00138,HCF0160,Medication-D,2 tablets,morning;evening,active,2026-07-13,VN00620,1
+MED00139,HCF0170,Medication-E,5 ml,evening,active,2026-10-20,VN01417,1
+MED00140,HCF0045,Medication-F,5 ml,evening,active,2026-07-07,VN02182,1
+MED00141,HCF0193,Medication-D,2 tablets,morning,active,2026-01-04,VN01425,1
+MED00142,HCF0063,Medication-G,1 tablet,evening,active,2026-06-01,VN02239,1
+MED00143,HCF0001,Medication-C,as recorded,morning;evening,changed,2026-05-19,VN00625,1
+MED00144,HCF0198,Medication-G,5 ml,evening,changed,2026-08-25,VN02495,1
+MED00145,HCF0239,Medication-D,2 tablets,once daily,active,2026-10-14,VN01444,1
+MED00146,HCF0241,Medication-A,1 tablet,morning;evening,active,2026-04-18,VN01884,1
+MED00147,HCF0169,Medication-C,5 ml,once daily,active,2026-02-16,VN01940,1
+MED00148,HCF0194,Medication-F,5 ml,once daily,active,2026-08-27,VN01144,1
+MED00149,HCF0229,Medication-F,as recorded,morning;evening,active,2026-08-10,VN02389,1
+MED00150,HCF0006,Medication-E,5 ml,once daily,active,2026-07-18,VN02244,1
+MED00151,HCF0054,Medication-E,2 tablets,evening,active,2026-09-11,VN00148,1
+MED00152,HCF0096,Medication-C,as recorded,evening,changed,2026-04-19,VN00097,1
+MED00153,HCF0090,Medication-D,as recorded,once daily,active,2026-10-28,VN00453,1
+MED00154,HCF0192,Medication-C,2 tablets,morning,active,2026-09-19,VN00100,1
+MED00155,HCF0214,Medication-A,1 tablet,morning,active,2026-08-06,VN01819,1
+MED00156,HCF0003,Medication-F,as recorded,once daily,active,2026-11-16,VN00087,1
+MED00157,HCF0185,Medication-C,as recorded,as needed,active,2026-11-21,VN00674,1
+MED00158,HCF0111,Medication-G,as recorded,morning;evening,changed,2026-02-19,VN00733,1
+MED00159,HCF0193,Medication-E,as recorded,as needed,active,2026-07-27,VN01425,1
+MED00160,HCF0160,Medication-F,1 tablet,morning,active,2026-11-04,VN02478,1
+MED00161,HCF0150,Medication-D,1 tablet,as needed,changed,2026-11-14,VN01623,1
+MED00162,HCF0156,Medication-C,as recorded,once daily,active,2026-05-01,VN01488,1
+MED00163,HCF0008,Medication-G,5 ml,as needed,active,2026-01-07,VN00605,1
+MED00164,HCF0170,Medication-E,5 ml,evening,discontinued,2026-09-11,VN01417,1
+MED00165,HCF0176,Medication-C,1 tablet,as needed,discontinued,2026-10-05,VN02482,1
+MED00166,HCF0021,Medication-B,2 tablets,morning;evening,active,2026-11-25,VN02398,1
+MED00167,HCF0249,Medication-D,as recorded,morning,active,2026-11-20,VN02378,1
+MED00168,HCF0192,Medication-G,as recorded,once daily,active,2026-11-24,VN01448,1
+MED00169,HCF0145,Medication-G,as recorded,morning,active,2026-07-01,VN00104,1
+MED00170,HCF0201,Medication-D,2 tablets,morning,active,2026-05-22,VN02300,1
+MED00171,HCF0191,Medication-E,5 ml,evening,active,2026-11-13,VN01440,1
+MED00172,HCF0133,Medication-G,as recorded,morning;evening,active,2026-01-10,VN00448,1
+MED00173,HCF0188,Medication-G,as recorded,morning;evening,active,2026-04-26,VN01881,1
+MED00174,HCF0083,Medication-C,as recorded,as needed,changed,2026-11-27,VN00630,1
+MED00175,HCF0042,Medication-F,5 ml,morning;evening,active,2026-07-27,VN00722,1
+MED00176,HCF0031,Medication-F,5 ml,once daily,active,2026-06-02,VN00216,1
+MED00177,HCF0145,Medication-A,2 tablets,as needed,active,2026-03-11,VN00759,1
+MED00178,HCF0208,Medication-A,1 tablet,morning,active,2026-05-31,VN01804,1
+MED00179,HCF0205,Medication-A,5 ml,as needed,active,2026-10-04,VN00279,1
+MED00180,HCF0169,Medication-B,2 tablets,evening,active,2026-01-12,VN01774,1
+MED00181,HCF0231,Medication-D,as recorded,evening,active,2026-10-12,VN01549,1
+MED00182,HCF0095,Medication-F,as recorded,morning,active,2026-11-01,VN00695,1
+MED00183,HCF0078,Medication-C,2 tablets,as needed,active,2026-04-15,VN02361,1
+MED00184,HCF0076,Medication-B,1 tablet,evening,active,2026-06-04,VN00940,1
+MED00185,HCF0052,Medication-F,5 ml,as needed,active,2026-09-22,VN00145,1
+MED00186,HCF0094,Medication-G,as recorded,once daily,changed,2026-04-22,VN00859,1
+MED00187,HCF0025,Medication-F,as recorded,morning,active,2026-05-30,VN01392,1
+MED00188,HCF0219,Medication-B,1 tablet,as needed,active,2026-02-06,VN01325,1
+MED00189,HCF0048,Medication-G,2 tablets,as needed,active,2026-11-05,VN01543,1
+MED00190,HCF0098,Medication-E,as recorded,morning,active,2026-05-03,VN02056,1
+MED00191,HCF0075,Medication-E,2 tablets,once daily,active,2026-08-26,VN02379,1
+MED00192,HCF0047,Medication-A,1 tablet,morning,discontinued,2026-06-02,VN01259,1
+MED00193,HCF0084,Medication-A,1 tablet,morning;evening,active,2026-03-23,VN01324,1
+MED00194,HCF0177,Medication-D,2 tablets,morning;evening,active,2026-10-16,VN01123,1
+MED00195,HCF0142,Medication-G,as recorded,as needed,active,2026-01-21,VN01038,1
+MED00196,HCF0132,Medication-G,2 tablets,evening,active,2026-08-13,VN00737,1
+MED00197,HCF0175,Medication-A,1 tablet,morning;evening,active,2026-10-22,VN00710,1
+MED00198,HCF0029,Medication-E,1 tablet,morning;evening,discontinued,2026-09-16,VN00888,1
+MED00199,HCF0145,Medication-D,5 ml,as needed,active,2026-09-27,VN02248,1
+MED00200,HCF0094,Medication-B,2 tablets,once daily,discontinued,2026-09-13,VN00936,1
+MED00201,HCF0026,Medication-A,1 tablet,morning,active,2026-01-26,VN01710,1
+MED00202,HCF0089,Medication-C,5 ml,morning,changed,2026-08-23,VN01108,1
+MED00203,HCF0211,Medication-F,5 ml,as needed,active,2026-10-26,VN01386,1
+MED00204,HCF0216,Medication-G,5 ml,morning,discontinued,2026-06-10,VN01493,1
+MED00205,HCF0249,Medication-D,1 tablet,morning,changed,2026-11-15,VN00496,1
+MED00206,HCF0200,Medication-D,1 tablet,as needed,active,2026-11-12,VN01528,1
+MED00207,HCF0173,Medication-D,5 ml,once daily,active,2026-06-22,VN01286,1
+MED00208,HCF0042,Medication-F,2 tablets,as needed,changed,2026-06-01,VN00575,1
+MED00209,HCF0124,Medication-F,1 tablet,once daily,active,2026-04-11,VN00885,1
+MED00210,HCF0019,Medication-C,2 tablets,as needed,active,2026-03-28,VN00007,1
+MED00211,HCF0242,Medication-E,as recorded,evening,active,2026-04-27,VN01156,1
+MED00212,HCF0054,Medication-A,1 tablet,morning,active,2026-08-06,VN00311,1
+MED00213,HCF0122,Medication-D,1 tablet,evening,active,2026-05-08,VN02388,1
+MED00214,HCF0209,Medication-F,2 tablets,once daily,changed,2026-12-04,VN01625,1
+MED00215,HCF0124,Medication-C,5 ml,morning;evening,active,2026-07-23,VN01704,1
+MED00216,HCF0250,Medication-G,5 ml,morning;evening,discontinued,2026-08-04,VN01605,1
+MED00217,HCF0145,Medication-F,1 tablet,once daily,active,2026-05-05,VN00104,1
+MED00218,HCF0095,Medication-E,2 tablets,as needed,active,2026-04-30,VN01048,1
+MED00219,HCF0114,Medication-G,2 tablets,once daily,discontinued,2026-11-26,VN01399,1
+MED00220,HCF0121,Medication-F,2 tablets,morning;evening,active,2026-02-25,VN02026,1
+MED00221,HCF0234,Medication-A,2 tablets,as needed,active,2026-11-14,VN01447,1
+MED00222,HCF0118,Medication-B,1 tablet,once daily,changed,2026-09-25,VN00732,1
+MED00223,HCF0144,Medication-A,2 tablets,morning;evening,active,2026-08-10,VN01729,1
+MED00224,HCF0166,Medication-C,1 tablet,morning;evening,active,2026-05-09,VN00021,1
+MED00225,HCF0042,Medication-D,1 tablet,morning;evening,active,2026-04-29,VN00575,1
+MED00226,HCF0242,Medication-B,1 tablet,morning;evening,active,2026-04-19,VN01849,1
+MED00227,HCF0105,Medication-C,5 ml,evening,active,2026-10-20,VN00180,1
+MED00228,HCF0248,Medication-G,1 tablet,evening,active,2026-07-06,VN02265,1
+MED00229,HCF0208,Medication-B,1 tablet,once daily,active,2026-06-26,VN01202,1
+MED00230,HCF0209,Medication-F,2 tablets,once daily,active,2026-07-19,VN00570,1
+MED00231,HCF0207,Medication-E,1 tablet,morning,active,2026-03-04,VN01018,1
+MED00232,HCF0181,Medication-E,1 tablet,morning,active,2026-08-02,VN01099,1
+MED00233,HCF0108,Medication-D,2 tablets,morning;evening,active,2026-07-18,VN01420,1
+MED00234,HCF0192,Medication-D,2 tablets,evening,active,2026-03-26,VN01732,1
+MED00235,HCF0202,Medication-D,5 ml,as needed,active,2026-03-02,VN01739,1
+MED00236,HCF0092,Medication-E,5 ml,as needed,changed,2026-05-13,VN01479,1
+MED00237,HCF0047,Medication-C,1 tablet,as needed,active,2026-07-11,VN02059,1
+MED00238,HCF0034,Medication-B,5 ml,morning;evening,discontinued,2026-06-18,VN00659,1
+MED00239,HCF0133,Medication-E,1 tablet,once daily,discontinued,2026-11-16,VN01279,1
+MED00240,HCF0108,Medication-B,1 tablet,morning;evening,active,2026-08-13,VN00162,1
+MED00241,HCF0197,Medication-B,5 ml,once daily,active,2026-08-26,VN01903,1
+MED00242,HCF0101,Medication-C,5 ml,as needed,active,2026-01-18,VN01815,1
+MED00243,HCF0201,Medication-C,as recorded,morning;evening,active,2026-10-31,VN02300,1
+MED00244,HCF0041,Medication-E,1 tablet,morning,active,2026-09-08,VN00319,1
+MED00245,HCF0059,Medication-A,as recorded,morning,active,2026-05-13,VN01846,1
+MED00246,HCF0145,Medication-A,2 tablets,once daily,active,2026-06-05,VN02166,1
+MED00247,HCF0032,Medication-A,2 tablets,evening,active,2026-04-13,VN00909,1
+MED00248,HCF0073,Medication-A,5 ml,morning,active,2026-11-30,VN00720,1
+MED00249,HCF0165,Medication-B,1 tablet,evening,active,2026-07-25,VN00161,1
+MED00250,HCF0015,Medication-G,5 ml,morning;evening,active,2026-02-13,VN01712,1
+MED00251,HCF0224,Medication-C,1 tablet,morning;evening,active,2026-06-17,VN00384,1
+MED00252,HCF0016,Medication-E,as recorded,morning,active,2026-10-07,VN01627,1
+MED00253,HCF0191,Medication-D,as recorded,once daily,active,2026-10-06,VN01736,1
+MED00254,HCF0051,Medication-E,5 ml,morning,changed,2026-07-29,VN01134,1
+MED00255,HCF0207,Medication-E,5 ml,evening,active,2026-05-16,VN00336,1
+MED00256,HCF0188,Medication-A,5 ml,once daily,active,2026-09-27,VN01784,1
+MED00257,HCF0063,Medication-B,as recorded,morning;evening,active,2026-01-06,VN02239,1
+MED00258,HCF0235,Medication-F,2 tablets,evening,active,2026-01-02,VN00663,1
+MED00259,HCF0230,Medication-B,2 tablets,as needed,active,2026-08-10,VN00862,1
+MED00260,HCF0117,Medication-G,1 tablet,morning;evening,active,2026-11-13,VN02362,1
+MED00261,HCF0085,Medication-F,2 tablets,morning;evening,discontinued,2026-02-18,VN02194,1
+MED00262,HCF0179,Medication-F,5 ml,morning,active,2026-11-22,VN00394,1
+MED00263,HCF0097,Medication-G,2 tablets,as needed,active,2026-08-14,VN01989,1
+MED00264,HCF0232,Medication-G,as recorded,morning,active,2026-03-30,VN01991,1
+MED00265,HCF0162,Medication-C,as recorded,evening,active,2026-05-19,VN01242,1
+MED00266,HCF0237,Medication-B,as recorded,morning,active,2026-01-27,VN01348,1
+MED00267,HCF0050,Medication-G,5 ml,morning,active,2026-07-14,VN02372,1
+MED00268,HCF0029,Medication-A,5 ml,once daily,active,2026-03-08,VN02051,1
+MED00269,HCF0137,Medication-D,5 ml,morning;evening,active,2026-01-02,VN00175,1
+MED00270,HCF0203,Medication-B,1 tablet,morning,changed,2026-03-31,VN02123,1
+MED00271,HCF0166,Medication-D,5 ml,evening,changed,2026-09-28,VN00527,1
+MED00272,HCF0038,Medication-A,5 ml,morning,changed,2026-04-07,VN00122,1
+MED00273,HCF0175,Medication-C,as recorded,as needed,active,2026-03-24,VN00882,1
+MED00274,HCF0159,Medication-G,5 ml,once daily,active,2026-02-10,VN02088,1
+MED00275,HCF0223,Medication-C,1 tablet,once daily,discontinued,2026-11-05,VN01295,1
+MED00276,HCF0154,Medication-A,2 tablets,as needed,active,2026-08-22,VN00227,1
+MED00277,HCF0139,Medication-C,as recorded,morning,discontinued,2026-09-18,VN00423,1
+MED00278,HCF0076,Medication-D,2 tablets,morning,active,2026-08-06,VN00940,1
+MED00279,HCF0042,Medication-G,as recorded,morning;evening,active,2026-05-02,VN01449,1
+MED00280,HCF0146,Medication-D,5 ml,morning;evening,active,2026-04-07,VN00990,1
+MED00281,HCF0152,Medication-A,5 ml,morning,changed,2026-03-30,VN00530,1
+MED00282,HCF0196,Medication-B,2 tablets,morning;evening,active,2026-04-23,VN02256,1
+MED00283,HCF0071,Medication-D,2 tablets,as needed,active,2026-09-26,VN01843,1
+MED00284,HCF0203,Medication-G,as recorded,morning;evening,active,2026-03-08,VN02123,1
+MED00285,HCF0034,Medication-E,as recorded,once daily,changed,2026-04-01,VN01450,1
+MED00286,HCF0066,Medication-C,1 tablet,once daily,active,2026-09-04,VN01203,1
+MED00287,HCF0118,Medication-B,2 tablets,morning,changed,2026-05-29,VN00732,1
+MED00288,HCF0169,Medication-C,as recorded,once daily,active,2026-11-11,VN00239,1
+MED00289,HCF0180,Medication-C,as recorded,as needed,discontinued,2026-10-08,VN00979,1
+MED00290,HCF0159,Medication-B,2 tablets,morning;evening,active,2026-10-30,VN01028,1
+MED00291,HCF0242,Medication-C,5 ml,once daily,active,2026-09-21,VN00129,1
+MED00292,HCF0051,Medication-F,1 tablet,evening,active,2026-11-11,VN01134,1
+MED00293,HCF0021,Medication-F,5 ml,evening,active,2026-07-27,VN00487,1
+MED00294,HCF0001,Medication-G,1 tablet,evening,active,2026-05-17,VN02198,1
+MED00295,HCF0247,Medication-F,as recorded,as needed,active,2026-03-12,VN01853,1
+MED00296,HCF0031,Medication-A,1 tablet,as needed,discontinued,2026-08-12,VN01801,1
+MED00297,HCF0033,Medication-C,2 tablets,morning,active,2026-03-13,VN02121,1
+MED00298,HCF0133,Medication-G,2 tablets,once daily,discontinued,2026-10-05,VN01173,1
+MED00299,HCF0212,Medication-F,2 tablets,once daily,changed,2026-11-17,VN01245,1
+MED00300,HCF0061,Medication-F,2 tablets,as needed,active,2026-06-27,VN01083,1
+MED00301,HCF0036,Medication-D,2 tablets,morning,active,2026-05-27,VN01388,1
+MED00302,HCF0139,Medication-C,2 tablets,as needed,active,2026-11-24,VN01273,1
+MED00303,HCF0022,Medication-D,as recorded,as needed,active,2026-06-24,VN00143,1
+MED00304,HCF0016,Medication-G,as recorded,morning,active,2026-05-24,VN01298,1
+MED00305,HCF0035,Medication-G,2 tablets,evening,active,2026-06-17,VN01322,1
+MED00306,HCF0060,Medication-A,as recorded,as needed,active,2026-03-21,VN01469,1
+MED00307,HCF0077,Medication-D,1 tablet,as needed,active,2026-01-15,VN01548,1
+MED00308,HCF0016,Medication-C,as recorded,once daily,active,2026-11-09,VN02259,1
+MED00309,HCF0118,Medication-B,5 ml,as needed,active,2026-10-22,VN00748,1
+MED00310,HCF0184,Medication-D,1 tablet,once daily,active,2026-10-20,VN02413,1
+MED00311,HCF0230,Medication-G,as recorded,evening,active,2026-01-22,VN02488,1
+MED00312,HCF0032,Medication-B,as recorded,evening,active,2026-04-08,VN01033,1
+MED00313,HCF0229,Medication-A,as recorded,evening,active,2026-03-28,VN00430,1
+MED00314,HCF0249,Medication-E,5 ml,morning;evening,discontinued,2026-10-14,VN02277,1
+MED00315,HCF0198,Medication-E,as recorded,morning;evening,active,2026-11-21,VN01283,1
+MED00316,HCF0018,Medication-G,1 tablet,morning;evening,active,2026-06-23,VN02368,1
+MED00317,HCF0178,Medication-A,1 tablet,once daily,active,2026-09-03,VN01827,1
+MED00318,HCF0237,Medication-D,1 tablet,morning;evening,active,2026-10-31,VN01564,1
+MED00319,HCF0002,Medication-E,5 ml,morning,active,2026-10-25,VN01697,1
+MED00320,HCF0236,Medication-F,5 ml,morning;evening,active,2026-06-20,VN01978,1
+MED00321,HCF0220,Medication-B,1 tablet,morning,changed,2026-09-28,VN01050,1
+MED00322,HCF0139,Medication-F,1 tablet,as needed,active,2026-04-30,VN00235,1
+MED00323,HCF0238,Medication-A,2 tablets,morning;evening,active,2026-06-08,VN01830,1
+MED00324,HCF0168,Medication-B,as recorded,as needed,active,2026-01-20,VN00576,1
+MED00325,HCF0229,Medication-G,5 ml,morning,changed,2026-04-24,VN01441,1
+MED00326,HCF0134,Medication-G,2 tablets,evening,discontinued,2026-04-03,VN01252,1
+MED00327,HCF0020,Medication-B,5 ml,morning,active,2026-04-12,VN02095,1
+MED00328,HCF0055,Medication-C,as recorded,morning,active,2026-01-12,VN00798,1
+MED00329,HCF0092,Medication-D,1 tablet,morning;evening,changed,2026-05-31,VN00750,1
+MED00330,HCF0164,Medication-C,5 ml,evening,discontinued,2026-01-04,VN00102,1
+MED00331,HCF0104,Medication-G,as recorded,morning,active,2026-04-10,VN01620,1
+MED00332,HCF0059,Medication-D,1 tablet,once daily,active,2026-12-08,VN00816,1
+MED00333,HCF0099,Medication-D,2 tablets,morning;evening,discontinued,2026-02-19,VN02301,1
+MED00334,HCF0047,Medication-F,2 tablets,evening,discontinued,2026-09-20,VN02090,1
+MED00335,HCF0178,Medication-A,as recorded,morning,discontinued,2026-06-23,VN01352,1
+MED00336,HCF0006,Medication-F,1 tablet,once daily,discontinued,2026-04-12,VN01882,1
+MED00337,HCF0124,Medication-E,1 tablet,morning,active,2026-07-24,VN01803,1
+MED00338,HCF0130,Medication-F,as recorded,evening,discontinued,2026-08-07,VN00182,1
+MED00339,HCF0026,Medication-D,5 ml,as needed,discontinued,2026-06-08,VN01770,1
+MED00340,HCF0241,Medication-G,5 ml,once daily,active,2026-03-26,VN02025,1
+MED00341,HCF0248,Medication-G,2 tablets,evening,active,2026-04-19,VN01154,1
+MED00342,HCF0245,Medication-D,1 tablet,morning,active,2026-02-13,VN01573,1
+MED00343,HCF0134,Medication-D,5 ml,morning;evening,active,2026-08-28,VN00154,1
+MED00344,HCF0062,Medication-E,1 tablet,morning;evening,active,2026-09-08,VN02228,1
+MED00345,HCF0150,Medication-D,2 tablets,evening,active,2026-06-06,VN00217,1
+MED00346,HCF0078,Medication-C,2 tablets,as needed,active,2026-05-24,VN01671,1
+MED00347,HCF0159,Medication-G,2 tablets,morning;evening,active,2026-10-18,VN01374,1
+MED00348,HCF0026,Medication-D,5 ml,evening,active,2026-01-03,VN00462,1
+MED00349,HCF0242,Medication-B,1 tablet,once daily,active,2026-05-16,VN00215,1
+MED00350,HCF0141,Medication-A,5 ml,once daily,active,2026-09-11,VN00718,1
+MED00351,HCF0194,Medication-E,5 ml,once daily,changed,2026-11-30,VN00207,1
+MED00352,HCF0247,Medication-E,5 ml,evening,discontinued,2026-03-17,VN01205,1
+MED00353,HCF0138,Medication-G,1 tablet,as needed,changed,2026-01-31,VN02455,1
+MED00354,HCF0243,Medication-C,2 tablets,morning;evening,active,2026-10-01,VN00131,1
+MED00355,HCF0213,Medication-D,as recorded,once daily,active,2026-09-06,VN00262,1
+MED00356,HCF0154,Medication-F,5 ml,morning;evening,discontinued,2026-11-12,VN02296,1
+MED00357,HCF0013,Medication-B,5 ml,once daily,active,2026-01-20,VN01885,1
+MED00358,HCF0043,Medication-E,2 tablets,morning,active,2026-08-28,VN02281,1
+MED00359,HCF0239,Medication-G,5 ml,morning,active,2026-03-30,VN01927,1
+MED00360,HCF0224,Medication-A,as recorded,as needed,active,2026-07-21,VN00048,1
+MED00361,HCF0147,Medication-F,1 tablet,evening,discontinued,2026-10-29,VN00691,1
+MED00362,HCF0145,Medication-C,1 tablet,as needed,active,2026-12-07,VN01901,1
+MED00363,HCF0127,Medication-A,1 tablet,morning;evening,active,2026-05-22,VN01227,1
+MED00364,HCF0150,Medication-F,2 tablets,as needed,active,2026-06-12,VN01484,1
+MED00365,HCF0122,Medication-C,2 tablets,morning,discontinued,2026-07-19,VN00660,1
+MED00366,HCF0106,Medication-B,5 ml,morning;evening,active,2026-06-02,VN00914,1
+MED00367,HCF0236,Medication-B,5 ml,morning;evening,active,2026-11-10,VN00780,1
+MED00368,HCF0181,Medication-E,5 ml,morning;evening,active,2026-08-01,VN01092,1
+MED00369,HCF0109,Medication-A,5 ml,morning,active,2026-05-28,VN02042,1
+MED00370,HCF0222,Medication-C,1 tablet,once daily,active,2026-01-30,VN01684,1
+MED00371,HCF0200,Medication-C,5 ml,morning;evening,active,2026-02-04,VN01220,1
+MED00372,HCF0039,Medication-F,1 tablet,evening,active,2026-07-18,VN01524,1
+MED00373,HCF0048,Medication-G,5 ml,morning,active,2026-07-13,VN01610,1
+MED00374,HCF0073,Medication-E,as recorded,once daily,active,2026-06-10,VN01125,1
+MED00375,HCF0227,Medication-E,as recorded,evening,active,2026-01-13,VN01738,1
+MED00376,HCF0121,Medication-D,as recorded,once daily,discontinued,2026-09-15,VN00891,1
+MED00377,HCF0015,Medication-D,1 tablet,evening,active,2026-07-23,VN01258,1
+MED00378,HCF0109,Medication-C,1 tablet,morning;evening,active,2026-11-17,VN02042,1
+MED00379,HCF0115,Medication-G,5 ml,morning,changed,2026-06-05,VN00723,1
+MED00380,HCF0083,Medication-E,1 tablet,morning;evening,active,2026-01-31,VN02061,1
+MED00381,HCF0082,Medication-C,5 ml,morning,active,2026-08-02,VN00680,1
+MED00382,HCF0185,Medication-D,as recorded,once daily,active,2026-05-15,VN02363,1
+MED00383,HCF0113,Medication-D,1 tablet,morning,active,2026-05-14,VN00956,1
+MED00384,HCF0077,Medication-B,2 tablets,morning,active,2026-05-06,VN01151,1
+MED00385,HCF0010,Medication-A,5 ml,morning;evening,active,2026-12-07,VN02002,1
+MED00386,HCF0224,Medication-F,1 tablet,as needed,active,2026-12-01,VN01781,1
+MED00387,HCF0005,Medication-D,5 ml,morning;evening,changed,2026-05-31,VN01423,1
+MED00388,HCF0114,Medication-C,5 ml,morning;evening,active,2026-11-24,VN00526,1
+MED00389,HCF0193,Medication-B,1 tablet,morning,discontinued,2026-10-24,VN00463,1
+MED00390,HCF0173,Medication-E,5 ml,as needed,discontinued,2026-10-24,VN01286,1
+MED00391,HCF0028,Medication-G,1 tablet,morning,active,2026-11-14,VN00738,1
+MED00392,HCF0196,Medication-D,as recorded,evening,active,2026-07-29,VN01345,1
+MED00393,HCF0095,Medication-C,1 tablet,morning,discontinued,2026-05-31,VN00656,1
+MED00394,HCF0207,Medication-G,5 ml,morning;evening,active,2026-06-23,VN01540,1
+MED00395,HCF0179,Medication-D,5 ml,once daily,active,2026-02-18,VN02226,1
+MED00396,HCF0032,Medication-A,1 tablet,once daily,active,2026-11-01,VN01264,1
+MED00397,HCF0128,Medication-F,as recorded,once daily,active,2026-09-04,VN02230,1
+MED00398,HCF0126,Medication-G,as recorded,as needed,changed,2026-05-14,VN00785,1
+MED00399,HCF0071,Medication-F,as recorded,morning;evening,changed,2026-10-24,VN01843,1
+MED00400,HCF0078,Medication-B,2 tablets,morning,active,2026-11-08,VN02150,1
+MED00401,HCF0167,Medication-C,as recorded,morning,changed,2026-01-11,VN01917,1
+MED00402,HCF0009,Medication-B,5 ml,once daily,active,2026-09-16,VN01172,1
+MED00403,HCF0097,Medication-F,as recorded,evening,discontinued,2026-09-13,VN01814,1
+MED00404,HCF0177,Medication-F,5 ml,as needed,active,2026-04-04,VN01569,1
+MED00405,HCF0179,Medication-G,as recorded,as needed,active,2026-12-02,VN00113,1
+MED00406,HCF0154,Medication-C,2 tablets,once daily,discontinued,2026-08-24,VN00699,1
+MED00407,HCF0033,Medication-A,2 tablets,morning,changed,2026-04-06,VN02468,1
+MED00408,HCF0102,Medication-D,1 tablet,morning;evening,active,2026-04-03,VN02307,1
+MED00409,HCF0238,Medication-A,2 tablets,as needed,active,2026-03-12,VN00465,1
+MED00410,HCF0042,Medication-A,5 ml,morning,active,2026-06-27,VN01795,1
+MED00411,HCF0124,Medication-E,5 ml,morning,active,2026-04-21,VN00014,1
+MED00412,HCF0095,Medication-G,2 tablets,morning,changed,2026-04-23,VN02005,1
+MED00413,HCF0174,Medication-C,5 ml,once daily,discontinued,2026-06-05,VN00399,1
+MED00414,HCF0091,Medication-G,1 tablet,morning;evening,active,2026-09-09,VN01629,1
+MED00415,HCF0206,Medication-A,5 ml,morning,active,2026-06-07,VN00915,1
+MED00416,HCF0078,Medication-C,2 tablets,once daily,changed,2026-01-31,VN00470,1
+MED00417,HCF0085,Medication-A,as recorded,once daily,active,2026-11-03,VN01818,1
+MED00418,HCF0125,Medication-C,as recorded,morning,discontinued,2026-01-10,VN00916,1
+MED00419,HCF0231,Medication-E,1 tablet,once daily,active,2026-03-21,VN02291,1
+MED00420,HCF0039,Medication-C,1 tablet,morning;evening,discontinued,2026-04-18,VN02241,1
+MED00421,HCF0202,Medication-D,1 tablet,once daily,active,2026-12-03,VN01739,1
+MED00422,HCF0122,Medication-G,1 tablet,evening,active,2026-11-14,VN02120,1
+MED00423,HCF0051,Medication-C,2 tablets,morning,active,2026-04-11,VN01098,1
+MED00424,HCF0056,Medication-F,1 tablet,evening,discontinued,2026-04-29,VN00409,1
+MED00425,HCF0005,Medication-F,5 ml,morning;evening,active,2026-10-16,VN00711,1
+MED00426,HCF0163,Medication-C,5 ml,evening,active,2026-05-25,VN01214,1
+MED00427,HCF0021,Medication-D,5 ml,once daily,active,2026-01-07,VN01568,1
+MED00428,HCF0144,Medication-A,as recorded,morning;evening,changed,2026-04-15,VN00434,1
+MED00429,HCF0227,Medication-F,5 ml,once daily,active,2026-05-11,VN00396,1
+MED00430,HCF0040,Medication-D,as recorded,as needed,changed,2026-07-29,VN00508,1
+MED00431,HCF0018,Medication-E,1 tablet,morning;evening,active,2026-05-15,VN00436,1
+MED00432,HCF0051,Medication-B,1 tablet,morning,active,2026-10-15,VN01254,1
+MED00433,HCF0135,Medication-E,5 ml,evening,active,2026-09-02,VN00901,1
+MED00434,HCF0131,Medication-A,as recorded,as needed,active,2026-01-09,VN00863,1
+MED00435,HCF0226,Medication-A,5 ml,once daily,active,2026-07-30,VN01676,1
+MED00436,HCF0208,Medication-D,as recorded,morning,active,2026-01-21,VN01137,1
+MED00437,HCF0116,Medication-C,1 tablet,morning,active,2026-08-19,VN00350,1
+MED00438,HCF0077,Medication-B,1 tablet,morning;evening,active,2026-09-07,VN00983,1
+MED00439,HCF0063,Medication-E,as recorded,once daily,changed,2026-01-13,VN00980,1
+MED00440,HCF0036,Medication-E,2 tablets,once daily,active,2026-03-08,VN01342,1
+MED00441,HCF0071,Medication-G,5 ml,once daily,active,2026-11-12,VN00851,1
+MED00442,HCF0138,Medication-B,1 tablet,as needed,active,2026-02-26,VN01984,1
+MED00443,HCF0087,Medication-B,as recorded,once daily,active,2026-07-28,VN01906,1
+MED00444,HCF0009,Medication-G,1 tablet,morning,active,2026-01-10,VN02318,1
+MED00445,HCF0232,Medication-E,2 tablets,once daily,active,2026-08-31,VN00683,1
+MED00446,HCF0060,Medication-C,5 ml,morning;evening,discontinued,2026-07-07,VN02151,1
+MED00447,HCF0187,Medication-E,5 ml,evening,changed,2026-08-06,VN01069,1
+MED00448,HCF0080,Medication-G,2 tablets,as needed,active,2026-02-27,VN01271,1
+MED00449,HCF0178,Medication-G,1 tablet,once daily,discontinued,2026-07-27,VN00379,1
+MED00450,HCF0197,Medication-E,5 ml,morning;evening,active,2026-08-05,VN01068,1
+MED00451,HCF0012,Medication-G,2 tablets,once daily,active,2026-10-24,VN00473,1
+MED00452,HCF0073,Medication-A,as recorded,morning,active,2026-02-22,VN00744,1
+MED00453,HCF0031,Medication-G,5 ml,morning,active,2026-03-03,VN00437,1
+MED00454,HCF0047,Medication-D,5 ml,morning,active,2026-06-15,VN00559,1
+MED00455,HCF0028,Medication-C,5 ml,evening,active,2026-06-15,VN01902,1
+MED00456,HCF0249,Medication-B,1 tablet,morning;evening,active,2026-05-14,VN01886,1
+MED00457,HCF0095,Medication-G,2 tablets,as needed,active,2026-06-23,VN01681,1
+MED00458,HCF0126,Medication-E,as recorded,morning;evening,changed,2026-05-05,VN02221,1
+MED00459,HCF0024,Medication-G,as recorded,as needed,active,2026-09-09,VN01916,1
+MED00460,HCF0105,Medication-G,5 ml,once daily,active,2026-01-20,VN02163,1
+MED00461,HCF0106,Medication-C,2 tablets,morning,active,2026-06-05,VN00197,1
+MED00462,HCF0124,Medication-A,5 ml,morning;evening,active,2026-06-28,VN00360,1
+MED00463,HCF0127,Medication-B,1 tablet,evening,active,2026-09-14,VN00315,1
+MED00464,HCF0037,Medication-B,2 tablets,evening,changed,2026-03-07,VN00535,1
+MED00465,HCF0188,Medication-E,as recorded,evening,active,2026-02-07,VN02254,1
+MED00466,HCF0109,Medication-E,as recorded,as needed,active,2026-07-29,VN00241,1
+MED00467,HCF0017,Medication-B,5 ml,morning,active,2026-03-10,VN01551,1
+MED00468,HCF0006,Medication-E,5 ml,evening,active,2026-10-23,VN01831,1
+MED00469,HCF0207,Medication-C,1 tablet,once daily,active,2026-08-24,VN00624,1
+MED00470,HCF0060,Medication-F,2 tablets,morning,active,2026-06-17,VN00779,1
+MED00471,HCF0205,Medication-A,as recorded,as needed,active,2026-06-13,VN01026,1
+MED00472,HCF0105,Medication-A,1 tablet,as needed,active,2026-05-24,VN00180,1
+MED00473,HCF0165,Medication-F,1 tablet,once daily,discontinued,2026-10-24,VN00161,1
+MED00474,HCF0112,Medication-G,as recorded,once daily,active,2026-01-31,VN01942,1
+MED00475,HCF0107,Medication-C,1 tablet,once daily,active,2026-07-26,VN01571,1
+MED00476,HCF0070,Medication-A,as recorded,evening,active,2026-05-05,VN00765,1
+MED00477,HCF0033,Medication-D,2 tablets,morning,active,2026-10-16,VN00686,1
+MED00478,HCF0137,Medication-B,2 tablets,as needed,discontinued,2026-04-10,VN01809,1
+MED00479,HCF0238,Medication-D,1 tablet,morning,active,2026-08-18,VN02039,1
+MED00480,HCF0065,Medication-C,1 tablet,evening,discontinued,2026-05-24,VN00849,1
+MED00481,HCF0014,Medication-B,2 tablets,once daily,active,2026-05-10,VN01208,1
+MED00482,HCF0090,Medication-F,1 tablet,morning,active,2026-05-10,VN02465,1
+MED00483,HCF0221,Medication-E,5 ml,morning,active,2026-04-05,VN00651,1
+MED00484,HCF0024,Medication-F,as recorded,morning,active,2026-07-11,VN01116,1
+MED00485,HCF0095,Medication-F,1 tablet,as needed,active,2026-08-23,VN01579,1
+MED00486,HCF0174,Medication-B,2 tablets,morning;evening,changed,2026-08-10,VN02298,1
+MED00487,HCF0205,Medication-C,1 tablet,once daily,changed,2026-07-23,VN00061,1
+MED00488,HCF0079,Medication-G,1 tablet,once daily,active,2026-04-27,VN02445,1
+MED00489,HCF0173,Medication-D,2 tablets,morning;evening,active,2026-09-10,VN00211,1
+MED00490,HCF0249,Medication-C,as recorded,evening,active,2026-10-17,VN02158,1
+MED00491,HCF0027,Medication-A,2 tablets,morning,discontinued,2026-04-08,VN01601,1
+MED00492,HCF0062,Medication-A,5 ml,morning,active,2026-10-31,VN01106,1
+MED00493,HCF0180,Medication-C,1 tablet,evening,changed,2026-08-31,VN02321,1
+MED00494,HCF0144,Medication-A,as recorded,once daily,active,2026-08-07,VN00434,1
+MED00495,HCF0213,Medication-A,as recorded,morning;evening,active,2026-07-06,VN02065,1
+MED00496,HCF0004,Medication-A,2 tablets,evening,active,2026-04-29,VN00925,1
+MED00497,HCF0232,Medication-A,as recorded,as needed,active,2026-01-12,VN01476,1
+MED00498,HCF0216,Medication-G,2 tablets,morning,active,2026-12-07,VN00204,1
+MED00499,HCF0118,Medication-F,as recorded,morning,active,2026-06-30,VN00746,1
+MED00500,HCF0085,Medication-F,as recorded,as needed,changed,2026-07-30,VN01621,1
+MED00501,HCF0030,Medication-E,2 tablets,as needed,active,2026-06-12,VN02460,1
+MED00502,HCF0049,Medication-E,2 tablets,once daily,active,2026-02-06,VN00739,1
+MED00503,HCF0218,Medication-E,5 ml,morning,active,2026-09-10,VN01936,1
+MED00504,HCF0108,Medication-F,2 tablets,evening,discontinued,2026-06-03,VN00546,1
+MED00505,HCF0097,Medication-F,1 tablet,evening,active,2026-10-20,VN01594,1
+MED00506,HCF0143,Medication-A,5 ml,evening,active,2026-03-16,VN02479,1
+MED00507,HCF0083,Medication-B,1 tablet,morning,active,2026-03-14,VN01599,1
+MED00508,HCF0045,Medication-F,2 tablets,as needed,active,2026-03-30,VN00321,1
+MED00509,HCF0071,Medication-D,5 ml,once daily,active,2026-10-20,VN01747,1
+MED00510,HCF0125,Medication-D,5 ml,as needed,discontinued,2026-05-05,VN00572,1
+MED00511,HCF0098,Medication-A,1 tablet,evening,active,2026-01-05,VN00883,1
+MED00512,HCF0160,Medication-F,5 ml,as needed,active,2026-08-18,VN00620,1
+MED00513,HCF0045,Medication-F,2 tablets,as needed,active,2026-02-05,VN02182,1
+MED00514,HCF0171,Medication-C,5 ml,morning,active,2026-01-20,VN01602,1
+MED00515,HCF0036,Medication-E,2 tablets,evening,discontinued,2026-09-20,VN02131,1
+MED00516,HCF0218,Medication-D,1 tablet,evening,active,2026-02-17,VN00796,1
+MED00517,HCF0041,Medication-G,as recorded,evening,active,2026-05-22,VN00889,1
+MED00518,HCF0208,Medication-A,2 tablets,evening,active,2026-03-11,VN01027,1
+MED00519,HCF0055,Medication-G,as recorded,morning,active,2026-08-29,VN02457,1
+MED00520,HCF0110,Medication-D,1 tablet,once daily,active,2026-11-20,VN00865,1
+MED00521,HCF0226,Medication-G,2 tablets,morning,active,2026-01-04,VN00673,1
+MED00522,HCF0073,Medication-G,1 tablet,as needed,discontinued,2026-08-05,VN00510,1
+MED00523,HCF0096,Medication-A,1 tablet,morning,active,2026-03-10,VN00097,1
+MED00524,HCF0049,Medication-A,5 ml,evening,active,2026-04-12,VN00739,1
+MED00525,HCF0017,Medication-G,2 tablets,as needed,active,2026-11-18,VN01926,1
+MED00526,HCF0040,Medication-B,5 ml,evening,active,2026-06-20,VN01661,1
+MED00527,HCF0142,Medication-B,as recorded,as needed,active,2026-08-03,VN00996,1
+MED00528,HCF0053,Medication-G,as recorded,evening,active,2026-06-04,VN01499,1
+MED00529,HCF0003,Medication-A,5 ml,evening,active,2026-02-22,VN02407,1
+MED00530,HCF0117,Medication-A,2 tablets,evening,discontinued,2026-08-22,VN01708,1
+MED00531,HCF0234,Medication-E,5 ml,morning;evening,active,2026-01-10,VN02202,1
+MED00532,HCF0063,Medication-A,5 ml,as needed,active,2026-05-10,VN01740,1
+MED00533,HCF0067,Medication-D,2 tablets,once daily,active,2026-08-15,VN02162,1
+MED00534,HCF0040,Medication-A,5 ml,morning,active,2026-06-08,VN00088,1
+MED00535,HCF0137,Medication-E,as recorded,morning,active,2026-09-18,VN01135,1
+MED00536,HCF0235,Medication-A,5 ml,as needed,discontinued,2026-03-22,VN02360,1
+MED00537,HCF0120,Medication-A,as recorded,morning,active,2026-10-11,VN00374,1
+MED00538,HCF0031,Medication-C,as recorded,morning;evening,active,2026-07-04,VN01034,1
+MED00539,HCF0089,Medication-D,2 tablets,morning,active,2026-07-22,VN01108,1
+MED00540,HCF0197,Medication-E,as recorded,as needed,active,2026-01-13,VN00107,1
+MED00541,HCF0111,Medication-A,1 tablet,morning;evening,active,2026-06-14,VN00117,1
+MED00542,HCF0067,Medication-B,2 tablets,evening,active,2026-09-01,VN01095,1
+MED00543,HCF0048,Medication-E,as recorded,evening,active,2026-05-30,VN00614,1
+MED00544,HCF0057,Medication-C,2 tablets,evening,discontinued,2026-02-02,VN00159,1
+MED00545,HCF0145,Medication-D,2 tablets,once daily,active,2026-08-11,VN00935,1
+MED00546,HCF0250,Medication-C,5 ml,as needed,discontinued,2026-09-30,VN00243,1
+MED00547,HCF0051,Medication-B,5 ml,morning,changed,2026-11-16,VN00639,1
+MED00548,HCF0221,Medication-G,as recorded,evening,active,2026-10-16,VN00651,1
+MED00549,HCF0064,Medication-B,as recorded,as needed,active,2026-01-30,VN01735,1
+MED00550,HCF0129,Medication-A,2 tablets,as needed,active,2026-06-01,VN00591,1
+MED00551,HCF0127,Medication-C,5 ml,as needed,active,2026-12-05,VN01053,1
+MED00552,HCF0181,Medication-E,5 ml,morning;evening,active,2026-03-09,VN01931,1
+MED00553,HCF0067,Medication-G,as recorded,morning;evening,discontinued,2026-07-26,VN02330,1
+MED00554,HCF0108,Medication-B,1 tablet,morning,active,2026-07-13,VN02491,1
+MED00555,HCF0155,Medication-F,1 tablet,morning;evening,active,2026-05-20,VN01772,1
+MED00556,HCF0023,Medication-A,5 ml,morning,active,2026-07-10,VN01854,1
+MED00557,HCF0009,Medication-F,as recorded,morning,active,2026-08-10,VN01172,1
+MED00558,HCF0023,Medication-E,as recorded,once daily,active,2026-12-16,VN01356,1
+MED00559,HCF0236,Medication-A,1 tablet,once daily,active,2026-11-08,VN00903,1
+MED00560,HCF0188,Medication-A,1 tablet,evening,active,2026-07-30,VN01612,1
+MED00561,HCF0206,Medication-F,2 tablets,evening,changed,2026-08-18,VN01919,1
+MED00562,HCF0059,Medication-A,2 tablets,morning,active,2026-11-22,VN01754,1
+MED00563,HCF0077,Medication-A,2 tablets,morning;evening,discontinued,2026-05-10,VN01502,1
+MED00564,HCF0045,Medication-G,2 tablets,evening,active,2026-11-21,VN02024,1
+MED00565,HCF0108,Medication-E,1 tablet,morning;evening,active,2026-11-03,VN00162,1
+MED00566,HCF0035,Medication-A,5 ml,morning,active,2026-10-14,VN00119,1
+MED00567,HCF0040,Medication-E,1 tablet,morning,changed,2026-04-15,VN02434,1
+MED00568,HCF0228,Medication-C,as recorded,morning,active,2026-08-20,VN02094,1
+MED00569,HCF0055,Medication-D,as recorded,as needed,active,2026-08-26,VN00798,1
+MED00570,HCF0131,Medication-A,as recorded,evening,active,2026-01-23,VN00427,1
+MED00571,HCF0176,Medication-A,2 tablets,morning,active,2026-10-01,VN00135,1
+MED00572,HCF0111,Medication-C,as recorded,morning,active,2026-06-22,VN02410,1
+MED00573,HCF0228,Medication-B,1 tablet,evening,active,2026-01-18,VN01138,1
+MED00574,HCF0040,Medication-F,5 ml,as needed,active,2026-01-02,VN01686,1
+MED00575,HCF0247,Medication-F,5 ml,once daily,discontinued,2026-07-09,VN01833,1
+MED00576,HCF0065,Medication-D,5 ml,morning;evening,changed,2026-09-25,VN02433,1
+MED00577,HCF0191,Medication-G,5 ml,as needed,active,2026-09-03,VN01736,1
+MED00578,HCF0194,Medication-F,1 tablet,morning,active,2026-06-12,VN01794,1
+MED00579,HCF0158,Medication-G,as recorded,evening,active,2026-09-13,VN01618,1
+MED00580,HCF0038,Medication-B,2 tablets,as needed,changed,2026-03-27,VN00963,1
+MED00581,HCF0093,Medication-F,2 tablets,morning;evening,active,2026-09-10,VN00330,1
+MED00582,HCF0173,Medication-A,1 tablet,morning,active,2026-07-18,VN01012,1
+MED00583,HCF0184,Medication-D,as recorded,evening,active,2026-02-15,VN00308,1
+MED00584,HCF0047,Medication-C,2 tablets,as needed,discontinued,2026-05-17,VN00529,1
+MED00585,HCF0177,Medication-G,1 tablet,morning;evening,active,2026-07-23,VN01889,1
+MED00586,HCF0127,Medication-C,2 tablets,morning;evening,discontinued,2026-02-06,VN01227,1
+MED00587,HCF0204,Medication-B,as recorded,morning;evening,active,2026-03-10,VN00112,1
+MED00588,HCF0145,Medication-E,as recorded,evening,active,2026-02-19,VN00516,1
+MED00589,HCF0233,Medication-E,5 ml,morning,active,2026-03-07,VN01983,1
+MED00590,HCF0189,Medication-C,2 tablets,morning,active,2026-04-13,VN00728,1
+MED00591,HCF0194,Medication-D,as recorded,evening,active,2026-06-25,VN01794,1
+MED00592,HCF0003,Medication-A,1 tablet,as needed,active,2026-12-13,VN01289,1
+MED00593,HCF0011,Medication-D,1 tablet,morning,active,2026-10-08,VN01021,1
+MED00594,HCF0108,Medication-E,1 tablet,morning;evening,discontinued,2026-07-03,VN00546,1
+MED00595,HCF0201,Medication-D,1 tablet,evening,active,2026-07-26,VN01890,1
+MED00596,HCF0023,Medication-C,5 ml,evening,discontinued,2026-11-15,VN02487,1
+MED00597,HCF0082,Medication-G,1 tablet,once daily,active,2026-08-19,VN00740,1
+MED00598,HCF0181,Medication-E,5 ml,once daily,changed,2026-08-02,VN01887,1
+MED00599,HCF0042,Medication-A,1 tablet,once daily,changed,2026-02-26,VN01111,1
+MED00600,HCF0227,Medication-D,1 tablet,as needed,active,2026-04-09,VN02170,1
+MED00601,HCF0125,Medication-F,as recorded,morning,changed,2026-05-18,VN01263,1
+MED00602,HCF0187,Medication-D,2 tablets,as needed,discontinued,2026-08-08,VN00986,1
+MED00603,HCF0054,Medication-G,as recorded,morning,active,2026-11-06,VN02181,1
+MED00604,HCF0101,Medication-A,as recorded,once daily,active,2026-09-04,VN01914,1
+MED00605,HCF0052,Medication-G,5 ml,morning;evening,active,2026-03-18,VN02283,1
+MED00606,HCF0117,Medication-E,1 tablet,morning,active,2026-12-11,VN02046,1
+MED00607,HCF0124,Medication-C,2 tablets,morning;evening,active,2026-07-13,VN00999,1
+MED00608,HCF0211,Medication-G,5 ml,morning;evening,active,2026-12-01,VN00561,1
+MED00609,HCF0007,Medication-C,5 ml,once daily,active,2026-07-22,VN02349,1
+MED00610,HCF0109,Medication-B,5 ml,evening,active,2026-11-05,VN00439,1
+MED00611,HCF0108,Medication-G,2 tablets,morning,active,2026-07-29,VN01420,1
+MED00612,HCF0051,Medication-E,2 tablets,evening,active,2026-07-21,VN00461,1
+MED00613,HCF0240,Medication-C,2 tablets,as needed,active,2026-03-06,VN01706,1
+MED00614,HCF0129,Medication-E,1 tablet,morning,active,2026-04-19,VN01727,1
+MED00615,HCF0137,Medication-A,5 ml,once daily,discontinued,2026-11-24,VN00175,1
+MED00616,HCF0077,Medication-G,1 tablet,evening,discontinued,2026-06-16,VN01139,1
+MED00617,HCF0077,Medication-F,5 ml,once daily,discontinued,2026-05-04,VN00983,1
+MED00618,HCF0025,Medication-D,1 tablet,morning,changed,2026-09-23,VN01350,1
+MED00619,HCF0038,Medication-C,5 ml,as needed,active,2026-12-01,VN02480,1
+MED00620,HCF0167,Medication-A,2 tablets,morning;evening,active,2026-06-08,VN01613,1
+MED00621,HCF0056,Medication-A,5 ml,morning,active,2026-11-30,VN00409,1
+MED00622,HCF0151,Medication-B,2 tablets,once daily,changed,2026-10-17,VN02472,1
+MED00623,HCF0176,Medication-D,as recorded,morning;evening,active,2026-11-29,VN00840,1
+MED00624,HCF0248,Medication-E,5 ml,as needed,active,2026-03-18,VN00031,1
+MED00625,HCF0184,Medication-A,2 tablets,morning,active,2026-09-03,VN02405,1
+MED00626,HCF0112,Medication-F,1 tablet,morning;evening,active,2026-06-21,VN01327,1
+MED00627,HCF0080,Medication-A,2 tablets,as needed,active,2026-10-01,VN01836,1
+MED00628,HCF0095,Medication-E,2 tablets,morning;evening,active,2026-02-14,VN01579,1
+MED00629,HCF0131,Medication-F,1 tablet,morning;evening,active,2026-12-12,VN02475,1
+MED00630,HCF0135,Medication-A,as recorded,morning,active,2026-02-09,VN01198,1
+MED00631,HCF0118,Medication-E,5 ml,morning;evening,active,2026-10-16,VN01525,1
+MED00632,HCF0062,Medication-C,2 tablets,evening,active,2026-01-29,VN00455,1
+MED00633,HCF0007,Medication-D,2 tablets,once daily,discontinued,2026-09-13,VN01642,1
+MED00634,HCF0025,Medication-A,5 ml,morning;evening,active,2026-10-12,VN01212,1
+MED00635,HCF0063,Medication-C,1 tablet,morning,active,2026-11-18,VN00590,1
+MED00636,HCF0108,Medication-E,2 tablets,morning;evening,active,2026-12-16,VN01420,1
+MED00637,HCF0072,Medication-B,as recorded,morning,discontinued,2026-09-29,VN02391,1
+MED00638,HCF0103,Medication-B,1 tablet,morning;evening,active,2026-08-25,VN01700,1
+MED00639,HCF0096,Medication-F,1 tablet,morning;evening,active,2026-11-19,VN00298,1
+MED00640,HCF0243,Medication-C,5 ml,morning;evening,active,2026-10-17,VN00928,1
+MED00641,HCF0174,Medication-F,as recorded,as needed,active,2026-04-23,VN01124,1
+MED00642,HCF0226,Medication-E,as recorded,evening,active,2026-08-04,VN01855,1
+MED00643,HCF0062,Medication-C,1 tablet,as needed,active,2026-12-07,VN01396,1
+MED00644,HCF0047,Medication-B,1 tablet,as needed,active,2026-04-08,VN00316,1
+MED00645,HCF0033,Medication-F,as recorded,as needed,active,2026-08-08,VN00277,1
+MED00646,HCF0108,Medication-D,1 tablet,as needed,discontinued,2026-03-30,VN02491,1
+MED00647,HCF0070,Medication-F,1 tablet,evening,active,2026-11-22,VN02358,1
+MED00648,HCF0139,Medication-C,2 tablets,morning;evening,active,2026-09-05,VN01056,1
+MED00649,HCF0243,Medication-E,1 tablet,evening,discontinued,2026-07-25,VN01559,1
+MED00650,HCF0094,Medication-C,1 tablet,once daily,active,2026-08-15,VN00731,1
+MED00651,HCF0239,Medication-G,5 ml,morning,changed,2026-01-15,VN02156,1
+MED00652,HCF0209,Medication-E,as recorded,morning,active,2026-04-20,VN01309,1
+MED00653,HCF0194,Medication-D,1 tablet,morning,changed,2026-06-01,VN00043,1
+MED00654,HCF0208,Medication-G,1 tablet,once daily,active,2026-05-10,VN01027,1
+MED00655,HCF0011,Medication-F,1 tablet,morning,active,2026-02-07,VN00831,1
+MED00656,HCF0124,Medication-C,5 ml,as needed,active,2026-10-26,VN00897,1
+MED00657,HCF0098,Medication-E,5 ml,morning;evening,active,2026-04-10,VN00960,1
+MED00658,HCF0108,Medication-D,as recorded,morning,active,2026-02-21,VN01158,1
+MED00659,HCF0207,Medication-E,1 tablet,once daily,discontinued,2026-10-29,VN00976,1
+MED00660,HCF0234,Medication-F,1 tablet,morning;evening,discontinued,2026-07-26,VN02335,1
+MED00661,HCF0145,Medication-D,2 tablets,morning;evening,active,2026-08-04,VN00869,1
+MED00662,HCF0082,Medication-F,2 tablets,as needed,active,2026-02-08,VN00740,1
+MED00663,HCF0033,Medication-E,5 ml,morning,active,2026-05-03,VN01307,1
+MED00664,HCF0024,Medication-D,2 tablets,as needed,active,2026-10-30,VN01153,1
+MED00665,HCF0051,Medication-G,2 tablets,morning,active,2026-09-10,VN01372,1
+MED00666,HCF0200,Medication-E,1 tablet,once daily,active,2026-10-26,VN01487,1
+MED00667,HCF0186,Medication-F,2 tablets,morning,active,2026-10-02,VN00829,1
+MED00668,HCF0135,Medication-E,1 tablet,morning;evening,changed,2026-01-08,VN00912,1
+MED00669,HCF0059,Medication-B,1 tablet,once daily,discontinued,2026-12-11,VN00552,1
+MED00670,HCF0062,Medication-A,2 tablets,as needed,active,2026-09-02,VN01106,1
+MED00671,HCF0152,Medication-D,1 tablet,morning;evening,changed,2026-05-14,VN00530,1
+MED00672,HCF0182,Medication-E,1 tablet,morning,discontinued,2026-05-20,VN00181,1
+MED00673,HCF0243,Medication-B,2 tablets,as needed,active,2026-06-02,VN01559,1
+MED00674,HCF0118,Medication-B,2 tablets,as needed,discontinued,2026-06-28,VN01525,1
+MED00675,HCF0170,Medication-D,5 ml,evening,active,2026-05-14,VN02342,1
+MED00676,HCF0104,Medication-G,5 ml,morning;evening,active,2026-10-26,VN01620,1
+MED00677,HCF0108,Medication-D,1 tablet,as needed,active,2026-04-03,VN00418,1
+MED00678,HCF0143,Medication-B,as recorded,morning;evening,changed,2026-05-08,VN00734,1
+MED00679,HCF0040,Medication-G,2 tablets,morning,active,2026-11-18,VN02434,1
+MED00680,HCF0042,Medication-F,2 tablets,morning,active,2026-07-06,VN01111,1
+MED00681,HCF0244,Medication-C,1 tablet,morning,changed,2026-03-11,VN02401,1
+MED00682,HCF0169,Medication-F,1 tablet,evening,active,2026-08-12,VN00238,1
+MED00683,HCF0086,Medication-F,5 ml,once daily,discontinued,2026-11-21,VN01527,1
+MED00684,HCF0237,Medication-A,2 tablets,as needed,active,2026-04-27,VN01763,1
+MED00685,HCF0179,Medication-A,2 tablets,morning,active,2026-04-09,VN01872,1
+MED00686,HCF0248,Medication-F,2 tablets,morning;evening,active,2026-12-02,VN00284,1
+MED00687,HCF0230,Medication-C,1 tablet,as needed,active,2026-03-23,VN01935,1
+MED00688,HCF0095,Medication-G,5 ml,once daily,changed,2026-02-10,VN02005,1
+MED00689,HCF0205,Medication-F,1 tablet,as needed,active,2026-02-05,VN00256,1
+MED00690,HCF0143,Medication-G,5 ml,once daily,active,2026-06-21,VN01206,1
+MED00691,HCF0108,Medication-A,2 tablets,morning,active,2026-10-13,VN02491,1
+MED00692,HCF0099,Medication-E,1 tablet,as needed,active,2026-07-12,VN02106,1
+MED00693,HCF0232,Medication-A,2 tablets,evening,active,2026-05-30,VN01711,1
+MED00694,HCF0002,Medication-B,2 tablets,morning,active,2026-10-17,VN01925,1
+MED00695,HCF0199,Medication-C,5 ml,as needed,active,2026-09-19,VN01937,1
+MED00696,HCF0206,Medication-D,2 tablets,as needed,active,2026-03-19,VN00554,1
+MED00697,HCF0182,Medication-C,1 tablet,morning;evening,active,2026-09-03,VN00358,1
+MED00698,HCF0061,Medication-C,5 ml,morning,active,2026-11-26,VN00303,1
+MED00699,HCF0098,Medication-C,1 tablet,evening,active,2026-11-01,VN01382,1
+MED00700,HCF0048,Medication-A,5 ml,as needed,active,2026-11-21,VN01610,1
+MED00701,HCF0046,Medication-C,2 tablets,as needed,active,2026-07-22,VN01473,1
+MED00702,HCF0094,Medication-A,as recorded,morning;evening,discontinued,2026-07-25,VN01730,1
+MED00703,HCF0193,Medication-F,as recorded,morning;evening,active,2026-06-24,VN01425,1
+MED00704,HCF0176,Medication-F,1 tablet,once daily,discontinued,2026-05-04,VN00922,1
+MED00705,HCF0089,Medication-B,1 tablet,morning;evening,active,2026-05-01,VN00419,1
+MED00706,HCF0056,Medication-C,5 ml,morning,active,2026-02-05,VN00504,1
+MED00707,HCF0188,Medication-B,1 tablet,morning;evening,active,2026-01-22,VN02254,1
+MED00708,HCF0104,Medication-G,as recorded,evening,active,2026-10-02,VN01213,1
+MED00709,HCF0215,Medication-E,1 tablet,evening,active,2026-05-03,VN01243,1
+MED00710,HCF0229,Medication-F,5 ml,evening,active,2026-09-23,VN02314,1
+MED00711,HCF0107,Medication-E,2 tablets,as needed,active,2026-03-24,VN02091,1
+MED00712,HCF0090,Medication-C,1 tablet,morning,active,2026-02-26,VN01850,1
+MED00713,HCF0050,Medication-B,2 tablets,morning,active,2026-08-25,VN00082,1
+MED00714,HCF0143,Medication-G,as recorded,as needed,active,2026-08-07,VN00734,1
+MED00715,HCF0113,Medication-A,5 ml,morning;evening,discontinued,2026-10-17,VN01949,1
+MED00716,HCF0047,Medication-E,5 ml,evening,changed,2026-10-17,VN02090,1
+MED00717,HCF0215,Medication-B,1 tablet,evening,active,2026-08-02,VN00595,1
+MED00718,HCF0118,Medication-E,1 tablet,morning,active,2026-07-29,VN00732,1
+MED00719,HCF0113,Medication-A,as recorded,morning;evening,active,2026-01-18,VN01645,1
+MED00720,HCF0082,Medication-G,1 tablet,evening,discontinued,2026-02-01,VN00369,1
+MED00721,HCF0116,Medication-F,as recorded,morning;evening,active,2026-11-23,VN00471,1
+MED00722,HCF0035,Medication-C,2 tablets,morning;evening,discontinued,2026-07-07,VN00119,1
+MED00723,HCF0232,Medication-A,5 ml,as needed,active,2026-10-06,VN01453,1
+MED00724,HCF0241,Medication-F,5 ml,evening,active,2026-05-23,VN02045,1
+MED00725,HCF0224,Medication-B,1 tablet,morning;evening,active,2026-11-20,VN00384,1
+MED00726,HCF0055,Medication-A,1 tablet,once daily,active,2026-12-12,VN00798,1
+MED00727,HCF0146,Medication-G,5 ml,as needed,discontinued,2026-11-02,VN01314,1
+MED00728,HCF0212,Medication-A,5 ml,evening,active,2026-03-12,VN00099,1
+MED00729,HCF0131,Medication-A,1 tablet,morning,active,2026-02-15,VN01609,1
+MED00730,HCF0159,Medication-F,2 tablets,morning,changed,2026-05-17,VN02390,1
+MED00731,HCF0171,Medication-B,2 tablets,evening,active,2026-11-23,VN01602,1
+MED00732,HCF0136,Medication-F,1 tablet,once daily,active,2026-02-06,VN01462,1
+MED00733,HCF0023,Medication-C,as recorded,evening,active,2026-05-03,VN01632,1
+MED00734,HCF0249,Medication-D,2 tablets,as needed,active,2026-01-05,VN01536,1
+MED00735,HCF0052,Medication-D,as recorded,once daily,discontinued,2026-02-16,VN01306,1
+MED00736,HCF0109,Medication-A,1 tablet,morning,active,2026-02-19,VN01192,1
+MED00737,HCF0136,Medication-C,1 tablet,once daily,discontinued,2026-03-27,VN00512,1
+MED00738,HCF0034,Medication-A,as recorded,evening,active,2026-12-15,VN01292,1
+MED00739,HCF0136,Medication-D,5 ml,once daily,active,2026-08-15,VN01103,1
+MED00740,HCF0193,Medication-E,1 tablet,as needed,active,2026-11-11,VN00555,1
+MED00741,HCF0056,Medication-E,as recorded,once daily,active,2026-10-31,VN00988,1
+MED00742,HCF0004,Medication-E,1 tablet,as needed,active,2026-12-01,VN02145,1
+MED00743,HCF0009,Medication-D,5 ml,as needed,active,2026-01-16,VN00475,1
+MED00744,HCF0218,Medication-F,5 ml,as needed,active,2026-05-31,VN00846,1
+MED00745,HCF0025,Medication-E,5 ml,as needed,changed,2026-05-18,VN02077,1
+MED00746,HCF0139,Medication-B,2 tablets,once daily,active,2026-04-09,VN00348,1
+MED00747,HCF0159,Medication-E,5 ml,once daily,active,2026-07-22,VN01725,1
+MED00748,HCF0097,Medication-G,5 ml,as needed,active,2026-08-30,VN01331,1
+MED00749,HCF0120,Medication-C,5 ml,morning;evening,discontinued,2026-08-21,VN02075,1
+MED00750,HCF0149,Medication-G,as recorded,as needed,active,2026-03-24,VN00357,1

@@ -1,0 +1,36 @@
+{
+  "project": "Kinly",
+  "dataset_version": "1.0.0",
+  "generated_at": "2026-12-18",
+  "random_seed": 20261218,
+  "data_status": "100% synthetic",
+  "real_personal_data_used": false,
+  "intended_use": [
+    "MVP pipeline development",
+    "model prototyping",
+    "API integration",
+    "controlled demonstrations"
+  ],
+  "prohibited_interpretations": [
+    "real-world caregiver suitability",
+    "clinical truth",
+    "actual Egyptian market prices",
+    "validated user behaviour"
+  ],
+  "generation": {
+    "matching": "10 candidate pairs per request; noisy latent-suitability function",
+    "handoff": "templated Arabic/English synthetic visit observations; reference rubric is unreviewed",
+    "fee": "transparent synthetic pricing function"
+  },
+  "review_requirements": [
+    "nurse or experienced caregiver reviews generation rules, sample notes and labels",
+    "team interviews calibrate fee assumptions and terminology",
+    "report all metrics as synthetic-data results"
+  ],
+  "splits": {
+    "matching": "by request_id",
+    "handoff": "by care_file_id",
+    "fee": "row-level fee request split"
+  },
+  "privacy": "All identities are pseudonymous synthetic IDs; no phone numbers, emails, exact addresses or identity documents are included."
+}
