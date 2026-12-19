@@ -27,7 +27,6 @@ fee-recommendation/
 ├── Dockerfile
 ├── artifacts/        fee_model_v1.joblib, fee_model_v1_metadata.json, fee_reference.json
 ├── notebooks/        full notebook (local) + Kaggle version
-├── scripts/          build_reference.py
 ├── src/              fee_features.py, fee_predictor.py, app.py
 ├── tests/            test_api.py
 └── docs/             integration.md   (for the platform team)
@@ -78,8 +77,7 @@ Model files depend on the library versions listed in the metadata (Python 3.12, 
 ## Retraining
 1. Run the notebook (`notebooks/kinly_fee_recommendation_kaggle.ipynb` on Kaggle, or the local one).
 2. Copy `fee_model_v1.joblib` and `fee_model_v1_metadata.json` into `artifacts/`.
-3. Run `python scripts/build_reference.py path/to/fee_requests.csv`.
-4. Run `pytest tests -q`, then bump the version if the model changed.
+3. Run `pytest tests -q`, then bump the version if the model changed.
 
 ## Limitations
 - Synthetic training data; real prices will differ. Recalibrate and validate over time with real bookings.
