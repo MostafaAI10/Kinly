@@ -1,0 +1,101 @@
+area_pricing_id,area,governorate,area_tier,period,median_fee_egp,sample_size_band,baseline_note
+AP001,Nasr City,Cairo,A,2026-Q1,415,low,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP002,Heliopolis,Cairo,A,2026-Q2,381,low,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP003,Maadi,Cairo,A,2026-Q3,422,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP004,New Cairo,Cairo,A,2026-Q4,395,low,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP005,Zamalek,Cairo,A,2026-Q1,391,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP006,Shubra,Cairo,B,2026-Q2,307,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP007,Ain Shams,Cairo,B,2026-Q3,408,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP008,Helwan,Cairo,B,2026-Q4,321,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP009,Dokki,Giza,A,2026-Q1,362,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP010,Mohandessin,Giza,A,2026-Q2,377,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP011,6th of October,Giza,B,2026-Q3,283,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP012,Haram,Giza,B,2026-Q4,371,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP013,Faisal,Giza,B,2026-Q1,337,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP014,Sheikh Zayed,Giza,A,2026-Q2,388,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP015,Zagazig,Sharqia,B,2026-Q3,325,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP016,10th of Ramadan,Sharqia,B,2026-Q4,306,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP017,Mansoura,Dakahlia,B,2026-Q1,316,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP018,Tanta,Gharbia,B,2026-Q2,341,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP019,Alexandria East,Alexandria,B,2026-Q3,346,low,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP020,Alexandria West,Alexandria,B,2026-Q4,371,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP021,Ismailia,Ismailia,B,2026-Q1,344,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP022,Suez,Suez,B,2026-Q2,338,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP023,Faiyum,Faiyum,C,2026-Q3,306,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP024,Beni Suef,Beni Suef,C,2026-Q4,270,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP025,Minya,Minya,C,2026-Q1,268,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP026,Nasr City,Cairo,A,2026-Q2,417,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP027,Heliopolis,Cairo,A,2026-Q3,423,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP028,Maadi,Cairo,A,2026-Q4,485,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP029,New Cairo,Cairo,A,2026-Q1,393,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP030,Zamalek,Cairo,A,2026-Q2,382,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP031,Shubra,Cairo,B,2026-Q3,373,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP032,Ain Shams,Cairo,B,2026-Q4,352,low,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP033,Helwan,Cairo,B,2026-Q1,338,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP034,Dokki,Giza,A,2026-Q2,389,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP035,Mohandessin,Giza,A,2026-Q3,447,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP036,6th of October,Giza,B,2026-Q4,252,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP037,Haram,Giza,B,2026-Q1,340,low,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP038,Faisal,Giza,B,2026-Q2,352,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP039,Sheikh Zayed,Giza,A,2026-Q3,421,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP040,Zagazig,Sharqia,B,2026-Q4,331,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP041,10th of Ramadan,Sharqia,B,2026-Q1,353,low,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP042,Mansoura,Dakahlia,B,2026-Q2,330,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP043,Tanta,Gharbia,B,2026-Q3,395,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP044,Alexandria East,Alexandria,B,2026-Q4,357,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP045,Alexandria West,Alexandria,B,2026-Q1,329,low,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP046,Ismailia,Ismailia,B,2026-Q2,300,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP047,Suez,Suez,B,2026-Q3,339,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP048,Faiyum,Faiyum,C,2026-Q4,305,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP049,Beni Suef,Beni Suef,C,2026-Q1,272,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP050,Minya,Minya,C,2026-Q2,297,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP051,Nasr City,Cairo,A,2026-Q3,399,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP052,Heliopolis,Cairo,A,2026-Q4,375,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP053,Maadi,Cairo,A,2026-Q1,432,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP054,New Cairo,Cairo,A,2026-Q2,447,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP055,Zamalek,Cairo,A,2026-Q3,455,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP056,Shubra,Cairo,B,2026-Q4,308,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP057,Ain Shams,Cairo,B,2026-Q1,341,low,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP058,Helwan,Cairo,B,2026-Q2,398,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP059,Dokki,Giza,A,2026-Q3,415,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP060,Mohandessin,Giza,A,2026-Q4,386,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP061,6th of October,Giza,B,2026-Q1,433,low,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP062,Haram,Giza,B,2026-Q2,320,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP063,Faisal,Giza,B,2026-Q3,357,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP064,Sheikh Zayed,Giza,A,2026-Q4,379,low,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP065,Zagazig,Sharqia,B,2026-Q1,280,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP066,10th of Ramadan,Sharqia,B,2026-Q2,338,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP067,Mansoura,Dakahlia,B,2026-Q3,432,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP068,Tanta,Gharbia,B,2026-Q4,333,low,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP069,Alexandria East,Alexandria,B,2026-Q1,376,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP070,Alexandria West,Alexandria,B,2026-Q2,344,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP071,Ismailia,Ismailia,B,2026-Q3,235,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP072,Suez,Suez,B,2026-Q4,387,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP073,Faiyum,Faiyum,C,2026-Q1,282,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP074,Beni Suef,Beni Suef,C,2026-Q2,252,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP075,Minya,Minya,C,2026-Q3,289,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP076,Nasr City,Cairo,A,2026-Q4,405,low,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP077,Heliopolis,Cairo,A,2026-Q1,447,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP078,Maadi,Cairo,A,2026-Q2,423,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP079,New Cairo,Cairo,A,2026-Q3,389,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP080,Zamalek,Cairo,A,2026-Q4,383,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP081,Shubra,Cairo,B,2026-Q1,355,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP082,Ain Shams,Cairo,B,2026-Q2,346,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP083,Helwan,Cairo,B,2026-Q3,357,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP084,Dokki,Giza,A,2026-Q4,394,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP085,Mohandessin,Giza,A,2026-Q1,421,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP086,6th of October,Giza,B,2026-Q2,342,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP087,Haram,Giza,B,2026-Q3,323,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP088,Faisal,Giza,B,2026-Q4,375,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP089,Sheikh Zayed,Giza,A,2026-Q1,368,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP090,Zagazig,Sharqia,B,2026-Q2,393,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP091,10th of Ramadan,Sharqia,B,2026-Q3,378,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP092,Mansoura,Dakahlia,B,2026-Q4,357,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP093,Tanta,Gharbia,B,2026-Q1,407,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP094,Alexandria East,Alexandria,B,2026-Q2,325,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP095,Alexandria West,Alexandria,B,2026-Q3,323,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP096,Ismailia,Ismailia,B,2026-Q4,386,low,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP097,Suez,Suez,B,2026-Q1,381,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP098,Faiyum,Faiyum,C,2026-Q2,356,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP099,Beni Suef,Beni Suef,C,2026-Q3,292,medium,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
+AP100,Minya,Minya,C,2026-Q4,354,high,Synthetic area median; replace/calibrate using ethically collected public data and interviews.
