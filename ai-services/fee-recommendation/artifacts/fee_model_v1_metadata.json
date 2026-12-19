@@ -1,0 +1,65 @@
+{
+  "name": "fee_recommendation",
+  "version": "1.0.0",
+  "approach": "LightGBM quantile regression on EGP/hour (alphas 0.1/0.5/0.9) + conformal calibration (CQR)",
+  "training_data": {
+    "file": "fee_requests.csv",
+    "rows": 5000,
+    "label_source": "synthetic_pricing_function_v1",
+    "note": "synthetic EGP estimates, not verified market prices",
+    "dataset_version": "1.0",
+    "data_card": "Datasets branch, fee_recommendation/ (see the data card there)"
+  },
+  "feature_schema": {
+    "features": [
+      "hours_per_shift",
+      "shift_type_code",
+      "care_complexity_score",
+      "medication_count",
+      "specialized_skill_required",
+      "caregiver_experience_years",
+      "certification_count",
+      "urgency_code",
+      "area_tier_code"
+    ],
+    "version": "1.0"
+  },
+  "params": {
+    "low": {
+      "learning_rate": 0.03,
+      "num_leaves": 7,
+      "trees": 735
+    },
+    "median": {
+      "learning_rate": 0.03,
+      "num_leaves": 7,
+      "trees": 623
+    },
+    "high": {
+      "learning_rate": 0.1,
+      "num_leaves": 7,
+      "trees": 262
+    }
+  },
+  "calibration": {
+    "qhat_egp_per_hour": 0.917,
+    "target_coverage": 0.8
+  },
+  "created": "2026-12-19",
+  "evaluation_test": {
+    "baseline_mae": 95.5,
+    "model_mae": 39.34,
+    "model_mape_pct": 5.08,
+    "coverage_raw_pct": 71.6,
+    "coverage_calibrated_pct": 80.4,
+    "avg_width_egp": 125.7
+  },
+  "runtime": {
+    "python": "3.13.18",
+    "lightgbm": "4.6.0",
+    "scikit-learn": "1.6.1",
+    "shap": "0.54.1",
+    "pandas": "2.3.3",
+    "numpy": "2.1.3"
+  }
+}
