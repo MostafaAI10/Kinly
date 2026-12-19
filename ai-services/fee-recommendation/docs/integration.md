@@ -16,7 +16,7 @@ Service: `POST /price` · proposed port **8003** (to be agreed with the team) ·
 | `care_complexity_score` | 1, 2, 3 (low, medium, high) | yes | derived from CareFile (see 4) |
 | `medication_count` | integer 0 to 30 | yes | number of Medication rows |
 | `specialized_skill_required` | 0 or 1 | yes | CareRequest required_skills |
-| `urgency` | `standard` / `soon` / `urgent` | yes | CareRequest |
+| `urgency` | `standard` / `soon` / `urgent` | yes | CareRequest urgency field (add it to the request form, or send `standard` if the platform has none) |
 | `area_tier` | `A` / `B` / `C` | yes | tier of the patient's area (see 4) |
 | `caregiver_experience_years` | number >= 0 | no | CaregiverProfile (leave out if no caregiver yet) |
 | `certification_count` | integer >= 0 | no | CaregiverProfile (leave out if no caregiver yet) |
@@ -33,8 +33,16 @@ Service: `POST /price` · proposed port **8003** (to be agreed with the team) ·
 | `care_request_id` | echo of the request value |
 
 ## 4. Mapping decisions to agree on (platform team)
-- **Area tier:** the platform needs a lookup from area to tier A/B/C. The tier is used, not the exact area.
-- **Care complexity score:** the care file needs a way to produce 1/2/3 (mobility level, number of medications, condition category).
+- **Area tier:** the platform maps the patient area to a tier A/B/C (the tier is used, not the exact area). The model was trained on these 25 areas only:
+
+| Tier | Areas |
+|---|---|
+| A | Dokki, Heliopolis, Maadi, Mohandessin, Nasr City, New Cairo, Sheikh Zayed, Zamalek |
+| B | 10th of Ramadan, 6th of October, Ain Shams, Alexandria East, Alexandria West, Faisal, Haram, Helwan, Ismailia, Mansoura, Shubra, Suez, Tanta, Zagazig |
+| C | Beni Suef, Faiyum, Minya |
+
+For any other area, the platform team must agree what to send (for example the tier of the closest area above).
+- **Care complexity score (1 = low, 2 = medium, 3 = high):** the training data has only this final label, with no rule behind it. Options: (a) the family chooses a care level when creating the care file (simplest), or (b) the back end derives it from the care file (mobility, conditions, medications) with a rule the team agrees.
 - **Skills:** `specialized_skill_required = 1` when the request needs any specialized skill.
 
 ## 5. When to call it
