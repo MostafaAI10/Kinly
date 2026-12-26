@@ -1,4 +1,4 @@
-# Caregiver Matching: Integration Guide (platform team)
+# Caregiver Matching: Integration Guide
 
 `POST /match`, port **8001** (proposed), JSON, called by the back end only.
 
