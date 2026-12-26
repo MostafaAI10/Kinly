@@ -17,8 +17,8 @@ from schemas import MatchRequest, MatchResponse
 ROOT = Path(__file__).resolve().parents[1]
 log = logging.getLogger("matching")
 DISCLAIMER = {
-    "en": "Ranking suggestions are decision support only (trained on synthetic data). People make the final choice.",
-    "ar": "ترتيب المرشحين اقتراح للمساعدة فقط (النموذج مدرب على بيانات اصطناعية). القرار النهائي لكم.",
+    "en": "",
+    "ar": "",
 }
 state: dict = {}
 

@@ -24,7 +24,7 @@ class Settings(BaseSettings):
     log_level: str = "INFO"
     log_json: bool = True
     default_language: Literal["ar", "en"] = "ar"
-    allowed_origins: str = "http://localhost:3000,http://localhost:5173"
+    allowed_origins: str = "http://localhost:3000,http://localhost:5173,http://localhost:8080"
 
     # Server
     backend_host: str = "0.0.0.0"  # noqa: S104

@@ -5,7 +5,7 @@
 **Project:** ML Graduation Project  
 **Institution:** Elsewedy University of Technology  
 **Date:** December 2026  
-**Active Branch:** `integration` (cut from `feature/app`, uniting the platform backend, bilingual React frontend, canonical `datasets/` v1.0.0, XGBoost Caregiver Matching service, and LightGBM CQR Fee Recommendation service)
+**Active Branch:** `integration` (cut from `feature/app`, uniting the platform backend, official bilingual React 19 + TanStack Start frontend from `feature/frontend`, canonical `datasets/` v1.0.0, XGBoost Caregiver Matching service, and LightGBM CQR Fee Recommendation service)
 
 > **Important:** All MVP datasets, seeded accounts, care records, visit notes, and model training tables are **100% synthetic**. Kinly provides decision support only — never medical diagnosis, treatment advice, emergency response, or binding market prices. Final decisions always remain with people.
 
@@ -15,10 +15,10 @@
 
 | Property | Value |
 |---|---|
-| **Platform Stack** | React 18 + TypeScript + Tailwind CSS (Arabic RTL / English LTR, Nginx proxy) · Python `3.12` FastAPI `0.115.14` + Gunicorn/Uvicorn · SQLAlchemy `2.0` (asyncpg) · Alembic `1.14.1` |
+| **Platform Stack** | React 19 + TanStack Start/Router/Query + Tailwind CSS v4 + Radix UI (Arabic RTL / English LTR, Nitro SSR) · Python `3.12` FastAPI `0.115.14` + Gunicorn/Uvicorn · SQLAlchemy `2.0` (asyncpg) · Alembic `1.14.1` |
 | **AI/ML Microservices** | `ai-services/caregiver-matching` (XGBoost `3.5.0` LambdaMART + TreeSHAP, port `8001`) · `ai-services/fee-recommendation` (LightGBM `4.6.0` CQR + SHAP `0.54.1`, port `8003`) · Grounded extractive Handoff pipeline inside backend (no external handoff branch yet) |
 | **Data & Infra** | PostgreSQL `16-alpine` (22 tables, 2 Alembic migrations) · Redis `7-alpine` (rate limiting + JWT JTI denylist) · Private S3 (`cgr.dev/chainguard/minio:latest`) · Canonical synthetic datasets packaged once under [datasets/](datasets/README.md) |
-| **Automated Tests** | **Backend:** **24 / 24 passed** (**13 unit + 11 integration**, **88%** statement coverage, 0 `ruff` errors) · **Matching:** **15 passed, 1 skipped** · **Fee:** **18 / 18 passed** · **Dataset Validator:** **PASS** |
+| **Automated Tests** | **Backend:** **24 / 24 passed** (**13 unit + 11 integration**, **88%** statement coverage, 0 `ruff` errors) · **Matching:** **15 passed, 1 skipped** · **Fee:** **18 / 18 passed** · **Frontend:** `oxlint` 0 errors, `tsc` 0 errors, `vitest` 1/1 passed, **18 / 18** `frontend/integration.md` live checklist passed · **Dataset Validator:** **PASS** |
 | **Live 7-Container Footprint** | **628.1 MiB** combined RAM (`frontend` 14.4 MiB, `backend` 254.1 MiB, `matching` 86.8 MiB, `fee` 139.6 MiB, `postgres` 63.4 MiB, `redis` 5.8 MiB, `minio` 64.1 MiB) |
 | **Interactive Endpoints** | Web App: `http://localhost:3000` · Swagger UI: `http://localhost:8000/docs` · Matching Docs: `http://localhost:8001/docs` · Fee Docs: `http://localhost:8003/docs` |
 
@@ -54,7 +54,7 @@ Every component in this integrated repository is explicitly classified below so 
 | Subsystem | Implementation Status | Default Runtime Path in Compose | Fallback / Degraded Path | Observability (`source_mode` / Logs) |
 |---|---|---|---|---|
 | **Platform Core & Auth** (`backend/`) | **Real production-grade code** | FastAPI + PostgreSQL 16 (22 tables) + Redis 7 + private Chainguard MinIO | Redis rate-limiter fail-open if Redis unreachable | Structured JSON logs, `audit_logs`, `/health`, `/ready`, `/metrics` |
-| **Bilingual Web Client** (`frontend/`) | **Real React + Tailwind SPA** | React 18 + TypeScript + Tailwind CSS (Arabic RTL / English LTR) served by Nginx, proxying `/api/*` to `backend:8000` | None — strictly consumes public `/api/v1/*` OpenAPI; never exposes `ML_INTERNAL_API_KEY` or internal service URLs | Verified zero internal secret leakage in compiled JS bundle |
+| **Bilingual Web Client** (`frontend/`) | **Real React 19 + TanStack Start app** *(from `feature/frontend`)* | React 19 + TanStack Start/Router/Query + Tailwind v4 + Radix UI (Arabic RTL / English LTR) served by Nitro on `:3000` in Docker (or `npm run dev` on `:8080`), talking strictly to `${VITE_API_BASE_URL}/api/v1/*` | None — strictly consumes public `/api/v1/*` OpenAPI; never exposes `ML_INTERNAL_API_KEY` or internal service URLs | 71 call sites audited (0 mismatches), `oxlint` 0 errors, 18/18 `frontend/integration.md` checklist verified live |
 | **Caregiver Matching** (`ai-services/caregiver-matching/`) | **Real learned-model service** | `backend` -> `POST http://matching:8001/match` with `X-Internal-API-Key` -> **XGBoost `3.5.0` `matching-ranker-v1.0.0`** + TreeSHAP EN/AR reasons (`source_mode: "external_service"`) | 1) If matching artifact fails SHA-256/load: service runs internal rule path (`source_mode: "rule_fallback"`) -> backend surfaces **`external_rule_fallback`**.<br>2) If service unreachable/401/5xx or `MATCHING_SERVICE_URL=""`: backend runs local 2-stage rule baseline -> **`baseline_fallback`** + explicit `fallback_reason`. | `source_mode`, `fallback_reason`, `match_feedback`, `ml_invocation_logs`, `/api/v1/admin/ml-monitoring` |
 | **Fee Recommendation** (`ai-services/fee-recommendation/`) | **Real learned-model service** | `backend` -> `POST http://fee:8003/price` with `X-Internal-API-Key` -> **LightGBM `4.6.0` CQR `1.0.0`** + SHAP `0.54.1` drivers + `notes` + native `flexible` shift midpoint (`source_mode: "external_service"`) | If service unreachable/401/5xx or `FEE_SERVICE_URL=""`: backend runs calibrated area-tier baseline -> **`baseline_fallback`** + explicit `fallback_reason` + fallback note. | `source_mode`, `notes`, `fallback_reason`, `ml_invocation_logs`, `/api/v1/admin/ml-monitoring` |
 | **Care-History Handoff** (`backend/app/services/ml_handoff_service.py`) | **Real 5-stage gateway + grounded extractive fallback** *(no external handoff microservice branch exists)* | **`baseline_fallback` active by default** (`HANDOFF_SERVICE_URL=""`): retrieves care file, meds & recent visit notes -> EN/AR PII redaction (`pii_redactor.py`) -> grounded extractive synthesis -> strict source-ID validation (`valid_source_reference_rate = 1.0`) -> `"not recorded"` / `"غير مسجل"` fill + mandatory disclaimer | Optional plug-in paths already wired for external `HANDOFF_SERVICE_URL` (`external_service`) or server-side `LLM_API_BASE_URL` + `LLM_API_KEY` (`external_llm`, `store: false`), always protected by PII redaction and source-ID hallucination rejection. | `source_mode`, `valid_source_reference_rate`, `pii_redactions_count`, `handoff_summaries`, `ml_invocation_logs` |
@@ -114,12 +114,12 @@ The team's canonical synthetic dataset package (**v1.0.0**, seed `20261218`) is 
 
 ## 3. Integrated System Architecture & Repository Layout
 
-Every browser request flows strictly through the Nginx frontend proxy to the FastAPI platform API (`/api/v1/*`). The browser never receives database credentials, private S3 root credentials, `ML_INTERNAL_API_KEY`, internal microservice hostnames, or external LLM keys.
+Every browser request flows strictly to the FastAPI platform API (`/api/v1/*` via `VITE_API_BASE_URL`). The browser never receives database credentials, private S3 root credentials, `ML_INTERNAL_API_KEY`, internal microservice hostnames, or external LLM keys.
 
 ```mermaid
 flowchart TB
-    subgraph Client["Presentation Layer (React 18 + Tailwind CSS · Arabic RTL & English LTR)"]
-        FE["kinly-frontend (Nginx :3000)<br/>Family · Caregiver · Admin Workspaces"]
+    subgraph Client["Presentation Layer (React 19 + TanStack Start + Tailwind v4 · Arabic RTL & English LTR)"]
+        FE["kinly-frontend (Nitro SSR :3000 / dev :8080)<br/>Landing · Family · Caregiver · Admin Routes"]
     end
 
     subgraph Platform["Trusted Platform Boundary (kinly-backend · FastAPI :8000)"]
@@ -157,9 +157,11 @@ Kinly/
 ├── .env.example                               # Full environment template (public + internal ML settings)
 ├── alembic.ini                                # Alembic configuration -> database/migrations
 ├── docker-compose.yml                         # 7-service orchestration (postgres, redis, minio, matching, fee, backend, frontend)
-├── frontend/                                  # React 18 + TypeScript + Tailwind CSS (Arabic RTL / English LTR)
-│   ├── Dockerfile / nginx.conf                # Multi-stage Node 22 build -> Nginx 1.27 SPA + /api/ proxy
-│   └── src/                                   # App, AuthView, FamilyWorkspace, CaregiverWorkspace, AdminWorkspace, MessagingPanel, i18n, api
+├── frontend/                                  # Official React 19 + TanStack Start + Tailwind v4 client (from feature/frontend)
+│   ├── README.md / integration.md             # Frontend runbook & 18-point backend integration guide
+│   ├── Dockerfile                             # Multi-stage Node 22-slim -> Nitro SSR server (.output/server/index.mjs)
+│   ├── public/images/                         # Editorial homepage & verification artwork
+│   └── src/                                   # routes/, components/, lib/ (api, auth, i18n, ar, types, vocab), assets/, test/
 ├── backend/                                   # FastAPI platform API (Python 3.12, Gunicorn/Uvicorn)
 │   ├── Dockerfile                             # Multi-stage non-root image (copies backend/, database/, datasets/)
 │   ├── pyproject.toml                         # Dependencies, Ruff, Pytest, greenlet coverage
@@ -311,7 +313,8 @@ Additional controls: **Argon2id** password hashing (`64 MiB`, `time_cost=2`), sh
 | **Dataset Integrity Validator** | `datasets/scripts/validate_dataset.py` over canonical `datasets/` | `python /datasets/scripts/validate_dataset.py` | **PASS** (all 8 FK, 10-candidates-per-request, interval-order, and split checks) |
 | **Alembic Migration Round-Trip** | `alembic downgrade 331bec084e5a && alembic upgrade head` inside `kinly-backend` | Verified on live `kinly-postgres` | **PASS** (`9b4e2f1c7a10 (head)`) |
 | **Container Seeding Without Git** | `seed_demo.py` & `seed_from_datasets.py` inside `kinly-backend` (confirmed `git` not installed) | `docker exec kinly-backend python /app/database/seeds/...` | **PASS** (idempotent) |
-| **Frontend TypeScript & Production Build** | `tsc --noEmit && vite build` inside `frontend/` & Docker multi-stage build | `npm run build` | **PASS** (0 TS errors; `dist/assets/index-*.js` 67.15 kB gzip, CSS 4.01 kB gzip) |
+| **Frontend Lint, Types, Tests & Build** | `oxlint`, `tsc --noEmit`, `vitest run`, `vite build` (TanStack Start + Nitro SSR) & `node:22-slim` Docker image | `cd frontend && npm run lint && npx tsc --noEmit && npm test && npm run build` | **PASS** (0 `oxlint` warnings/errors across 98 files, 0 TS errors, 1/1 `vitest` passed, SSR `200 OK` on `/`, `/login`, `/register`) |
+| **Frontend–Backend Contract & Live Checklist** | Automated audit of all 71 frontend API call sites + all 18 items in [frontend/integration.md](frontend/integration.md) Section 11 | Audited vs live `/openapi.json` + live HTTP/CORS run | **PASS** (60/60 unique routes matched, **18 / 18** checklist items passed incl. CORS `:8080`/`:3000`, refresh rotation, multipart PNG upload, browser-reachable signed URL, AR/EN RBAC `403`, logout JTI revocation) |
 
 ### 6.2 Live Full-Stack Path Verification Matrix (Every Path Proven Separately)
 
@@ -389,8 +392,8 @@ cd ai-services/fee-recommendation && pytest -v tests
 # Dataset integrity validation
 python datasets/scripts/validate_dataset.py
 
-# Frontend type-check & production build
-cd frontend && npm install && npm run build
+# Frontend lint, tests, dev server (http://localhost:8080) & production build (see frontend/README.md)
+cd frontend && npm install && npm run lint && npm test && npm run build
 ```
 
 ---

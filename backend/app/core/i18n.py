@@ -20,25 +20,13 @@ HANDOFF_DISCLAIMER: dict[Language, str] = {
 }
 
 FEE_DISCLAIMER: dict[Language, str] = {
-    "en": (
-        "Synthetic MVP guidance range in EGP, not a binding price. "
-        "Final rates are agreed directly between the family and caregiver."
-    ),
-    "ar": (
-        "نطاق إرشادي اصطناعي بالجنيه المصري وليس سعرًا ملزمًا. "
-        "يتم الاتفاق على الأجر النهائي مباشرة بين الأسرة ومقدم الرعاية."
-    ),
+    "en": "",
+    "ar": "",
 }
 
 MATCHING_DISCLAIMER: dict[Language, str] = {
-    "en": (
-        "AI/ML ranking suggestions are decision support only (trained/evaluated on synthetic MVP data). "
-        "Families make the final selection."
-    ),
-    "ar": (
-        "ترتيب مقدمي الرعاية هو أداة لدعم القرار فقط (مبني على بيانات اصطناعية للنموذج الأولي). "
-        "القرار النهائي يعود دائمًا للأسرة."
-    ),
+    "en": "",
+    "ar": "",
 }
 
 RED_FLAG_DISCLAIMER: dict[Language, str] = {
