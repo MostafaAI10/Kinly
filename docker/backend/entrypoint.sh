@@ -25,6 +25,11 @@ for attempt in range(1, 21):
         time.sleep(1)
 PY
 
+if [ "${AUTO_SEED_SHOWCASE:-true}" = "true" ] && [ "${APP_ENV:-development}" != "production" ]; then
+  echo "[kinly] Ensuring default showcase accounts (5 families, 5 caregivers, 5 admins) are seeded..."
+  python /app/database/seeds/seed_showcase.py
+fi
+
 echo "[kinly] Starting FastAPI server (${WORKERS:-2} workers on ${BACKEND_HOST:-0.0.0.0}:${BACKEND_PORT:-8000})..."
 cd /app/backend
 exec gunicorn app.main:app \

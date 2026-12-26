@@ -38,8 +38,10 @@ curl http://localhost:8000/ready
 curl http://localhost:8001/health   # {"status":"ok","model_version":"matching-ranker-v1.0.0","source_mode":"learned_model"}
 curl http://localhost:8003/health   # {"status":"ok","model_version":"1.0.0","source_mode":"learned_model"}
 
-# 4. Seed synthetic demo accounts + canonical packaged datasets (works inside container without git/.git)
-docker compose exec backend python /app/database/seeds/seed_demo.py
+# 4. Default showcase accounts (5 families, 5 caregivers, 5 admins + full demo scenario) are seeded
+#    automatically on container boot (AUTO_SEED_SHOWCASE=true in non-production). You can also re-run
+#    idempotently or load extra synthetic dataset rows (works inside container without git/.git):
+docker compose exec backend python /app/database/seeds/seed_showcase.py
 docker compose exec backend python /app/database/seeds/seed_from_datasets.py --limit-caregivers 60 --limit-care-files 30 --limit-requests 30
 ```
 
@@ -365,17 +367,15 @@ All 8 runtime paths below were verified live against the running 7-container Doc
 
 ---
 
-## 7. Synthetic Demo Accounts & Local Verification Commands
+## 7. Synthetic Showcase Accounts & Local Verification Commands
 
-Seeded by `database/seeds/seed_demo.py` (all synthetic, non-production accounts; password: `KinlyDemo2026!`):
+Seeded automatically on non-production startup by **`database/seeds/seed_showcase.py`** (15 synthetic accounts: **5 families, 5 caregivers, 5 admins**; shared password: `KinlyDemo2026!`). See **[docs/demo-showcase.md](docs/demo-showcase.md)** for the complete 15-account table and 7-scene live demo script:
 
-| Role | Email | Phone | Verification Status | Purpose |
-|---|---|---|---|---|
-| **Admin** | `admin@kinly.demo` | `+201000000001` | — | Verification queue, moderation, stats, ML monitoring |
-| **Family 1** | `family1@kinly.demo` | `+201000000101` | Verified | Owns `DEMO-CF0001`, 2 medications, 2 Arabic visit notes, `DEMO-REQ01` |
-| **Family 2** | `family2@kinly.demo` | `+201000000102` | Verified | Cross-family isolation testing |
-| **Caregiver (Verified 1–3)** | `caregiver.verified{1,2,3}@kinly.demo` | `+20100000020{1,2,3}` | `verified` | Nasr City / Heliopolis / Maadi verified caregivers |
-| **Caregiver (Pending / Rejected)** | `caregiver.{pending,rejected}@kinly.demo` | `+20100000020{4,5}` | `pending` / `rejected` | Hidden from family search; tests admin approval queue |
+| Role | Accounts (`Password: KinlyDemo2026!`) | Highlights |
+|---|---|---|
+| **Families (5)** | `family1@kinly.demo` .. `family5@kinly.demo` | `family1` (Nasr City `SHOW-REQ01`, 3 meds, 3 EN/AR notes), `family2` (future `flexible` `SHOW-REQ02`), `family3` (active booking & Arabic chat), `family4` (completed booking ready to rate), `family5` (fresh family) |
+| **Caregivers (5)** | `caregiver1@kinly.demo` .. `caregiver5@kinly.demo` | `caregiver1` (Nurse Mona, #1 XGBoost match `0.998`), `caregiver2` (Nurse Ahmed, #2 match, active booking), `caregiver3` (Mariam, pending offer on `SHOW-REQ01`), `caregiver4` (`pending` with 2 MinIO docs), `caregiver5` (`resubmission_required`) |
+| **Admins (5)** | `admin1@kinly.demo` .. `admin5@kinly.demo` | Verification queue (`caregiver4` 300s presigned docs), open moderation report, immutable audit logs, ML monitoring |
 
 ### Running Tests Locally
 
