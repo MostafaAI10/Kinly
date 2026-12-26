@@ -1,0 +1,301 @@
+caregiver_id,display_name,area,governorate,area_tier,experience_years,specialties,certifications,available_days,available_shift_types,languages,hourly_fee_egp,rating,response_rate,verification_status,past_case_count
+CG0001,Synthetic Caregiver 0001,Suez,Suez,B,19,medication_reminders,,Fri;Mon;Sat;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,268,4.37,0.89,verified,50
+CG0002,Synthetic Caregiver 0002,Helwan,Cairo,B,14,mobility_support;personal_care;postoperative_support;wound_dressing_basic,,Mon;Sat;Wed,overnight,English,289,5.0,0.655,verified,41
+CG0003,Synthetic Caregiver 0003,Ain Shams,Cairo,B,22,companionship;feeding_support;night_supervision;vital_sign_recording,elderly_care,Fri;Mon;Sat;Thu;Wed,overnight,Arabic,307,4.11,0.559,pending,9
+CG0004,Synthetic Caregiver 0004,Haram,Giza,B,9,postoperative_support;vital_sign_recording,elderly_care,Fri;Mon;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,194,5.0,0.474,pending,77
+CG0005,Synthetic Caregiver 0005,Zagazig,Sharqia,B,19,personal_care,elderly_care;first_aid;infection_control,Fri;Sun;Tue,day;night,English,351,4.18,0.716,verified,61
+CG0006,Synthetic Caregiver 0006,Sheikh Zayed,Giza,A,8,medication_reminders,basic_nursing;infection_control,Fri;Sat;Sun;Tue,day;flexible;night;overnight,Arabic;English,234,4.37,0.452,verified,73
+CG0007,Synthetic Caregiver 0007,Faisal,Giza,B,6,dementia_care,elderly_care,Mon;Tue,day;flexible;night;overnight,Arabic,217,3.8,0.798,verified,40
+CG0008,Synthetic Caregiver 0008,Minya,Minya,C,5,feeding_support;mobility_support;night_supervision;wound_dressing_basic,,Mon;Sat;Sun;Thu;Tue;Wed,night,Arabic;English,131,4.65,0.732,verified,42
+CG0009,Synthetic Caregiver 0009,Minya,Minya,C,7,dementia_care;feeding_support;mobility_support;personal_care,caregiver_training;elderly_care;infection_control,Mon;Sat;Tue,day;flexible;night;overnight,Arabic,187,3.56,0.886,pending,51
+CG0010,Synthetic Caregiver 0010,Helwan,Cairo,B,19,vital_sign_recording,elderly_care;infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,flexible,Arabic,249,4.41,0.535,verified,71
+CG0011,Synthetic Caregiver 0011,Zagazig,Sharqia,B,19,vital_sign_recording,,Fri;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,307,4.97,0.475,verified,38
+CG0012,Synthetic Caregiver 0012,Ismailia,Ismailia,B,19,dementia_care;medication_reminders,,Fri;Sat;Sun;Thu;Wed,night,Arabic,298,4.33,0.56,verified,70
+CG0013,Synthetic Caregiver 0013,Shubra,Cairo,B,9,night_supervision;vital_sign_recording;wound_dressing_basic,,Sat;Sun;Thu;Tue,day;flexible;night,Arabic,198,4.59,0.935,verified,6
+CG0014,Synthetic Caregiver 0014,Alexandria West,Alexandria,B,18,medication_reminders;night_supervision;personal_care;wound_dressing_basic,basic_nursing;infection_control,Fri;Sat;Sun;Tue,day;flexible,Arabic;English,269,4.47,0.678,pending,3
+CG0015,Synthetic Caregiver 0015,10th of Ramadan,Sharqia,B,21,companionship;feeding_support;medication_reminders,basic_nursing;infection_control,Fri;Sun;Wed,flexible;night;overnight,Arabic,282,3.93,0.737,verified,15
+CG0016,Synthetic Caregiver 0016,Sheikh Zayed,Giza,A,4,companionship,elderly_care,Fri;Sat;Tue,day;flexible;night;overnight,Arabic,160,4.29,0.789,verified,19
+CG0017,Synthetic Caregiver 0017,Zamalek,Cairo,A,16,medication_reminders;wound_dressing_basic,basic_nursing;elderly_care;first_aid,Fri;Mon;Sat;Sun;Wed,day;flexible;night;overnight,Arabic,258,4.25,0.606,verified,66
+CG0018,Synthetic Caregiver 0018,Minya,Minya,C,24,mobility_support,caregiver_training;infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic;English,336,4.69,0.95,verified,12
+CG0019,Synthetic Caregiver 0019,6th of October,Giza,B,10,feeding_support;vital_sign_recording,,Sat;Wed,flexible;overnight,Arabic,226,4.94,0.547,rejected,71
+CG0020,Synthetic Caregiver 0020,Sheikh Zayed,Giza,A,7,dementia_care;medication_reminders;vital_sign_recording,caregiver_training;elderly_care;first_aid,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,269,3.45,0.557,verified,42
+CG0021,Synthetic Caregiver 0021,Beni Suef,Beni Suef,C,9,dementia_care;vital_sign_recording,basic_nursing;elderly_care;first_aid,Sat;Sun;Thu;Tue;Wed,day;night;overnight,Arabic,216,4.82,0.975,verified,79
+CG0022,Synthetic Caregiver 0022,Zamalek,Cairo,A,18,companionship;medication_reminders;night_supervision;vital_sign_recording,basic_nursing;caregiver_training,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,411,4.72,0.955,verified,53
+CG0023,Synthetic Caregiver 0023,Alexandria East,Alexandria,B,1,mobility_support,basic_nursing,Fri;Sat;Wed,day;flexible;night;overnight,Arabic,176,4.81,0.54,verified,51
+CG0024,Synthetic Caregiver 0024,Tanta,Gharbia,B,18,night_supervision,basic_nursing;caregiver_training,Fri;Mon;Sat;Thu;Wed,day;night,Arabic,320,4.57,0.681,verified,33
+CG0025,Synthetic Caregiver 0025,Minya,Minya,C,19,postoperative_support;vital_sign_recording;wound_dressing_basic,,Sat;Sun;Thu;Tue,flexible;night,Arabic;English,241,4.76,0.645,verified,52
+CG0026,Synthetic Caregiver 0026,Mohandessin,Giza,A,1,companionship;mobility_support;vital_sign_recording,elderly_care;first_aid;infection_control,Mon;Sun,day;flexible;night;overnight,Arabic;English,183,4.65,0.973,verified,29
+CG0027,Synthetic Caregiver 0027,Dokki,Giza,A,23,feeding_support;medication_reminders;night_supervision;personal_care,first_aid,Fri;Mon;Sat;Thu;Tue;Wed,flexible;night;overnight,Arabic;English,370,4.21,0.946,verified,62
+CG0028,Synthetic Caregiver 0028,Zagazig,Sharqia,B,0,dementia_care;night_supervision,basic_nursing;caregiver_training;first_aid,Mon;Thu,night,Arabic,217,4.58,0.892,verified,63
+CG0029,Synthetic Caregiver 0029,Beni Suef,Beni Suef,C,22,medication_reminders;mobility_support;wound_dressing_basic,basic_nursing;elderly_care,Sat;Thu,day;flexible;night;overnight,Arabic;English,297,3.54,0.731,verified,54
+CG0030,Synthetic Caregiver 0030,Shubra,Cairo,B,16,feeding_support;medication_reminders;mobility_support,basic_nursing;caregiver_training,Mon;Sat;Thu;Tue;Wed,flexible;overnight,Arabic,342,4.63,0.786,pending,46
+CG0031,Synthetic Caregiver 0031,Zamalek,Cairo,A,9,companionship;night_supervision;wound_dressing_basic,first_aid,Fri;Mon;Sun;Thu;Tue;Wed,flexible,Arabic,267,3.94,0.653,pending,57
+CG0032,Synthetic Caregiver 0032,Mansoura,Dakahlia,B,9,wound_dressing_basic,basic_nursing;elderly_care,Fri;Mon;Sat;Sun;Tue;Wed,day;flexible;night;overnight,Arabic,210,4.18,0.544,verified,11
+CG0033,Synthetic Caregiver 0033,Sheikh Zayed,Giza,A,12,postoperative_support;vital_sign_recording,caregiver_training;elderly_care;infection_control,Fri;Mon;Sat;Sun;Thu;Tue,day;flexible;night;overnight,Arabic;English,311,4.14,0.713,verified,23
+CG0034,Synthetic Caregiver 0034,6th of October,Giza,B,15,vital_sign_recording,caregiver_training;elderly_care;infection_control,Mon;Sat;Tue,day,English,257,4.25,0.674,verified,63
+CG0035,Synthetic Caregiver 0035,6th of October,Giza,B,16,dementia_care;night_supervision,infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,night,Arabic,307,4.35,0.86,verified,45
+CG0036,Synthetic Caregiver 0036,Faiyum,Faiyum,C,20,companionship;wound_dressing_basic,caregiver_training;first_aid,Fri;Sat;Thu;Wed,flexible;night,Arabic,213,4.48,0.582,verified,4
+CG0037,Synthetic Caregiver 0037,Zagazig,Sharqia,B,2,companionship;feeding_support;night_supervision;personal_care,caregiver_training;first_aid,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic;English,135,3.96,0.767,verified,44
+CG0038,Synthetic Caregiver 0038,Tanta,Gharbia,B,13,wound_dressing_basic,basic_nursing;caregiver_training,Fri;Mon;Sat;Thu;Wed,overnight,Arabic,255,4.41,0.855,verified,17
+CG0039,Synthetic Caregiver 0039,Alexandria West,Alexandria,B,4,dementia_care;night_supervision;wound_dressing_basic,caregiver_training;infection_control,Sat;Sun;Tue,day;overnight,Arabic,207,4.06,0.934,verified,35
+CG0040,Synthetic Caregiver 0040,Alexandria West,Alexandria,B,6,feeding_support;vital_sign_recording,infection_control,Fri;Tue;Wed,day;overnight,Arabic,205,4.1,0.473,verified,38
+CG0041,Synthetic Caregiver 0041,Faiyum,Faiyum,C,1,feeding_support;mobility_support;night_supervision;wound_dressing_basic,first_aid,Mon;Sat;Thu,day;flexible;night;overnight,Arabic;English,256,4.04,0.775,verified,21
+CG0042,Synthetic Caregiver 0042,Suez,Suez,B,3,companionship,first_aid;infection_control,Fri;Sat;Tue,day,Arabic,120,4.53,0.595,verified,7
+CG0043,Synthetic Caregiver 0043,Dokki,Giza,A,22,medication_reminders;postoperative_support,,Fri;Sat;Sun;Thu;Tue,day;flexible;night;overnight,Arabic;English,356,3.63,0.492,verified,71
+CG0044,Synthetic Caregiver 0044,10th of Ramadan,Sharqia,B,13,feeding_support;medication_reminders,caregiver_training;elderly_care,Fri;Sun;Thu;Tue;Wed,day;flexible;night;overnight,English,219,4.15,0.888,verified,40
+CG0045,Synthetic Caregiver 0045,Mansoura,Dakahlia,B,5,companionship;medication_reminders;personal_care;postoperative_support,basic_nursing;caregiver_training;elderly_care,Fri;Mon;Sat;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,163,4.15,0.597,verified,67
+CG0046,Synthetic Caregiver 0046,Ain Shams,Cairo,B,5,night_supervision;postoperative_support,basic_nursing;caregiver_training,Fri;Mon;Sat;Sun;Thu;Tue;Wed,night,Arabic,208,3.42,0.89,verified,33
+CG0047,Synthetic Caregiver 0047,Ain Shams,Cairo,B,4,dementia_care;mobility_support;postoperative_support,caregiver_training;elderly_care,Sun;Tue;Wed,flexible;night,Arabic;English,193,3.83,0.481,verified,3
+CG0048,Synthetic Caregiver 0048,Mansoura,Dakahlia,B,5,dementia_care;personal_care,elderly_care;first_aid,Mon;Sun;Thu,night;overnight,Arabic,125,3.61,0.495,verified,31
+CG0049,Synthetic Caregiver 0049,New Cairo,Cairo,A,18,night_supervision;wound_dressing_basic,,Fri;Sat;Sun;Thu,day;flexible;night,Arabic,373,4.51,0.609,verified,5
+CG0050,Synthetic Caregiver 0050,Faisal,Giza,B,25,personal_care;vital_sign_recording;wound_dressing_basic,,Fri;Mon;Thu;Tue,day;flexible;overnight,Arabic,261,4.69,0.805,verified,48
+CG0051,Synthetic Caregiver 0051,Alexandria East,Alexandria,B,19,companionship;feeding_support;postoperative_support;wound_dressing_basic,infection_control,Fri;Sat;Tue,day;flexible;overnight,Arabic;English,351,3.74,0.824,verified,8
+CG0052,Synthetic Caregiver 0052,Alexandria West,Alexandria,B,4,dementia_care;medication_reminders;night_supervision,elderly_care,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;night;overnight,Arabic,229,3.95,0.735,verified,36
+CG0053,Synthetic Caregiver 0053,Maadi,Cairo,A,3,companionship;dementia_care;medication_reminders;mobility_support,basic_nursing;caregiver_training;first_aid,Fri;Mon;Sat;Sun;Thu;Tue,flexible;night,Arabic,224,4.03,0.97,verified,39
+CG0054,Synthetic Caregiver 0054,Heliopolis,Cairo,A,1,mobility_support;personal_care,elderly_care,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night,Arabic;English,197,3.4,0.65,verified,38
+CG0055,Synthetic Caregiver 0055,Ain Shams,Cairo,B,0,feeding_support;medication_reminders;vital_sign_recording,first_aid,Fri;Mon;Thu;Tue,flexible;night;overnight,Arabic,120,4.04,0.829,verified,33
+CG0056,Synthetic Caregiver 0056,Helwan,Cairo,B,2,night_supervision;vital_sign_recording,first_aid;infection_control,Fri;Mon;Sat;Sun;Thu;Wed,flexible;overnight,Arabic,250,4.56,0.762,verified,63
+CG0057,Synthetic Caregiver 0057,Nasr City,Cairo,A,17,dementia_care,first_aid;infection_control,Thu;Wed,day;flexible;night,Arabic,370,4.24,0.718,verified,41
+CG0058,Synthetic Caregiver 0058,Alexandria East,Alexandria,B,17,dementia_care;personal_care;vital_sign_recording;wound_dressing_basic,basic_nursing;elderly_care,Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;overnight,Arabic;English,334,4.04,0.967,verified,52
+CG0059,Synthetic Caregiver 0059,Mansoura,Dakahlia,B,1,companionship;dementia_care,basic_nursing;infection_control,Mon;Sun,day;flexible;night;overnight,Arabic;English,212,4.2,0.863,rejected,28
+CG0060,Synthetic Caregiver 0060,Alexandria East,Alexandria,B,17,companionship;medication_reminders;wound_dressing_basic,elderly_care,Mon;Sat,flexible,Arabic,197,3.82,0.478,verified,19
+CG0061,Synthetic Caregiver 0061,Zamalek,Cairo,A,20,personal_care;vital_sign_recording,,Fri;Sun;Thu;Wed,flexible;night,English,396,3.82,0.535,verified,50
+CG0062,Synthetic Caregiver 0062,Haram,Giza,B,11,personal_care,caregiver_training;elderly_care;first_aid,Fri;Mon;Sun;Thu;Tue,night,Arabic;English,177,4.03,0.816,verified,62
+CG0063,Synthetic Caregiver 0063,Dokki,Giza,A,22,medication_reminders;vital_sign_recording,caregiver_training;elderly_care;first_aid,Fri;Mon;Sat;Thu;Tue;Wed,flexible;night,Arabic,328,5.0,0.98,verified,74
+CG0064,Synthetic Caregiver 0064,Mohandessin,Giza,A,16,dementia_care;medication_reminders;night_supervision;vital_sign_recording,elderly_care,Fri;Mon;Sat;Sun;Thu;Tue;Wed,night;overnight,Arabic,287,4.09,0.633,verified,76
+CG0065,Synthetic Caregiver 0065,Faisal,Giza,B,13,dementia_care;feeding_support;night_supervision,first_aid,Fri;Sat;Thu;Tue;Wed,night;overnight,Arabic,228,3.47,0.46,verified,75
+CG0066,Synthetic Caregiver 0066,Mohandessin,Giza,A,2,companionship;mobility_support;postoperative_support;vital_sign_recording,basic_nursing;elderly_care;first_aid,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;night;overnight,Arabic,227,3.74,0.455,verified,57
+CG0067,Synthetic Caregiver 0067,New Cairo,Cairo,A,25,dementia_care;feeding_support;medication_reminders;night_supervision,,Fri;Thu;Tue,day;flexible;night;overnight,Arabic,390,4.55,0.843,verified,57
+CG0068,Synthetic Caregiver 0068,Ismailia,Ismailia,B,0,companionship;medication_reminders;vital_sign_recording,basic_nursing;elderly_care;infection_control,Fri;Sun;Thu;Tue,day;night,Arabic,120,4.73,0.608,verified,80
+CG0069,Synthetic Caregiver 0069,Zagazig,Sharqia,B,11,companionship;feeding_support;wound_dressing_basic,,Fri;Mon;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,165,4.24,0.891,verified,25
+CG0070,Synthetic Caregiver 0070,Beni Suef,Beni Suef,C,10,dementia_care;feeding_support;postoperative_support;vital_sign_recording,caregiver_training;first_aid,Fri;Sun;Tue;Wed,day,Arabic,164,4.14,0.811,verified,26
+CG0071,Synthetic Caregiver 0071,Alexandria East,Alexandria,B,24,dementia_care,,Sun;Thu;Tue,day;flexible;night;overnight,Arabic,326,3.6,0.745,verified,62
+CG0072,Synthetic Caregiver 0072,6th of October,Giza,B,20,feeding_support;personal_care;vital_sign_recording;wound_dressing_basic,caregiver_training,Fri;Mon;Sat;Sun;Thu;Wed,day;night;overnight,Arabic,259,4.81,0.832,verified,68
+CG0073,Synthetic Caregiver 0073,Zagazig,Sharqia,B,1,companionship;night_supervision;vital_sign_recording,basic_nursing;caregiver_training;first_aid,Mon;Sat;Tue;Wed,day;night;overnight,Arabic;English,120,4.65,0.956,verified,75
+CG0074,Synthetic Caregiver 0074,Alexandria East,Alexandria,B,11,medication_reminders,basic_nursing;elderly_care,Fri;Tue,day;night,Arabic,211,3.95,0.908,verified,33
+CG0075,Synthetic Caregiver 0075,Heliopolis,Cairo,A,1,companionship;dementia_care;feeding_support;wound_dressing_basic,caregiver_training,Fri;Sat,day;flexible;night;overnight,Arabic,151,4.21,0.875,pending,30
+CG0076,Synthetic Caregiver 0076,Mohandessin,Giza,A,11,vital_sign_recording,,Fri;Mon;Sat;Thu;Tue,day;flexible;night;overnight,Arabic,370,4.13,0.519,verified,47
+CG0077,Synthetic Caregiver 0077,Alexandria West,Alexandria,B,15,companionship;dementia_care;medication_reminders;vital_sign_recording,,Mon;Sat;Sun;Tue,day;flexible;night;overnight,Arabic;English,264,4.05,0.986,verified,43
+CG0078,Synthetic Caregiver 0078,Nasr City,Cairo,A,5,feeding_support,first_aid,Fri;Mon;Sat;Sun;Tue;Wed,day;flexible;night;overnight,Arabic,196,4.65,0.853,pending,31
+CG0079,Synthetic Caregiver 0079,Faiyum,Faiyum,C,8,dementia_care;feeding_support;vital_sign_recording,caregiver_training;elderly_care;first_aid,Mon;Sat;Thu;Wed,day;flexible;overnight,Arabic,226,4.78,0.705,pending,45
+CG0080,Synthetic Caregiver 0080,Faisal,Giza,B,10,medication_reminders;postoperative_support,caregiver_training,Mon;Sat;Sun;Thu;Tue,day;flexible;overnight,English,197,4.72,0.793,verified,43
+CG0081,Synthetic Caregiver 0081,Shubra,Cairo,B,0,mobility_support;personal_care;postoperative_support;wound_dressing_basic,basic_nursing;caregiver_training;first_aid,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;overnight,Arabic;English,130,3.79,0.658,verified,68
+CG0082,Synthetic Caregiver 0082,Faisal,Giza,B,16,medication_reminders;postoperative_support;wound_dressing_basic,,Fri;Sat,day,Arabic,250,4.11,0.868,verified,39
+CG0083,Synthetic Caregiver 0083,Faisal,Giza,B,19,companionship;night_supervision,elderly_care;first_aid;infection_control,Fri;Mon;Sat;Tue,day;flexible;overnight,Arabic,269,2.97,0.774,rejected,31
+CG0084,Synthetic Caregiver 0084,Tanta,Gharbia,B,9,personal_care,elderly_care;infection_control,Mon;Sat;Sun;Thu,flexible,Arabic;English,120,4.1,0.574,verified,72
+CG0085,Synthetic Caregiver 0085,Minya,Minya,C,12,dementia_care;feeding_support;medication_reminders;vital_sign_recording,,Fri;Mon;Sat;Wed,day;flexible;night;overnight,Arabic,283,4.44,0.943,verified,49
+CG0086,Synthetic Caregiver 0086,Suez,Suez,B,17,companionship;dementia_care;personal_care;vital_sign_recording,,Fri;Sun;Thu;Tue,day;flexible;overnight,Arabic,277,4.28,0.73,verified,4
+CG0087,Synthetic Caregiver 0087,10th of Ramadan,Sharqia,B,13,companionship;postoperative_support;wound_dressing_basic,basic_nursing;first_aid;infection_control,Fri;Mon;Thu,night,Arabic,268,4.03,0.834,rejected,31
+CG0088,Synthetic Caregiver 0088,6th of October,Giza,B,15,mobility_support;postoperative_support;vital_sign_recording,caregiver_training;infection_control,Fri;Sun;Thu;Wed,day;flexible;night,Arabic,199,4.0,0.964,verified,9
+CG0089,Synthetic Caregiver 0089,Minya,Minya,C,6,dementia_care;mobility_support;personal_care;wound_dressing_basic,caregiver_training;first_aid,Mon;Wed,day;flexible;night;overnight,Arabic,191,3.36,0.684,verified,54
+CG0090,Synthetic Caregiver 0090,Zamalek,Cairo,A,5,companionship;medication_reminders;mobility_support,caregiver_training;infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,223,4.34,0.459,verified,51
+CG0091,Synthetic Caregiver 0091,Beni Suef,Beni Suef,C,13,companionship;postoperative_support,basic_nursing;caregiver_training;infection_control,Fri;Thu,day;night;overnight,Arabic,196,4.67,0.764,verified,53
+CG0092,Synthetic Caregiver 0092,Shubra,Cairo,B,3,dementia_care;feeding_support,,Thu;Tue;Wed,flexible;night;overnight,Arabic,121,4.0,0.746,verified,7
+CG0093,Synthetic Caregiver 0093,New Cairo,Cairo,A,25,mobility_support;personal_care,caregiver_training;elderly_care;first_aid,Fri;Mon;Sat;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,335,3.72,0.884,verified,5
+CG0094,Synthetic Caregiver 0094,Beni Suef,Beni Suef,C,17,dementia_care;medication_reminders;night_supervision,basic_nursing;elderly_care,Mon;Thu;Tue,day;night;overnight,Arabic,245,4.23,0.732,verified,79
+CG0095,Synthetic Caregiver 0095,Zamalek,Cairo,A,12,personal_care,basic_nursing;caregiver_training,Mon;Sat;Wed,overnight,Arabic;English,280,4.12,0.779,verified,50
+CG0096,Synthetic Caregiver 0096,10th of Ramadan,Sharqia,B,2,feeding_support;vital_sign_recording,infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;night;overnight,Arabic;English,132,3.96,0.751,verified,0
+CG0097,Synthetic Caregiver 0097,Beni Suef,Beni Suef,C,4,medication_reminders;night_supervision;personal_care,caregiver_training;elderly_care;first_aid,Sat;Sun;Thu,day;flexible;night;overnight,Arabic,166,4.42,0.763,pending,17
+CG0098,Synthetic Caregiver 0098,Nasr City,Cairo,A,9,companionship;dementia_care;mobility_support;personal_care,basic_nursing;caregiver_training;first_aid,Sun;Wed,flexible;night,English,316,4.37,0.609,rejected,48
+CG0099,Synthetic Caregiver 0099,Alexandria East,Alexandria,B,0,medication_reminders,,Fri;Sun,day;night,Arabic,144,5.0,0.502,pending,22
+CG0100,Synthetic Caregiver 0100,Nasr City,Cairo,A,2,mobility_support,basic_nursing;first_aid;infection_control,Fri;Tue,day;flexible;night;overnight,Arabic,204,3.91,0.962,verified,53
+CG0101,Synthetic Caregiver 0101,Maadi,Cairo,A,24,companionship;dementia_care;medication_reminders;night_supervision,,Fri;Sat;Sun;Thu,night,Arabic,400,3.93,0.559,verified,35
+CG0102,Synthetic Caregiver 0102,Zagazig,Sharqia,B,10,medication_reminders;postoperative_support;wound_dressing_basic,,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night,Arabic;English,271,4.1,0.626,verified,75
+CG0103,Synthetic Caregiver 0103,10th of Ramadan,Sharqia,B,19,vital_sign_recording,elderly_care,Fri;Mon;Tue,flexible;overnight,Arabic,305,5.0,0.481,rejected,8
+CG0104,Synthetic Caregiver 0104,Sheikh Zayed,Giza,A,4,companionship;mobility_support,caregiver_training;elderly_care;first_aid,Fri;Mon;Sun;Thu,day,Arabic,170,4.41,0.571,verified,65
+CG0105,Synthetic Caregiver 0105,Shubra,Cairo,B,0,companionship;dementia_care;feeding_support;wound_dressing_basic,,Fri;Mon;Sat;Thu;Wed,overnight,Arabic,120,3.7,0.518,rejected,55
+CG0106,Synthetic Caregiver 0106,Ismailia,Ismailia,B,12,postoperative_support;vital_sign_recording;wound_dressing_basic,elderly_care,Mon;Sat;Sun,day;night;overnight,Arabic,245,3.81,0.565,verified,14
+CG0107,Synthetic Caregiver 0107,Alexandria West,Alexandria,B,24,feeding_support;mobility_support;vital_sign_recording,basic_nursing;first_aid,Fri;Mon;Sun;Thu;Tue;Wed,day;flexible;overnight,Arabic,298,3.57,0.539,verified,14
+CG0108,Synthetic Caregiver 0108,Nasr City,Cairo,A,18,companionship;dementia_care;feeding_support;personal_care,caregiver_training;infection_control,Sat;Thu;Tue;Wed,overnight,Arabic,379,3.78,0.881,verified,29
+CG0109,Synthetic Caregiver 0109,Suez,Suez,B,8,dementia_care;medication_reminders;postoperative_support;wound_dressing_basic,,Mon;Thu;Tue;Wed,day;night;overnight,Arabic,169,4.22,0.861,rejected,70
+CG0110,Synthetic Caregiver 0110,Suez,Suez,B,2,postoperative_support,basic_nursing;first_aid;infection_control,Mon;Sat;Sun;Tue;Wed,flexible;overnight,Arabic,120,3.96,0.947,verified,7
+CG0111,Synthetic Caregiver 0111,Minya,Minya,C,15,companionship;wound_dressing_basic,,Mon;Sun;Tue,day;flexible;night;overnight,Arabic,219,4.59,0.741,rejected,11
+CG0112,Synthetic Caregiver 0112,Nasr City,Cairo,A,23,medication_reminders;personal_care;wound_dressing_basic,elderly_care;first_aid,Fri;Mon;Sat;Sun;Tue,day;flexible;overnight,Arabic;English,357,3.95,0.817,verified,55
+CG0113,Synthetic Caregiver 0113,Beni Suef,Beni Suef,C,3,feeding_support;medication_reminders;mobility_support,first_aid;infection_control,Mon;Sat;Thu;Tue,day;night;overnight,Arabic;English,184,4.37,0.624,verified,9
+CG0114,Synthetic Caregiver 0114,Alexandria East,Alexandria,B,3,medication_reminders;vital_sign_recording,basic_nursing;elderly_care;first_aid,Fri;Mon;Sat;Sun;Thu;Tue;Wed,flexible;night,Arabic;English,120,4.27,0.91,verified,42
+CG0115,Synthetic Caregiver 0115,Alexandria West,Alexandria,B,8,companionship;wound_dressing_basic,caregiver_training;elderly_care;infection_control,Fri;Sun,day;flexible;overnight,Arabic;English,234,4.34,0.972,verified,40
+CG0116,Synthetic Caregiver 0116,Beni Suef,Beni Suef,C,7,companionship;vital_sign_recording,infection_control,Mon;Sat;Sun;Thu;Tue;Wed,night,Arabic,120,3.96,0.981,verified,11
+CG0117,Synthetic Caregiver 0117,Sheikh Zayed,Giza,A,6,night_supervision;vital_sign_recording;wound_dressing_basic,,Mon;Sun;Tue;Wed,day;night;overnight,Arabic,230,3.99,0.681,verified,57
+CG0118,Synthetic Caregiver 0118,Ain Shams,Cairo,B,3,feeding_support,caregiver_training;first_aid;infection_control,Fri;Sat;Sun;Thu;Tue,flexible,Arabic,129,4.35,0.793,verified,62
+CG0119,Synthetic Caregiver 0119,6th of October,Giza,B,13,personal_care;postoperative_support,first_aid,Tue;Wed,day;flexible,Arabic;English,219,4.51,0.661,verified,8
+CG0120,Synthetic Caregiver 0120,Minya,Minya,C,9,postoperative_support,basic_nursing;caregiver_training;first_aid,Sat;Wed,day;flexible;overnight,Arabic;English,249,3.77,0.586,pending,4
+CG0121,Synthetic Caregiver 0121,New Cairo,Cairo,A,24,dementia_care;personal_care;postoperative_support,,Sun;Thu,day;flexible;night;overnight,Arabic,361,4.33,0.716,rejected,45
+CG0122,Synthetic Caregiver 0122,Suez,Suez,B,17,feeding_support;mobility_support;night_supervision,elderly_care;infection_control,Fri;Mon;Sat;Tue,day;flexible;night,Arabic;English,305,4.37,0.917,pending,78
+CG0123,Synthetic Caregiver 0123,New Cairo,Cairo,A,22,vital_sign_recording,basic_nursing;caregiver_training;elderly_care,Fri;Sun;Tue;Wed,day;flexible;night,Arabic,347,3.93,0.87,pending,68
+CG0124,Synthetic Caregiver 0124,Zamalek,Cairo,A,2,companionship;dementia_care;vital_sign_recording,basic_nursing;caregiver_training;infection_control,Fri;Mon;Sat;Thu;Tue,day;night,Arabic,211,4.32,0.966,verified,37
+CG0125,Synthetic Caregiver 0125,Suez,Suez,B,12,companionship;feeding_support;medication_reminders;postoperative_support,infection_control,Fri;Thu;Wed,day;night,Arabic,237,4.23,0.591,verified,76
+CG0126,Synthetic Caregiver 0126,New Cairo,Cairo,A,3,night_supervision;personal_care;wound_dressing_basic,caregiver_training;infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,night,Arabic,238,4.17,0.936,pending,36
+CG0127,Synthetic Caregiver 0127,Mohandessin,Giza,A,24,postoperative_support;wound_dressing_basic,,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,387,4.16,0.758,verified,36
+CG0128,Synthetic Caregiver 0128,Nasr City,Cairo,A,4,companionship;medication_reminders;mobility_support;wound_dressing_basic,caregiver_training;infection_control,Sat;Sun,day;night;overnight,Arabic,144,5.0,0.931,verified,59
+CG0129,Synthetic Caregiver 0129,10th of Ramadan,Sharqia,B,22,companionship;mobility_support,,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,286,4.01,0.563,pending,36
+CG0130,Synthetic Caregiver 0130,Mohandessin,Giza,A,4,companionship;dementia_care;night_supervision;postoperative_support,basic_nursing;caregiver_training;first_aid,Fri;Sat;Thu,flexible,Arabic,238,4.81,0.941,verified,20
+CG0131,Synthetic Caregiver 0131,Zagazig,Sharqia,B,5,medication_reminders;postoperative_support,first_aid,Mon;Thu;Tue,flexible;night;overnight,Arabic,160,4.12,0.555,verified,3
+CG0132,Synthetic Caregiver 0132,Faisal,Giza,B,7,companionship;medication_reminders;personal_care;vital_sign_recording,basic_nursing;elderly_care;first_aid,Fri;Mon;Sat;Sun;Thu;Tue;Wed,flexible;night,Arabic,189,4.38,0.479,verified,75
+CG0133,Synthetic Caregiver 0133,Maadi,Cairo,A,19,feeding_support,infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible,Arabic,304,3.94,0.546,verified,45
+CG0134,Synthetic Caregiver 0134,Mansoura,Dakahlia,B,17,dementia_care;mobility_support;night_supervision;personal_care,basic_nursing;infection_control,Fri;Sat;Sun;Thu;Tue;Wed,day;night,Arabic,250,4.74,0.823,verified,37
+CG0135,Synthetic Caregiver 0135,Dokki,Giza,A,7,feeding_support;postoperative_support,basic_nursing;elderly_care;infection_control,Fri;Mon;Wed,day;flexible;night;overnight,Arabic,308,4.96,0.925,pending,68
+CG0136,Synthetic Caregiver 0136,6th of October,Giza,B,2,night_supervision,caregiver_training;elderly_care,Sat;Thu;Tue,day;night;overnight,Arabic,168,4.3,0.65,verified,6
+CG0137,Synthetic Caregiver 0137,Dokki,Giza,A,20,mobility_support,,Fri;Mon;Sat;Thu;Tue,day;flexible;night,Arabic,358,4.86,0.966,verified,42
+CG0138,Synthetic Caregiver 0138,Shubra,Cairo,B,21,postoperative_support,,Mon;Sun;Thu;Tue;Wed,flexible;overnight,Arabic,301,4.44,0.964,pending,52
+CG0139,Synthetic Caregiver 0139,Shubra,Cairo,B,17,mobility_support;postoperative_support,basic_nursing;caregiver_training;infection_control,Fri;Sun;Thu;Tue,flexible;night;overnight,Arabic,222,5.0,0.46,rejected,25
+CG0140,Synthetic Caregiver 0140,Mansoura,Dakahlia,B,3,night_supervision;postoperative_support;vital_sign_recording;wound_dressing_basic,first_aid,Mon;Tue;Wed,flexible,Arabic,224,4.87,0.481,verified,37
+CG0141,Synthetic Caregiver 0141,Ain Shams,Cairo,B,6,medication_reminders;mobility_support;night_supervision;postoperative_support,,Fri;Mon;Sat;Thu;Wed,day;night;overnight,Arabic,214,4.68,0.893,verified,16
+CG0142,Synthetic Caregiver 0142,Minya,Minya,C,3,personal_care,,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible,Arabic;English,179,3.59,0.97,verified,79
+CG0143,Synthetic Caregiver 0143,Beni Suef,Beni Suef,C,18,dementia_care;medication_reminders;mobility_support;postoperative_support,elderly_care,Fri;Mon;Sat;Sun;Thu;Tue,flexible;night,English,302,3.69,0.885,verified,67
+CG0144,Synthetic Caregiver 0144,Mohandessin,Giza,A,21,night_supervision,basic_nursing;first_aid,Fri;Mon;Sun;Tue,overnight,Arabic;English,322,3.84,0.951,pending,73
+CG0145,Synthetic Caregiver 0145,Mohandessin,Giza,A,1,dementia_care;feeding_support;mobility_support,,Fri;Sat;Sun;Thu;Tue,day;flexible;overnight,Arabic,151,3.66,0.892,verified,43
+CG0146,Synthetic Caregiver 0146,Alexandria East,Alexandria,B,23,medication_reminders,elderly_care;infection_control,Fri;Mon;Sat;Sun;Tue;Wed,night;overnight,Arabic,402,4.6,0.659,verified,12
+CG0147,Synthetic Caregiver 0147,Dokki,Giza,A,21,medication_reminders;night_supervision;postoperative_support;wound_dressing_basic,caregiver_training;elderly_care,Fri;Mon;Sat;Sun;Tue,day;night;overnight,Arabic,387,4.85,0.56,pending,27
+CG0148,Synthetic Caregiver 0148,Shubra,Cairo,B,2,feeding_support;night_supervision;wound_dressing_basic,basic_nursing;caregiver_training;elderly_care,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;overnight,Arabic,143,3.04,0.626,verified,62
+CG0149,Synthetic Caregiver 0149,Maadi,Cairo,A,24,dementia_care;night_supervision;postoperative_support,elderly_care;first_aid,Sat;Sun,day;flexible;overnight,Arabic,344,3.87,0.848,verified,22
+CG0150,Synthetic Caregiver 0150,Heliopolis,Cairo,A,22,postoperative_support,basic_nursing;caregiver_training;first_aid,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;night;overnight,Arabic,355,4.96,0.743,rejected,1
+CG0151,Synthetic Caregiver 0151,Alexandria East,Alexandria,B,13,companionship;feeding_support;personal_care;wound_dressing_basic,basic_nursing,Mon;Sat;Wed,flexible,Arabic,242,4.64,0.515,verified,21
+CG0152,Synthetic Caregiver 0152,Nasr City,Cairo,A,24,medication_reminders;postoperative_support,basic_nursing;first_aid,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible,Arabic,315,4.0,0.913,verified,75
+CG0153,Synthetic Caregiver 0153,Alexandria West,Alexandria,B,18,mobility_support,,Fri;Mon;Sat;Tue;Wed,night,Arabic;English,337,4.08,0.824,verified,22
+CG0154,Synthetic Caregiver 0154,Dokki,Giza,A,16,companionship,caregiver_training;elderly_care;infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;night;overnight,Arabic;English,312,4.18,0.628,verified,3
+CG0155,Synthetic Caregiver 0155,Faisal,Giza,B,22,dementia_care;medication_reminders;mobility_support;personal_care,caregiver_training;infection_control,Tue;Wed,day;flexible;night,Arabic;English,310,3.89,0.469,verified,0
+CG0156,Synthetic Caregiver 0156,Alexandria West,Alexandria,B,17,companionship;night_supervision,basic_nursing;caregiver_training;elderly_care,Fri;Mon;Sun;Wed,day;flexible,Arabic,345,4.3,0.455,verified,51
+CG0157,Synthetic Caregiver 0157,Beni Suef,Beni Suef,C,18,personal_care;vital_sign_recording,,Thu;Wed,night,Arabic,289,4.55,0.565,verified,60
+CG0158,Synthetic Caregiver 0158,Faiyum,Faiyum,C,5,medication_reminders;mobility_support;vital_sign_recording,elderly_care,Mon;Sat;Thu;Wed,overnight,Arabic,218,3.72,0.558,verified,40
+CG0159,Synthetic Caregiver 0159,Nasr City,Cairo,A,19,companionship;mobility_support;personal_care;vital_sign_recording,basic_nursing,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible,Arabic,359,3.91,0.656,pending,15
+CG0160,Synthetic Caregiver 0160,Faiyum,Faiyum,C,12,night_supervision,elderly_care;infection_control,Fri;Thu;Tue,day;night;overnight,Arabic,252,4.19,0.453,verified,67
+CG0161,Synthetic Caregiver 0161,Zamalek,Cairo,A,13,feeding_support;vital_sign_recording,caregiver_training;infection_control,Fri;Sat;Sun;Wed,day;night;overnight,Arabic,272,4.51,0.664,verified,45
+CG0162,Synthetic Caregiver 0162,Zagazig,Sharqia,B,7,dementia_care;postoperative_support,basic_nursing,Fri;Mon;Sat;Sun;Tue;Wed,flexible;overnight,Arabic,198,3.91,0.581,pending,68
+CG0163,Synthetic Caregiver 0163,Sheikh Zayed,Giza,A,11,mobility_support,caregiver_training;first_aid;infection_control,Mon;Sat;Sun;Thu;Wed,day;flexible;night;overnight,English,230,4.16,0.965,verified,38
+CG0164,Synthetic Caregiver 0164,Mohandessin,Giza,A,17,feeding_support;postoperative_support;vital_sign_recording,basic_nursing;caregiver_training;first_aid,Fri;Mon;Sat;Sun;Thu;Tue;Wed,flexible,English,342,3.62,0.888,verified,77
+CG0165,Synthetic Caregiver 0165,Mansoura,Dakahlia,B,12,feeding_support;mobility_support;personal_care;postoperative_support,,Fri;Mon;Sun;Thu;Tue;Wed,day;overnight,Arabic,246,4.78,0.922,rejected,65
+CG0166,Synthetic Caregiver 0166,Mansoura,Dakahlia,B,18,dementia_care;night_supervision;vital_sign_recording,caregiver_training,Fri;Mon;Sat;Thu;Tue;Wed,day;night;overnight,Arabic;English,232,4.04,0.563,verified,7
+CG0167,Synthetic Caregiver 0167,Faiyum,Faiyum,C,19,feeding_support;medication_reminders;mobility_support,,Fri;Mon;Sat;Sun;Thu;Tue;Wed,night;overnight,Arabic;English,299,4.01,0.892,verified,6
+CG0168,Synthetic Caregiver 0168,Mansoura,Dakahlia,B,1,dementia_care;night_supervision;postoperative_support;vital_sign_recording,,Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,English,120,3.87,0.961,verified,65
+CG0169,Synthetic Caregiver 0169,Ismailia,Ismailia,B,6,dementia_care;feeding_support;mobility_support,first_aid,Fri;Mon;Sat;Sun;Tue;Wed,day;flexible;night,Arabic,242,4.93,0.931,verified,63
+CG0170,Synthetic Caregiver 0170,Alexandria West,Alexandria,B,7,companionship;feeding_support;vital_sign_recording,caregiver_training,Fri;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,241,3.96,0.791,verified,21
+CG0171,Synthetic Caregiver 0171,Haram,Giza,B,0,companionship;postoperative_support;vital_sign_recording,caregiver_training;elderly_care;first_aid,Mon;Sun;Tue;Wed,day;flexible;night,Arabic,120,4.01,0.51,verified,2
+CG0172,Synthetic Caregiver 0172,6th of October,Giza,B,22,medication_reminders,first_aid,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day,Arabic;English,262,4.06,0.524,pending,77
+CG0173,Synthetic Caregiver 0173,Zamalek,Cairo,A,13,companionship;dementia_care;feeding_support,caregiver_training;elderly_care;infection_control,Fri;Mon;Sat;Sun;Tue;Wed,day;flexible;night;overnight,Arabic;English,255,5.0,0.565,verified,56
+CG0174,Synthetic Caregiver 0174,10th of Ramadan,Sharqia,B,0,feeding_support;medication_reminders;mobility_support;night_supervision,basic_nursing;caregiver_training;elderly_care,Fri;Thu,day;flexible;night;overnight,English,120,4.11,0.929,verified,7
+CG0175,Synthetic Caregiver 0175,Minya,Minya,C,10,feeding_support,basic_nursing,Sat;Sun,flexible,Arabic;English,273,4.0,0.756,verified,51
+CG0176,Synthetic Caregiver 0176,Suez,Suez,B,24,wound_dressing_basic,first_aid;infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night,Arabic;English,391,3.79,0.536,verified,12
+CG0177,Synthetic Caregiver 0177,10th of Ramadan,Sharqia,B,19,mobility_support;night_supervision,caregiver_training;first_aid;infection_control,Fri;Sat;Sun;Tue;Wed,day;flexible,Arabic,289,3.81,0.539,pending,32
+CG0178,Synthetic Caregiver 0178,Mohandessin,Giza,A,24,companionship;vital_sign_recording,infection_control,Mon;Sat;Thu,day;night,Arabic,373,4.56,0.538,verified,62
+CG0179,Synthetic Caregiver 0179,Tanta,Gharbia,B,5,feeding_support;personal_care,elderly_care,Mon;Sat;Sun;Thu,day;flexible;night;overnight,Arabic,120,4.48,0.554,verified,9
+CG0180,Synthetic Caregiver 0180,Sheikh Zayed,Giza,A,11,feeding_support;medication_reminders;personal_care;wound_dressing_basic,infection_control,Sat;Wed,day;night;overnight,Arabic,271,3.96,0.529,verified,35
+CG0181,Synthetic Caregiver 0181,Mansoura,Dakahlia,B,12,companionship;wound_dressing_basic,basic_nursing;first_aid;infection_control,Mon;Sat;Thu;Wed,day;flexible;night;overnight,Arabic,245,4.13,0.712,verified,37
+CG0182,Synthetic Caregiver 0182,Mohandessin,Giza,A,10,medication_reminders,,Fri;Sat;Sun,flexible,Arabic,258,4.84,0.819,verified,45
+CG0183,Synthetic Caregiver 0183,Ismailia,Ismailia,B,16,dementia_care;medication_reminders;vital_sign_recording;wound_dressing_basic,caregiver_training;first_aid;infection_control,Fri;Mon;Sat;Sun;Thu;Wed,day;flexible;overnight,Arabic;English,288,3.75,0.612,verified,68
+CG0184,Synthetic Caregiver 0184,6th of October,Giza,B,8,feeding_support;personal_care,,Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,English,148,4.21,0.499,verified,69
+CG0185,Synthetic Caregiver 0185,Zagazig,Sharqia,B,16,dementia_care;feeding_support;mobility_support;night_supervision,first_aid,Fri;Sun;Thu;Tue;Wed,day;overnight,Arabic,289,4.18,0.497,verified,27
+CG0186,Synthetic Caregiver 0186,Helwan,Cairo,B,8,mobility_support,infection_control,Sat;Sun;Thu;Wed,night;overnight,Arabic;English,214,3.52,0.536,pending,4
+CG0187,Synthetic Caregiver 0187,Haram,Giza,B,17,dementia_care;mobility_support;personal_care;postoperative_support,basic_nursing;caregiver_training,Fri;Mon;Sat;Sun;Thu;Tue;Wed,flexible,Arabic;English,277,3.1,0.458,pending,45
+CG0188,Synthetic Caregiver 0188,Mohandessin,Giza,A,20,personal_care;vital_sign_recording,,Fri;Mon;Sat;Sun;Tue;Wed,day;flexible,Arabic;English,337,3.99,0.868,pending,58
+CG0189,Synthetic Caregiver 0189,Dokki,Giza,A,20,wound_dressing_basic,,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night,Arabic;English,358,5.0,0.463,verified,11
+CG0190,Synthetic Caregiver 0190,Helwan,Cairo,B,7,companionship;medication_reminders;night_supervision;wound_dressing_basic,caregiver_training;first_aid;infection_control,Fri;Mon;Wed,day;flexible,Arabic;English,190,4.29,0.538,pending,1
+CG0191,Synthetic Caregiver 0191,Zamalek,Cairo,A,8,mobility_support;wound_dressing_basic,elderly_care;first_aid,Fri;Mon;Sun;Thu;Tue;Wed,night,Arabic,179,3.81,0.554,verified,16
+CG0192,Synthetic Caregiver 0192,Faiyum,Faiyum,C,5,companionship;dementia_care;vital_sign_recording,caregiver_training;infection_control,Mon;Sat;Sun;Wed,day;flexible;overnight,Arabic,120,4.45,0.91,verified,28
+CG0193,Synthetic Caregiver 0193,Dokki,Giza,A,24,companionship;feeding_support;mobility_support;night_supervision,,Mon;Thu;Wed,flexible;night;overnight,Arabic,404,4.53,0.759,verified,20
+CG0194,Synthetic Caregiver 0194,Heliopolis,Cairo,A,4,companionship;feeding_support;mobility_support;vital_sign_recording,basic_nursing;caregiver_training;elderly_care,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,285,4.35,0.633,verified,33
+CG0195,Synthetic Caregiver 0195,Haram,Giza,B,1,companionship;mobility_support;postoperative_support,basic_nursing;caregiver_training;first_aid,Fri;Sat;Thu,day,Arabic;English,120,4.24,0.826,verified,5
+CG0196,Synthetic Caregiver 0196,Alexandria East,Alexandria,B,16,feeding_support;wound_dressing_basic,,Fri;Sun;Thu,day;flexible;night;overnight,English,370,4.02,0.779,verified,12
+CG0197,Synthetic Caregiver 0197,Minya,Minya,C,2,dementia_care;postoperative_support;wound_dressing_basic,,Fri;Thu,day,Arabic,131,4.33,0.911,verified,78
+CG0198,Synthetic Caregiver 0198,Zamalek,Cairo,A,18,dementia_care;personal_care;postoperative_support,,Fri;Mon;Sat;Sun;Thu;Tue;Wed,flexible;overnight,Arabic,376,4.53,0.928,rejected,35
+CG0199,Synthetic Caregiver 0199,Tanta,Gharbia,B,19,companionship;medication_reminders;mobility_support,basic_nursing,Mon;Tue;Wed,flexible;night,English,290,4.71,0.538,verified,58
+CG0200,Synthetic Caregiver 0200,Heliopolis,Cairo,A,24,night_supervision;postoperative_support,basic_nursing;first_aid,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,486,4.01,0.559,verified,73
+CG0201,Synthetic Caregiver 0201,Maadi,Cairo,A,19,postoperative_support,basic_nursing;infection_control,Fri;Mon;Tue,day;flexible;night;overnight,Arabic,317,4.61,0.98,verified,47
+CG0202,Synthetic Caregiver 0202,10th of Ramadan,Sharqia,B,9,mobility_support;night_supervision;personal_care;vital_sign_recording,,Fri;Mon,day;flexible;night;overnight,Arabic;English,192,3.84,0.947,verified,70
+CG0203,Synthetic Caregiver 0203,Tanta,Gharbia,B,7,companionship;feeding_support;medication_reminders;personal_care,caregiver_training;elderly_care;infection_control,Fri;Mon;Wed,flexible;overnight,Arabic,215,3.47,0.93,verified,54
+CG0204,Synthetic Caregiver 0204,Haram,Giza,B,18,mobility_support;personal_care;vital_sign_recording;wound_dressing_basic,elderly_care;first_aid;infection_control,Mon;Sun;Thu;Tue;Wed,overnight,Arabic,331,3.54,0.464,verified,35
+CG0205,Synthetic Caregiver 0205,Sheikh Zayed,Giza,A,19,companionship;postoperative_support,basic_nursing;first_aid;infection_control,Fri;Mon;Sat,day;overnight,Arabic,373,5.0,0.813,verified,59
+CG0206,Synthetic Caregiver 0206,Maadi,Cairo,A,0,mobility_support,infection_control,Fri;Mon;Sun;Thu;Tue;Wed,day,Arabic,180,4.2,0.573,verified,9
+CG0207,Synthetic Caregiver 0207,Minya,Minya,C,20,companionship;feeding_support;mobility_support,,Sat;Thu;Tue;Wed,night;overnight,Arabic;English,268,4.51,0.488,verified,15
+CG0208,Synthetic Caregiver 0208,Zagazig,Sharqia,B,3,medication_reminders;personal_care;vital_sign_recording,,Fri;Thu,night,Arabic,120,3.53,0.583,verified,32
+CG0209,Synthetic Caregiver 0209,Faiyum,Faiyum,C,0,companionship;feeding_support;medication_reminders;vital_sign_recording,,Fri;Mon;Sat;Sun;Thu;Tue;Wed,flexible,Arabic,127,4.56,0.636,verified,49
+CG0210,Synthetic Caregiver 0210,Minya,Minya,C,12,medication_reminders;night_supervision,basic_nursing;elderly_care;first_aid,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night,Arabic;English,246,4.81,0.526,verified,71
+CG0211,Synthetic Caregiver 0211,Mohandessin,Giza,A,20,personal_care;postoperative_support,basic_nursing;caregiver_training;elderly_care,Thu;Tue,flexible,Arabic,328,3.31,0.87,verified,11
+CG0212,Synthetic Caregiver 0212,10th of Ramadan,Sharqia,B,2,dementia_care;night_supervision;postoperative_support;wound_dressing_basic,caregiver_training;elderly_care,Fri;Mon;Sat;Sun;Thu;Wed,flexible;night;overnight,Arabic,120,4.14,0.989,rejected,11
+CG0213,Synthetic Caregiver 0213,Ismailia,Ismailia,B,5,night_supervision;postoperative_support,,Fri;Sat;Wed,day;flexible;night;overnight,Arabic,149,4.6,0.876,verified,44
+CG0214,Synthetic Caregiver 0214,Haram,Giza,B,2,companionship;medication_reminders,basic_nursing,Mon;Sun;Thu,day;flexible;night,Arabic;English,120,4.02,0.628,verified,74
+CG0215,Synthetic Caregiver 0215,Tanta,Gharbia,B,20,medication_reminders;night_supervision,basic_nursing;first_aid;infection_control,Fri;Sat;Wed,day;flexible;overnight,Arabic,266,4.39,0.742,verified,47
+CG0216,Synthetic Caregiver 0216,New Cairo,Cairo,A,2,dementia_care,first_aid,Mon;Sun,day,Arabic,172,3.48,0.782,verified,3
+CG0217,Synthetic Caregiver 0217,Faisal,Giza,B,15,mobility_support,,Fri;Sat;Sun;Thu;Wed,day;flexible;night,Arabic,226,4.91,0.597,verified,9
+CG0218,Synthetic Caregiver 0218,Heliopolis,Cairo,A,21,medication_reminders,caregiver_training,Mon;Sat,day;flexible;night;overnight,Arabic,323,3.51,0.85,pending,51
+CG0219,Synthetic Caregiver 0219,Beni Suef,Beni Suef,C,21,dementia_care;wound_dressing_basic,,Mon;Sat;Sun;Wed,day;flexible;night;overnight,Arabic;English,259,4.99,0.893,pending,50
+CG0220,Synthetic Caregiver 0220,Alexandria West,Alexandria,B,10,personal_care;postoperative_support,,Mon;Sat;Sun;Wed,day,Arabic,230,4.99,0.77,verified,69
+CG0221,Synthetic Caregiver 0221,Minya,Minya,C,21,companionship;medication_reminders;vital_sign_recording;wound_dressing_basic,basic_nursing,Mon;Sat;Sun;Thu;Tue,day;flexible;night,Arabic,363,3.89,0.851,verified,14
+CG0222,Synthetic Caregiver 0222,New Cairo,Cairo,A,0,companionship;postoperative_support,elderly_care,Fri;Mon;Sat;Sun;Thu;Tue;Wed,night,Arabic,241,4.3,0.948,verified,43
+CG0223,Synthetic Caregiver 0223,New Cairo,Cairo,A,14,companionship;medication_reminders;postoperative_support,basic_nursing;first_aid,Mon;Wed,day;flexible;overnight,Arabic;English,312,3.46,0.978,verified,25
+CG0224,Synthetic Caregiver 0224,Helwan,Cairo,B,20,companionship;mobility_support,basic_nursing;caregiver_training;infection_control,Sun;Tue,day;night;overnight,Arabic,287,3.65,0.565,verified,56
+CG0225,Synthetic Caregiver 0225,Minya,Minya,C,17,dementia_care,caregiver_training;elderly_care;first_aid,Mon;Sun,night,Arabic,326,4.32,0.744,rejected,15
+CG0226,Synthetic Caregiver 0226,Sheikh Zayed,Giza,A,7,medication_reminders;night_supervision;postoperative_support,,Mon;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,160,3.94,0.571,verified,77
+CG0227,Synthetic Caregiver 0227,Sheikh Zayed,Giza,A,25,companionship;night_supervision;personal_care;wound_dressing_basic,elderly_care;infection_control,Mon;Sun;Thu;Tue,overnight,Arabic;English,346,3.86,0.878,verified,65
+CG0228,Synthetic Caregiver 0228,Faiyum,Faiyum,C,15,dementia_care;night_supervision;postoperative_support,infection_control,Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic;English,255,3.32,0.493,verified,70
+CG0229,Synthetic Caregiver 0229,Alexandria West,Alexandria,B,2,night_supervision;personal_care;vital_sign_recording,,Fri;Mon;Sat;Sun;Thu;Tue;Wed,flexible;night;overnight,Arabic;English,180,4.19,0.689,pending,75
+CG0230,Synthetic Caregiver 0230,Faisal,Giza,B,18,night_supervision;vital_sign_recording,basic_nursing;first_aid;infection_control,Fri;Mon;Sat;Sun;Thu;Tue,day;flexible;night;overnight,Arabic,343,4.82,0.677,verified,18
+CG0231,Synthetic Caregiver 0231,Suez,Suez,B,9,feeding_support;medication_reminders;vital_sign_recording,elderly_care;infection_control,Fri;Thu;Tue,night,Arabic;English,185,5.0,0.854,verified,47
+CG0232,Synthetic Caregiver 0232,Helwan,Cairo,B,6,medication_reminders;night_supervision;wound_dressing_basic,caregiver_training;elderly_care;first_aid,Fri;Mon;Sun;Thu;Wed,day;flexible;night;overnight,Arabic,120,4.0,0.476,pending,76
+CG0233,Synthetic Caregiver 0233,Tanta,Gharbia,B,7,companionship,caregiver_training;elderly_care;first_aid,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;overnight,Arabic,181,4.04,0.836,verified,75
+CG0234,Synthetic Caregiver 0234,Maadi,Cairo,A,16,wound_dressing_basic,first_aid;infection_control,Fri;Sat;Thu;Tue;Wed,day;flexible;overnight,Arabic,375,4.64,0.859,verified,5
+CG0235,Synthetic Caregiver 0235,Mansoura,Dakahlia,B,3,night_supervision;personal_care;postoperative_support;vital_sign_recording,,Fri;Sat;Tue,day,Arabic,186,4.7,0.744,verified,66
+CG0236,Synthetic Caregiver 0236,Zagazig,Sharqia,B,16,dementia_care;feeding_support;medication_reminders;vital_sign_recording,caregiver_training;first_aid;infection_control,Fri;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,338,3.99,0.559,verified,10
+CG0237,Synthetic Caregiver 0237,Tanta,Gharbia,B,12,postoperative_support;vital_sign_recording;wound_dressing_basic,,Tue;Wed,overnight,Arabic,262,3.89,0.698,verified,35
+CG0238,Synthetic Caregiver 0238,Zamalek,Cairo,A,1,medication_reminders;night_supervision;personal_care,caregiver_training;elderly_care;first_aid,Fri;Mon,day;night,English,202,4.84,0.795,verified,0
+CG0239,Synthetic Caregiver 0239,Haram,Giza,B,8,dementia_care;medication_reminders;postoperative_support,basic_nursing;caregiver_training,Sun;Wed,day;night;overnight,Arabic,160,3.56,0.565,verified,56
+CG0240,Synthetic Caregiver 0240,Zagazig,Sharqia,B,20,feeding_support;night_supervision;postoperative_support;vital_sign_recording,first_aid;infection_control,Mon;Sun;Wed,night,Arabic;English,313,4.42,0.657,verified,6
+CG0241,Synthetic Caregiver 0241,Ain Shams,Cairo,B,12,mobility_support;night_supervision,elderly_care,Fri;Mon;Sat;Wed,overnight,Arabic;English,270,4.55,0.688,verified,38
+CG0242,Synthetic Caregiver 0242,Haram,Giza,B,13,vital_sign_recording,,Thu;Wed,day;flexible;night,Arabic;English,315,4.87,0.778,verified,30
+CG0243,Synthetic Caregiver 0243,Alexandria West,Alexandria,B,2,night_supervision,caregiver_training;first_aid;infection_control,Fri;Sat;Wed,night,Arabic,170,3.83,0.657,verified,38
+CG0244,Synthetic Caregiver 0244,Faisal,Giza,B,10,companionship,basic_nursing;elderly_care;infection_control,Sun;Tue;Wed,day;flexible;night,Arabic,180,4.33,0.741,verified,25
+CG0245,Synthetic Caregiver 0245,6th of October,Giza,B,0,dementia_care;personal_care;vital_sign_recording;wound_dressing_basic,caregiver_training;elderly_care;first_aid,Fri;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,120,4.15,0.742,verified,73
+CG0246,Synthetic Caregiver 0246,Dokki,Giza,A,7,companionship;mobility_support,elderly_care,Fri;Mon;Sat;Thu;Tue;Wed,flexible,Arabic,255,4.6,0.955,verified,27
+CG0247,Synthetic Caregiver 0247,Suez,Suez,B,7,personal_care;postoperative_support;vital_sign_recording,infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night,Arabic,239,4.21,0.93,verified,65
+CG0248,Synthetic Caregiver 0248,10th of Ramadan,Sharqia,B,8,mobility_support,,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;night;overnight,Arabic,151,3.9,0.968,verified,27
+CG0249,Synthetic Caregiver 0249,Suez,Suez,B,15,mobility_support;personal_care;vital_sign_recording,infection_control,Tue;Wed,overnight,English,291,3.77,0.939,verified,40
+CG0250,Synthetic Caregiver 0250,10th of Ramadan,Sharqia,B,7,companionship,caregiver_training,Fri;Mon;Wed,flexible;night;overnight,Arabic,120,4.3,0.754,verified,33
+CG0251,Synthetic Caregiver 0251,Alexandria West,Alexandria,B,14,postoperative_support;vital_sign_recording,,Mon;Wed,day;flexible;night;overnight,Arabic,189,4.24,0.744,pending,62
+CG0252,Synthetic Caregiver 0252,Tanta,Gharbia,B,13,feeding_support,caregiver_training;first_aid;infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,272,4.33,0.867,rejected,24
+CG0253,Synthetic Caregiver 0253,Suez,Suez,B,4,dementia_care;feeding_support;medication_reminders;vital_sign_recording,,Fri;Mon;Sat;Sun;Tue;Wed,flexible;night,Arabic,148,3.59,0.793,verified,35
+CG0254,Synthetic Caregiver 0254,Tanta,Gharbia,B,24,medication_reminders;personal_care;vital_sign_recording;wound_dressing_basic,elderly_care;first_aid,Fri;Mon;Sun;Tue;Wed,flexible;overnight,Arabic,324,4.68,0.955,verified,24
+CG0255,Synthetic Caregiver 0255,Alexandria East,Alexandria,B,17,medication_reminders;night_supervision;postoperative_support,basic_nursing;elderly_care;first_aid,Mon;Sat;Sun;Thu,day;flexible;overnight,Arabic,301,4.0,0.517,verified,17
+CG0256,Synthetic Caregiver 0256,Heliopolis,Cairo,A,13,companionship;mobility_support;postoperative_support;wound_dressing_basic,first_aid,Fri;Sat;Thu;Tue,day;night;overnight,Arabic;English,240,4.27,0.973,verified,69
+CG0257,Synthetic Caregiver 0257,Faisal,Giza,B,13,companionship;medication_reminders,,Mon;Sat;Sun;Thu;Tue,day;flexible;night,Arabic;English,249,3.77,0.465,rejected,2
+CG0258,Synthetic Caregiver 0258,New Cairo,Cairo,A,12,feeding_support,basic_nursing,Fri;Mon;Thu;Tue;Wed,day,Arabic,343,4.14,0.581,pending,66
+CG0259,Synthetic Caregiver 0259,Faiyum,Faiyum,C,6,night_supervision,caregiver_training;first_aid;infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,flexible;night;overnight,Arabic,198,5.0,0.483,verified,2
+CG0260,Synthetic Caregiver 0260,Ain Shams,Cairo,B,5,companionship;dementia_care;vital_sign_recording;wound_dressing_basic,basic_nursing;infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible,Arabic,121,3.92,0.976,verified,3
+CG0261,Synthetic Caregiver 0261,Tanta,Gharbia,B,14,dementia_care;personal_care;postoperative_support;vital_sign_recording,basic_nursing;first_aid;infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night,Arabic,142,4.11,0.726,verified,2
+CG0262,Synthetic Caregiver 0262,Mohandessin,Giza,A,8,dementia_care,first_aid;infection_control,Fri;Mon;Sat,day;flexible;night;overnight,Arabic;English,287,4.7,0.714,verified,68
+CG0263,Synthetic Caregiver 0263,Ismailia,Ismailia,B,17,mobility_support;vital_sign_recording,caregiver_training;infection_control,Sat;Tue,day;flexible;night;overnight,Arabic,295,4.2,0.806,verified,58
+CG0264,Synthetic Caregiver 0264,6th of October,Giza,B,12,feeding_support;mobility_support;wound_dressing_basic,caregiver_training;infection_control,Mon;Sat;Sun;Wed,flexible;night,Arabic,322,4.82,0.958,verified,80
+CG0265,Synthetic Caregiver 0265,Shubra,Cairo,B,1,dementia_care;feeding_support;medication_reminders;night_supervision,,Sun;Thu,day;flexible;night,Arabic,120,4.81,0.706,verified,60
+CG0266,Synthetic Caregiver 0266,Tanta,Gharbia,B,17,feeding_support;medication_reminders;postoperative_support;wound_dressing_basic,basic_nursing;infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,170,3.64,0.67,verified,40
+CG0267,Synthetic Caregiver 0267,Tanta,Gharbia,B,20,dementia_care;night_supervision,basic_nursing;caregiver_training;infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,318,3.27,0.816,verified,64
+CG0268,Synthetic Caregiver 0268,Alexandria East,Alexandria,B,18,medication_reminders;wound_dressing_basic,caregiver_training;first_aid,Fri;Sun;Tue;Wed,day;flexible;night;overnight,Arabic,271,4.52,0.657,verified,43
+CG0269,Synthetic Caregiver 0269,Zagazig,Sharqia,B,21,personal_care,elderly_care;infection_control,Fri;Sat;Thu;Tue;Wed,day;flexible;night,Arabic,284,5.0,0.653,verified,32
+CG0270,Synthetic Caregiver 0270,Alexandria East,Alexandria,B,21,vital_sign_recording,caregiver_training,Mon;Thu,day;night;overnight,Arabic,233,4.53,0.693,verified,4
+CG0271,Synthetic Caregiver 0271,Zamalek,Cairo,A,1,mobility_support,basic_nursing;elderly_care;first_aid,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;overnight,Arabic;English,168,4.9,0.673,verified,34
+CG0272,Synthetic Caregiver 0272,Helwan,Cairo,B,14,night_supervision;vital_sign_recording,basic_nursing;first_aid;infection_control,Mon;Sat;Thu,flexible,Arabic,233,3.24,0.751,verified,57
+CG0273,Synthetic Caregiver 0273,Faisal,Giza,B,24,feeding_support;medication_reminders;vital_sign_recording,caregiver_training;elderly_care;infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,night,Arabic;English,296,4.37,0.609,rejected,39
+CG0274,Synthetic Caregiver 0274,Faiyum,Faiyum,C,19,personal_care,basic_nursing;first_aid;infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,flexible;night,Arabic;English,275,4.55,0.49,verified,73
+CG0275,Synthetic Caregiver 0275,6th of October,Giza,B,6,companionship;dementia_care;personal_care,,Fri;Sat;Tue;Wed,night,Arabic,214,3.99,0.579,verified,54
+CG0276,Synthetic Caregiver 0276,Sheikh Zayed,Giza,A,11,companionship;dementia_care;medication_reminders;night_supervision,elderly_care;first_aid;infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;overnight,Arabic;English,237,4.36,0.566,verified,31
+CG0277,Synthetic Caregiver 0277,Zagazig,Sharqia,B,22,companionship;mobility_support;night_supervision;wound_dressing_basic,basic_nursing;elderly_care,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible,Arabic,349,3.38,0.565,verified,53
+CG0278,Synthetic Caregiver 0278,Nasr City,Cairo,A,12,mobility_support;postoperative_support,first_aid;infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,Arabic,268,4.11,0.677,pending,22
+CG0279,Synthetic Caregiver 0279,New Cairo,Cairo,A,22,companionship;wound_dressing_basic,caregiver_training;first_aid;infection_control,Fri;Sat;Sun;Thu,day;flexible;overnight,English,353,4.6,0.794,verified,61
+CG0280,Synthetic Caregiver 0280,Alexandria East,Alexandria,B,10,mobility_support,elderly_care,Fri;Sun;Thu;Tue;Wed,day,Arabic,179,4.58,0.477,verified,6
+CG0281,Synthetic Caregiver 0281,Sheikh Zayed,Giza,A,2,medication_reminders;mobility_support;vital_sign_recording,,Fri;Mon;Sat;Sun;Thu;Tue;Wed,flexible;night,Arabic,236,4.57,0.771,verified,48
+CG0282,Synthetic Caregiver 0282,Haram,Giza,B,0,companionship;night_supervision;vital_sign_recording,first_aid;infection_control,Mon;Sun;Thu;Tue;Wed,night,Arabic,177,4.7,0.956,verified,8
+CG0283,Synthetic Caregiver 0283,Faisal,Giza,B,10,night_supervision,caregiver_training,Fri;Mon;Sun;Thu;Tue;Wed,day;night,Arabic;English,231,4.03,0.784,verified,58
+CG0284,Synthetic Caregiver 0284,Mansoura,Dakahlia,B,20,feeding_support;mobility_support,elderly_care;infection_control,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;overnight,English,214,3.88,0.576,verified,76
+CG0285,Synthetic Caregiver 0285,Mansoura,Dakahlia,B,24,feeding_support,caregiver_training;elderly_care;infection_control,Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,English,358,4.48,0.942,verified,4
+CG0286,Synthetic Caregiver 0286,Faiyum,Faiyum,C,2,medication_reminders;mobility_support;postoperative_support,caregiver_training;elderly_care,Fri;Mon;Tue;Wed,day;flexible;night;overnight,Arabic,120,4.38,0.821,verified,15
+CG0287,Synthetic Caregiver 0287,Ain Shams,Cairo,B,20,dementia_care;mobility_support;postoperative_support;wound_dressing_basic,first_aid,Fri;Mon;Sat;Thu;Wed,day;night,Arabic,259,3.56,0.655,verified,42
+CG0288,Synthetic Caregiver 0288,6th of October,Giza,B,1,personal_care,caregiver_training,Fri;Mon;Sat;Sun;Thu;Tue,day;flexible;night,English,262,4.14,0.641,verified,12
+CG0289,Synthetic Caregiver 0289,Heliopolis,Cairo,A,9,companionship;medication_reminders;mobility_support;night_supervision,elderly_care;first_aid;infection_control,Sat;Sun;Thu;Tue,day;night;overnight,Arabic,308,4.16,0.912,verified,68
+CG0290,Synthetic Caregiver 0290,Mohandessin,Giza,A,5,mobility_support;personal_care,,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;night;overnight,Arabic,234,3.33,0.478,verified,57
+CG0291,Synthetic Caregiver 0291,Faisal,Giza,B,1,personal_care;postoperative_support,basic_nursing;caregiver_training;infection_control,Sun;Tue,overnight,Arabic,177,4.53,0.936,verified,74
+CG0292,Synthetic Caregiver 0292,Shubra,Cairo,B,22,feeding_support;medication_reminders;night_supervision;wound_dressing_basic,basic_nursing;caregiver_training;first_aid,Fri;Sun;Tue,day;flexible;night;overnight,Arabic,313,5.0,0.923,verified,42
+CG0293,Synthetic Caregiver 0293,Sheikh Zayed,Giza,A,14,night_supervision,infection_control,Fri;Thu;Wed,flexible;night;overnight,Arabic,274,3.76,0.493,pending,9
+CG0294,Synthetic Caregiver 0294,10th of Ramadan,Sharqia,B,1,personal_care;postoperative_support;vital_sign_recording,basic_nursing;elderly_care;infection_control,Fri;Mon;Thu;Tue;Wed,day;night;overnight,Arabic;English,166,3.9,0.566,verified,26
+CG0295,Synthetic Caregiver 0295,Alexandria East,Alexandria,B,25,companionship;medication_reminders;mobility_support;night_supervision,basic_nursing;first_aid;infection_control,Fri;Mon;Thu,night,Arabic,324,3.8,0.567,verified,66
+CG0296,Synthetic Caregiver 0296,Faiyum,Faiyum,C,5,wound_dressing_basic,,Mon;Sat;Sun;Thu;Tue,flexible;night;overnight,Arabic,120,3.82,0.49,verified,67
+CG0297,Synthetic Caregiver 0297,Faiyum,Faiyum,C,24,dementia_care;night_supervision;personal_care,first_aid,Fri;Mon;Sat;Sun;Thu;Tue,day;night,Arabic,323,4.01,0.811,verified,22
+CG0298,Synthetic Caregiver 0298,Mansoura,Dakahlia,B,13,companionship;feeding_support;night_supervision;wound_dressing_basic,basic_nursing;first_aid;infection_control,Sat;Thu;Wed,flexible;night,English,256,4.6,0.489,verified,2
+CG0299,Synthetic Caregiver 0299,Helwan,Cairo,B,6,dementia_care;vital_sign_recording,,Fri;Mon;Sat;Sun;Thu;Tue;Wed,day;flexible;night;overnight,English,120,4.44,0.904,verified,74
+CG0300,Synthetic Caregiver 0300,Suez,Suez,B,11,companionship;personal_care;vital_sign_recording;wound_dressing_basic,basic_nursing;caregiver_training;elderly_care,Fri;Sat;Sun;Thu;Wed,flexible;night;overnight,Arabic,159,3.84,0.467,verified,25

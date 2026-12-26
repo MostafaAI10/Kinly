@@ -1,0 +1,17 @@
+{
+  "care_request_id": "550e8400-e29b-41d4-a716-446655440000",
+  "model_version": "matching-ranker-v1.0.0",
+  "eligible_count": 1,
+  "disclaimer": "Ranking suggestions are decision support only (trained on synthetic data). People make the final choice.",
+  "results": [
+    {
+      "caregiver_id": "660e8400-e29b-41d4-a716-446655440111",
+      "score": 0.9184,
+      "reasons": [
+        "Covers 2 of 2 required skills",
+        "About 2 km from the patient's area (estimate)",
+        "Available on 3 of 3 requested days"
+      ]
+    }
+  ]
+}

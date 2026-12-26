@@ -1,0 +1,6 @@
+fastapi==0.168.5
+uvicorn==0.55.0
+pydantic==2.13.5
+xgboost-cpu==3.5.0
+numpy==2.5.3
+pandas==3.0.5

@@ -1,0 +1,1001 @@
+request_id,care_file_id,area,governorate,area_tier,required_skills,condition_categories,mobility_level,patient_language,requested_days,requested_shift_type,hours_per_shift,max_distance_km,budget_egp,request_status,split
+MR00001,MCF0001,Haram,Giza,B,personal_care;vital_sign_recording,postoperative_recovery,needs_substantial_support,Arabic,Mon,flexible,8,20,665,open,train
+MR00002,MCF0002,New Cairo,Cairo,A,companionship;medication_reminders,frailty_support;hypertension_monitoring,needs_some_support,Arabic,Fri;Mon,overnight,4,30,634,matched,train
+MR00003,MCF0003,Ain Shams,Cairo,B,companionship;mobility_support;personal_care;postoperative_support,mobility_limitation;multiple_medications,needs_substantial_support,Arabic,Fri;Sat;Sun;Tue;Wed,night,8,15,510,open,train
+MR00004,MCF0004,Alexandria East,Alexandria,B,companionship;night_supervision;vital_sign_recording;wound_dressing_basic,hypertension_monitoring;mobility_limitation;multiple_medications,independent,Arabic,Thu,day,4,5,409,matched,test
+MR00005,MCF0005,Faiyum,Faiyum,C,medication_reminders;mobility_support;night_supervision;personal_care,memory_support_need,needs_substantial_support,Arabic,Mon;Sun;Thu;Tue,day,10,10,553,closed,validation
+MR00006,MCF0006,Mohandessin,Giza,A,dementia_care;mobility_support;personal_care,limited_independence;memory_support_need,independent,Arabic,Thu,day,24,20,1405,matched,train
+MR00007,MCF0007,Mansoura,Dakahlia,B,mobility_support;night_supervision,diabetes_monitoring;postoperative_recovery,independent,Arabic;English,Mon;Thu,flexible,4,20,286,open,train
+MR00008,MCF0008,Faiyum,Faiyum,C,vital_sign_recording,frailty_support;hypertension_monitoring;limited_independence,needs_substantial_support,Arabic,Fri;Sun;Thu;Tue;Wed,overnight,8,30,336,open,train
+MR00009,MCF0009,Alexandria West,Alexandria,B,night_supervision,hypertension_monitoring;limited_independence;multiple_medications,needs_substantial_support,Arabic,Fri;Mon,day,4,20,388,closed,train
+MR00010,MCF0010,Haram,Giza,B,medication_reminders;mobility_support;night_supervision;personal_care,mobility_limitation,independent,Arabic,Fri;Mon;Sat;Thu,overnight,4,10,287,open,train
+MR00011,MCF0011,Alexandria West,Alexandria,B,dementia_care;medication_reminders;mobility_support,hypertension_monitoring;mobility_limitation;multiple_medications,independent,Arabic;English,Mon;Wed,day,12,20,730,matched,test
+MR00012,MCF0012,Faisal,Giza,B,dementia_care;medication_reminders;night_supervision;vital_sign_recording,multiple_medications,needs_substantial_support,Arabic,Fri;Thu,flexible,6,20,450,matched,train
+MR00013,MCF0013,New Cairo,Cairo,A,dementia_care;personal_care;wound_dressing_basic,frailty_support;multiple_medications;postoperative_recovery,needs_some_support,Arabic,Sat;Sun;Wed,flexible,8,15,701,matched,train
+MR00014,MCF0014,Suez,Suez,B,night_supervision;postoperative_support;wound_dressing_basic,diabetes_monitoring;mobility_limitation,needs_some_support,Arabic,Fri;Sun;Wed,day,6,15,305,matched,validation
+MR00015,MCF0015,Dokki,Giza,A,postoperative_support;vital_sign_recording,multiple_medications,needs_substantial_support,Arabic;English,Sat,night,12,10,1035,matched,test
+MR00016,MCF0016,6th of October,Giza,B,feeding_support;night_supervision;personal_care;postoperative_support,diabetes_monitoring;multiple_medications,needs_some_support,Arabic;English,Fri;Mon;Sat;Tue,night,4,5,338,closed,validation
+MR00017,MCF0017,6th of October,Giza,B,companionship;dementia_care;mobility_support;wound_dressing_basic,diabetes_monitoring;multiple_medications;postoperative_recovery,independent,Arabic;English,Fri;Mon;Tue;Wed,day,8,20,521,closed,test
+MR00018,MCF0018,Helwan,Cairo,B,feeding_support;medication_reminders;personal_care,limited_independence;mobility_limitation;postoperative_recovery,independent,Arabic;English,Sun;Thu;Wed,night,4,5,275,open,validation
+MR00019,MCF0019,Alexandria West,Alexandria,B,mobility_support;night_supervision;personal_care,postoperative_recovery,independent,Arabic,Fri;Mon;Sun;Tue,flexible,12,30,735,open,test
+MR00020,MCF0020,Dokki,Giza,A,companionship;medication_reminders;personal_care;postoperative_support,memory_support_need,needs_some_support,Arabic,Sat;Sun;Wed,flexible,24,10,1428,matched,train
+MR00021,MCF0021,Faisal,Giza,B,night_supervision;personal_care,diabetes_monitoring;frailty_support,needs_substantial_support,Arabic;English,Fri;Wed,night,12,30,748,matched,train
+MR00022,MCF0022,Ain Shams,Cairo,B,personal_care;vital_sign_recording,mobility_limitation,needs_some_support,Arabic,Fri;Wed,day,12,15,646,open,train
+MR00023,MCF0023,Haram,Giza,B,feeding_support;medication_reminders;mobility_support;night_supervision,diabetes_monitoring,independent,English,Fri,overnight,4,5,250,open,test
+MR00024,MCF0024,Beni Suef,Beni Suef,C,dementia_care;postoperative_support;vital_sign_recording,frailty_support;limited_independence;postoperative_recovery,independent,English,Sun;Thu,day,10,30,604,matched,train
+MR00025,MCF0025,Mansoura,Dakahlia,B,feeding_support;night_supervision;postoperative_support;wound_dressing_basic,postoperative_recovery,needs_substantial_support,Arabic,Fri;Sat;Sun;Thu,night,6,5,413,open,train
+MR00026,MCF0026,Helwan,Cairo,B,companionship;feeding_support;medication_reminders;mobility_support,diabetes_monitoring;multiple_medications,independent,Arabic,Mon;Thu,day,10,20,386,open,train
+MR00027,MCF0027,Heliopolis,Cairo,A,medication_reminders;vital_sign_recording,frailty_support;hypertension_monitoring;mobility_limitation,needs_substantial_support,Arabic,Mon,day,6,5,379,matched,validation
+MR00028,MCF0028,Ismailia,Ismailia,B,vital_sign_recording,memory_support_need;mobility_limitation;multiple_medications,needs_substantial_support,Arabic,Mon;Sat;Thu;Tue;Wed,night,12,10,683,open,train
+MR00029,MCF0029,Zamalek,Cairo,A,medication_reminders;night_supervision;personal_care,frailty_support,needs_some_support,Arabic,Fri;Sun;Thu,night,10,30,787,matched,train
+MR00030,MCF0030,10th of Ramadan,Sharqia,B,companionship;feeding_support;medication_reminders;wound_dressing_basic,frailty_support;postoperative_recovery,needs_substantial_support,Arabic,Fri;Sat;Thu;Tue;Wed,flexible,4,20,272,matched,train
+MR00031,MCF0031,Heliopolis,Cairo,A,dementia_care;medication_reminders;personal_care;vital_sign_recording,hypertension_monitoring;mobility_limitation,needs_some_support,Arabic,Fri,overnight,12,30,707,open,train
+MR00032,MCF0032,Faiyum,Faiyum,C,companionship,diabetes_monitoring;limited_independence;postoperative_recovery,independent,Arabic;English,Mon;Thu,flexible,8,5,395,open,validation
+MR00033,MCF0033,Minya,Minya,C,mobility_support;vital_sign_recording,multiple_medications,needs_substantial_support,Arabic,Mon;Sat;Sun;Thu;Tue,flexible,6,5,589,matched,train
+MR00034,MCF0034,10th of Ramadan,Sharqia,B,feeding_support;medication_reminders;vital_sign_recording;wound_dressing_basic,limited_independence,needs_some_support,Arabic;English,Fri;Sat;Thu;Tue,flexible,6,30,417,matched,train
+MR00035,MCF0035,Heliopolis,Cairo,A,companionship;personal_care;vital_sign_recording,frailty_support;limited_independence;memory_support_need,needs_some_support,Arabic,Fri;Thu,overnight,12,5,933,open,train
+MR00036,MCF0036,Suez,Suez,B,medication_reminders;postoperative_support;vital_sign_recording,limited_independence;mobility_limitation,needs_some_support,Arabic,Mon;Thu;Tue;Wed,night,12,15,898,open,test
+MR00037,MCF0037,Helwan,Cairo,B,companionship;dementia_care;mobility_support;wound_dressing_basic,hypertension_monitoring;mobility_limitation;multiple_medications,needs_some_support,English,Mon;Sat;Sun;Thu;Wed,day,8,15,605,open,train
+MR00038,MCF0038,Faiyum,Faiyum,C,companionship;medication_reminders;mobility_support;wound_dressing_basic,postoperative_recovery,independent,Arabic,Fri;Sat;Sun;Thu;Wed,day,4,30,385,closed,test
+MR00039,MCF0039,Mansoura,Dakahlia,B,feeding_support;medication_reminders;mobility_support;wound_dressing_basic,hypertension_monitoring,independent,Arabic,Thu;Wed,overnight,10,20,517,open,test
+MR00040,MCF0040,Heliopolis,Cairo,A,feeding_support;personal_care,diabetes_monitoring;mobility_limitation,needs_some_support,Arabic,Fri;Mon;Thu;Wed,overnight,12,20,926,open,test
+MR00041,MCF0041,Tanta,Gharbia,B,companionship;personal_care;postoperative_support;wound_dressing_basic,limited_independence,independent,Arabic;English,Fri;Mon;Wed,day,8,20,530,matched,train
+MR00042,MCF0042,10th of Ramadan,Sharqia,B,mobility_support;personal_care,frailty_support;multiple_medications,needs_substantial_support,Arabic,Fri;Mon;Sun;Tue,overnight,12,20,618,matched,test
+MR00043,MCF0043,Nasr City,Cairo,A,wound_dressing_basic,diabetes_monitoring;hypertension_monitoring,independent,Arabic,Sat;Thu,flexible,4,20,532,closed,train
+MR00044,MCF0044,Suez,Suez,B,dementia_care;feeding_support;wound_dressing_basic,hypertension_monitoring;mobility_limitation;multiple_medications,independent,Arabic,Mon;Sat;Sun;Tue;Wed,day,24,10,1340,matched,train
+MR00045,MCF0045,Zagazig,Sharqia,B,personal_care,mobility_limitation,needs_some_support,Arabic,Sat;Sun,overnight,6,20,371,open,train
+MR00046,MCF0046,Helwan,Cairo,B,feeding_support;medication_reminders;personal_care;vital_sign_recording,frailty_support;mobility_limitation;postoperative_recovery,independent,Arabic;English,Sat;Thu;Wed,day,12,30,731,open,train
+MR00047,MCF0047,Heliopolis,Cairo,A,dementia_care;postoperative_support,hypertension_monitoring;limited_independence,needs_some_support,Arabic,Fri;Mon;Sat,night,8,20,853,closed,train
+MR00048,MCF0048,Dokki,Giza,A,feeding_support;mobility_support;personal_care;wound_dressing_basic,diabetes_monitoring;mobility_limitation,independent,Arabic,Mon;Thu;Wed,night,24,10,1331,open,train
+MR00049,MCF0049,Haram,Giza,B,dementia_care;medication_reminders,diabetes_monitoring;memory_support_need;postoperative_recovery,independent,Arabic,Mon,day,24,10,1275,closed,train
+MR00050,MCF0050,Nasr City,Cairo,A,feeding_support;vital_sign_recording,multiple_medications,needs_some_support,Arabic,Fri;Sun;Thu;Tue;Wed,overnight,8,10,707,open,train
+MR00051,MCF0051,Maadi,Cairo,A,companionship;feeding_support;medication_reminders;night_supervision,multiple_medications,needs_substantial_support,Arabic,Sat;Tue,overnight,12,5,813,matched,train
+MR00052,MCF0052,10th of Ramadan,Sharqia,B,vital_sign_recording,diabetes_monitoring,needs_substantial_support,Arabic;English,Fri;Sun;Wed,flexible,12,10,729,matched,train
+MR00053,MCF0053,New Cairo,Cairo,A,night_supervision;vital_sign_recording,memory_support_need,independent,Arabic,Fri,flexible,8,15,665,closed,train
+MR00054,MCF0054,Zagazig,Sharqia,B,dementia_care;medication_reminders;night_supervision;personal_care,diabetes_monitoring;limited_independence;mobility_limitation,independent,Arabic,Thu;Tue;Wed,day,6,30,379,open,train
+MR00055,MCF0055,New Cairo,Cairo,A,vital_sign_recording,hypertension_monitoring;memory_support_need;postoperative_recovery,independent,Arabic,Wed,day,10,10,749,closed,train
+MR00056,MCF0056,Zagazig,Sharqia,B,mobility_support;personal_care;vital_sign_recording,postoperative_recovery,needs_some_support,Arabic,Mon,night,8,15,590,closed,validation
+MR00057,MCF0057,Faiyum,Faiyum,C,dementia_care;night_supervision;personal_care,limited_independence;memory_support_need;multiple_medications,independent,Arabic,Fri;Sun;Wed,night,12,5,662,open,validation
+MR00058,MCF0058,Ismailia,Ismailia,B,companionship;dementia_care;night_supervision;postoperative_support,frailty_support;limited_independence;postoperative_recovery,needs_substantial_support,Arabic,Fri;Sat;Sun;Wed,flexible,12,5,769,open,train
+MR00059,MCF0059,Haram,Giza,B,dementia_care;feeding_support,diabetes_monitoring;limited_independence;mobility_limitation,needs_substantial_support,Arabic,Fri;Mon;Sat;Sun;Thu,night,6,5,479,open,train
+MR00060,MCF0060,Maadi,Cairo,A,companionship;postoperative_support,mobility_limitation,independent,Arabic,Fri;Sat;Sun;Thu,night,8,10,723,matched,train
+MR00061,MCF0061,Alexandria West,Alexandria,B,feeding_support;medication_reminders;night_supervision;vital_sign_recording,limited_independence;mobility_limitation,needs_substantial_support,Arabic,Sat;Sun;Thu;Wed,night,24,15,1198,matched,test
+MR00062,MCF0062,Haram,Giza,B,feeding_support;mobility_support;personal_care;wound_dressing_basic,diabetes_monitoring;hypertension_monitoring;mobility_limitation,needs_substantial_support,Arabic,Mon;Sat;Thu;Wed,day,10,30,549,open,validation
+MR00063,MCF0063,Beni Suef,Beni Suef,C,companionship;medication_reminders;vital_sign_recording,memory_support_need;multiple_medications,independent,Arabic,Fri;Mon;Thu,flexible,8,10,423,matched,train
+MR00064,MCF0064,Dokki,Giza,A,dementia_care;personal_care;vital_sign_recording,frailty_support,needs_some_support,Arabic,Fri;Wed,day,4,15,473,open,train
+MR00065,MCF0065,Zamalek,Cairo,A,companionship;dementia_care;postoperative_support;vital_sign_recording,diabetes_monitoring;multiple_medications,needs_substantial_support,Arabic,Mon;Tue,night,4,15,410,matched,train
+MR00066,MCF0066,Ain Shams,Cairo,B,personal_care;postoperative_support;vital_sign_recording,postoperative_recovery,independent,Arabic,Sat;Sun;Thu;Tue,day,12,5,784,closed,train
+MR00067,MCF0067,Dokki,Giza,A,feeding_support,diabetes_monitoring;multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Fri;Sun;Thu;Tue,day,8,20,582,open,train
+MR00068,MCF0068,Faisal,Giza,B,dementia_care;personal_care;postoperative_support;vital_sign_recording,frailty_support;mobility_limitation,independent,Arabic,Fri;Mon;Sun;Thu;Tue,flexible,8,20,496,closed,validation
+MR00069,MCF0069,Mansoura,Dakahlia,B,feeding_support;personal_care;postoperative_support,postoperative_recovery,needs_substantial_support,Arabic,Mon;Sun;Thu;Wed,overnight,6,15,449,closed,train
+MR00070,MCF0070,Ain Shams,Cairo,B,dementia_care;night_supervision;personal_care,frailty_support;hypertension_monitoring;memory_support_need,needs_substantial_support,Arabic;English,Wed,day,12,15,839,open,train
+MR00071,MCF0071,Alexandria East,Alexandria,B,vital_sign_recording,diabetes_monitoring;limited_independence;mobility_limitation,needs_substantial_support,Arabic,Fri;Thu,flexible,12,20,786,open,test
+MR00072,MCF0072,Minya,Minya,C,feeding_support;mobility_support,hypertension_monitoring;memory_support_need,needs_substantial_support,Arabic,Wed,night,6,5,334,open,test
+MR00073,MCF0073,Mansoura,Dakahlia,B,vital_sign_recording,frailty_support;limited_independence,needs_substantial_support,Arabic,Fri;Mon;Tue,night,8,30,519,open,train
+MR00074,MCF0074,Faiyum,Faiyum,C,dementia_care;medication_reminders;night_supervision,diabetes_monitoring;mobility_limitation,needs_substantial_support,Arabic,Mon,overnight,4,5,256,open,train
+MR00075,MCF0075,Sheikh Zayed,Giza,A,dementia_care;medication_reminders;postoperative_support,limited_independence;mobility_limitation;multiple_medications,needs_some_support,Arabic,Fri;Mon;Sun;Thu;Wed,flexible,8,20,272,matched,train
+MR00076,MCF0076,Ismailia,Ismailia,B,feeding_support;night_supervision;vital_sign_recording,diabetes_monitoring;mobility_limitation,needs_substantial_support,Arabic,Fri;Sat;Tue,night,8,10,611,open,train
+MR00077,MCF0077,Beni Suef,Beni Suef,C,companionship,hypertension_monitoring,needs_substantial_support,Arabic,Fri;Wed,flexible,12,5,814,open,validation
+MR00078,MCF0078,Minya,Minya,C,companionship;dementia_care;feeding_support;vital_sign_recording,hypertension_monitoring;multiple_medications,needs_some_support,Arabic,Sat;Thu;Tue,overnight,12,30,773,open,train
+MR00079,MCF0079,Maadi,Cairo,A,medication_reminders;vital_sign_recording,limited_independence;mobility_limitation;multiple_medications,needs_some_support,Arabic,Fri;Mon;Sat;Tue;Wed,flexible,12,10,950,matched,train
+MR00080,MCF0080,Zamalek,Cairo,A,companionship;dementia_care;wound_dressing_basic,frailty_support;hypertension_monitoring,needs_substantial_support,Arabic,Fri;Tue,overnight,6,30,585,closed,train
+MR00081,MCF0081,Mansoura,Dakahlia,B,companionship;feeding_support;personal_care;postoperative_support,multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Fri;Sat;Sun,flexible,4,15,392,matched,test
+MR00082,MCF0082,10th of Ramadan,Sharqia,B,dementia_care;mobility_support;night_supervision;personal_care,hypertension_monitoring;mobility_limitation,needs_substantial_support,Arabic,Sat;Tue,overnight,12,10,610,matched,train
+MR00083,MCF0083,Minya,Minya,C,feeding_support;postoperative_support,limited_independence,independent,Arabic,Tue,flexible,6,20,362,open,train
+MR00084,MCF0084,Faiyum,Faiyum,C,companionship;mobility_support,diabetes_monitoring;hypertension_monitoring;multiple_medications,needs_some_support,Arabic,Fri;Sat;Wed,day,12,10,863,matched,train
+MR00085,MCF0085,Heliopolis,Cairo,A,companionship;feeding_support;personal_care,diabetes_monitoring;hypertension_monitoring;mobility_limitation,needs_some_support,Arabic,Sat;Sun,flexible,6,20,478,matched,test
+MR00086,MCF0086,Suez,Suez,B,postoperative_support;wound_dressing_basic,hypertension_monitoring,needs_substantial_support,English,Fri;Mon;Sat;Tue;Wed,night,10,15,573,closed,test
+MR00087,MCF0087,Helwan,Cairo,B,dementia_care;night_supervision,diabetes_monitoring;hypertension_monitoring;multiple_medications,needs_substantial_support,Arabic,Fri;Mon;Thu;Tue;Wed,day,12,30,958,closed,train
+MR00088,MCF0088,Faisal,Giza,B,companionship;personal_care;vital_sign_recording;wound_dressing_basic,postoperative_recovery,needs_substantial_support,Arabic,Fri;Mon;Thu;Wed,night,8,5,513,open,test
+MR00089,MCF0089,Zamalek,Cairo,A,feeding_support;night_supervision;postoperative_support;vital_sign_recording,frailty_support,independent,Arabic,Fri;Sat;Sun;Thu,overnight,12,10,903,matched,train
+MR00090,MCF0090,6th of October,Giza,B,mobility_support,diabetes_monitoring;postoperative_recovery,needs_substantial_support,Arabic,Sun;Thu,day,8,30,514,open,train
+MR00091,MCF0091,Helwan,Cairo,B,feeding_support;medication_reminders;night_supervision;postoperative_support,multiple_medications,needs_some_support,Arabic,Fri;Sat;Thu,overnight,4,10,250,closed,train
+MR00092,MCF0092,Beni Suef,Beni Suef,C,mobility_support;postoperative_support,limited_independence;multiple_medications;postoperative_recovery,independent,Arabic,Mon;Sat;Sun;Tue;Wed,flexible,6,5,382,closed,train
+MR00093,MCF0093,Zamalek,Cairo,A,mobility_support;postoperative_support,hypertension_monitoring;multiple_medications,needs_substantial_support,Arabic,Mon;Wed,flexible,8,5,680,matched,train
+MR00094,MCF0094,Alexandria East,Alexandria,B,dementia_care;medication_reminders;postoperative_support,multiple_medications,needs_substantial_support,Arabic,Sun;Tue,day,8,5,626,closed,test
+MR00095,MCF0095,Zamalek,Cairo,A,dementia_care;medication_reminders;personal_care,diabetes_monitoring;hypertension_monitoring;memory_support_need,needs_substantial_support,Arabic,Fri;Sun;Wed,flexible,6,10,362,closed,train
+MR00096,MCF0096,Sheikh Zayed,Giza,A,dementia_care;medication_reminders;wound_dressing_basic,diabetes_monitoring;frailty_support;limited_independence,independent,Arabic;English,Fri;Sat;Sun;Thu;Wed,overnight,8,30,603,open,test
+MR00097,MCF0097,Mansoura,Dakahlia,B,companionship;dementia_care;personal_care;vital_sign_recording,hypertension_monitoring;memory_support_need,needs_some_support,Arabic,Thu;Wed,flexible,6,30,391,open,test
+MR00098,MCF0098,Helwan,Cairo,B,dementia_care;personal_care,hypertension_monitoring,needs_substantial_support,Arabic,Fri;Mon;Sat;Thu;Tue,flexible,10,30,525,open,train
+MR00099,MCF0099,Ain Shams,Cairo,B,dementia_care;feeding_support;vital_sign_recording;wound_dressing_basic,postoperative_recovery,needs_some_support,Arabic,Fri;Mon;Sat;Sun;Tue,night,12,5,750,open,train
+MR00100,MCF0100,Alexandria East,Alexandria,B,mobility_support;night_supervision;postoperative_support;wound_dressing_basic,diabetes_monitoring;hypertension_monitoring,needs_some_support,Arabic,Sun;Tue;Wed,night,6,20,415,open,train
+MR00101,MCF0101,Sheikh Zayed,Giza,A,personal_care,frailty_support,independent,Arabic;English,Fri;Sat;Sun;Thu;Tue,overnight,12,5,890,matched,train
+MR00102,MCF0102,Alexandria West,Alexandria,B,feeding_support;mobility_support;postoperative_support,frailty_support;hypertension_monitoring;postoperative_recovery,independent,Arabic,Sun,overnight,4,5,554,open,train
+MR00103,MCF0103,Tanta,Gharbia,B,mobility_support,memory_support_need,needs_substantial_support,Arabic,Mon,night,8,10,487,open,test
+MR00104,MCF0104,10th of Ramadan,Sharqia,B,dementia_care;feeding_support;night_supervision;postoperative_support,frailty_support;limited_independence;postoperative_recovery,needs_substantial_support,Arabic,Mon;Sun;Thu;Tue,night,12,5,743,matched,train
+MR00105,MCF0105,Heliopolis,Cairo,A,feeding_support;postoperative_support,frailty_support;hypertension_monitoring;limited_independence,independent,English,Fri;Mon;Thu;Tue,night,10,10,764,open,test
+MR00106,MCF0106,Shubra,Cairo,B,feeding_support;mobility_support;postoperative_support;wound_dressing_basic,hypertension_monitoring;mobility_limitation;multiple_medications,needs_some_support,Arabic;English,Sat;Sun;Thu;Tue;Wed,day,4,30,279,closed,train
+MR00107,MCF0107,Dokki,Giza,A,dementia_care;feeding_support;wound_dressing_basic,mobility_limitation,independent,Arabic,Fri;Mon;Sun,overnight,6,10,582,open,train
+MR00108,MCF0108,Shubra,Cairo,B,dementia_care;medication_reminders;postoperative_support,mobility_limitation,needs_some_support,Arabic,Fri;Sat;Sun;Thu,overnight,6,30,406,open,validation
+MR00109,MCF0109,Mohandessin,Giza,A,medication_reminders;personal_care;postoperative_support,memory_support_need;mobility_limitation;postoperative_recovery,needs_some_support,Arabic;English,Sat;Thu;Wed,overnight,8,10,669,matched,train
+MR00110,MCF0110,Minya,Minya,C,medication_reminders;mobility_support,mobility_limitation;multiple_medications,independent,Arabic,Sat,day,8,5,630,matched,train
+MR00111,MCF0111,Shubra,Cairo,B,companionship;dementia_care;mobility_support;wound_dressing_basic,mobility_limitation,needs_some_support,Arabic;English,Fri;Mon;Tue;Wed,flexible,8,30,423,matched,train
+MR00112,MCF0112,Nasr City,Cairo,A,companionship;feeding_support;mobility_support;personal_care,memory_support_need,needs_substantial_support,Arabic,Mon,overnight,10,20,750,matched,train
+MR00113,MCF0113,Mohandessin,Giza,A,companionship,limited_independence,needs_substantial_support,Arabic,Mon;Sat;Sun,day,24,15,1136,open,train
+MR00114,MCF0114,Zamalek,Cairo,A,companionship;feeding_support;personal_care,postoperative_recovery,independent,Arabic,Sat;Sun;Wed,night,8,5,832,matched,train
+MR00115,MCF0115,Faisal,Giza,B,companionship,postoperative_recovery,independent,Arabic,Sat;Sun,flexible,8,20,698,open,train
+MR00116,MCF0116,Zamalek,Cairo,A,feeding_support;medication_reminders,postoperative_recovery,needs_substantial_support,Arabic,Fri;Mon;Wed,night,4,10,460,matched,test
+MR00117,MCF0117,Sheikh Zayed,Giza,A,feeding_support;night_supervision;vital_sign_recording,diabetes_monitoring;frailty_support,independent,Arabic,Mon;Sun,overnight,8,15,563,open,train
+MR00118,MCF0118,Haram,Giza,B,dementia_care,diabetes_monitoring;frailty_support;hypertension_monitoring,needs_some_support,Arabic,Mon;Sat;Sun;Thu;Wed,day,6,30,330,closed,train
+MR00119,MCF0119,Mansoura,Dakahlia,B,dementia_care;wound_dressing_basic,mobility_limitation,independent,Arabic;English,Sat;Thu;Wed,night,24,5,1108,open,train
+MR00120,MCF0120,Ismailia,Ismailia,B,companionship;feeding_support,diabetes_monitoring;mobility_limitation,independent,Arabic,Mon,overnight,10,20,468,closed,train
+MR00121,MCF0121,Alexandria East,Alexandria,B,night_supervision,diabetes_monitoring;frailty_support;memory_support_need,independent,Arabic,Mon;Sat;Thu;Tue;Wed,day,8,10,443,matched,test
+MR00122,MCF0122,Sheikh Zayed,Giza,A,wound_dressing_basic,frailty_support,needs_substantial_support,Arabic,Fri;Sat;Thu;Wed,flexible,10,5,644,matched,train
+MR00123,MCF0123,Alexandria West,Alexandria,B,postoperative_support;vital_sign_recording,memory_support_need;mobility_limitation,needs_substantial_support,English,Mon;Sat;Thu,night,6,5,353,matched,train
+MR00124,MCF0124,Faisal,Giza,B,dementia_care;medication_reminders;personal_care,diabetes_monitoring;hypertension_monitoring;memory_support_need,needs_substantial_support,Arabic,Mon;Sat;Sun,flexible,4,20,250,matched,test
+MR00125,MCF0125,New Cairo,Cairo,A,companionship;personal_care;postoperative_support,mobility_limitation,needs_some_support,Arabic,Fri;Sat;Thu;Tue,night,10,20,557,matched,validation
+MR00126,MCF0126,Tanta,Gharbia,B,companionship;personal_care;postoperative_support;wound_dressing_basic,diabetes_monitoring;postoperative_recovery,needs_substantial_support,Arabic,Fri;Mon;Sun;Tue,flexible,12,20,621,closed,train
+MR00127,MCF0127,Zagazig,Sharqia,B,mobility_support;postoperative_support;vital_sign_recording;wound_dressing_basic,memory_support_need;multiple_medications,needs_substantial_support,Arabic,Fri;Sun;Wed,flexible,6,30,406,matched,train
+MR00128,MCF0128,Mohandessin,Giza,A,dementia_care;personal_care;postoperative_support;wound_dressing_basic,frailty_support;memory_support_need;mobility_limitation,needs_substantial_support,Arabic,Fri;Sun;Tue;Wed,overnight,12,5,1012,open,train
+MR00129,MCF0129,Beni Suef,Beni Suef,C,companionship;medication_reminders;mobility_support,limited_independence;postoperative_recovery,independent,Arabic,Sat;Thu;Tue;Wed,flexible,4,5,414,matched,test
+MR00130,MCF0130,Faiyum,Faiyum,C,companionship;feeding_support;medication_reminders,limited_independence;postoperative_recovery,needs_some_support,Arabic,Fri;Sun;Thu;Wed,day,24,20,1236,open,train
+MR00131,MCF0131,Minya,Minya,C,personal_care,mobility_limitation,needs_substantial_support,Arabic,Fri;Sat;Tue,flexible,8,15,555,matched,test
+MR00132,MCF0132,Alexandria West,Alexandria,B,dementia_care;feeding_support;mobility_support,diabetes_monitoring;memory_support_need;postoperative_recovery,needs_substantial_support,Arabic,Fri;Mon;Sun,flexible,12,30,580,closed,train
+MR00133,MCF0133,Nasr City,Cairo,A,feeding_support;medication_reminders;night_supervision,frailty_support,independent,Arabic,Mon;Sun;Tue;Wed,overnight,10,5,718,open,validation
+MR00134,MCF0134,6th of October,Giza,B,mobility_support,limited_independence;mobility_limitation;postoperative_recovery,independent,Arabic,Thu,overnight,10,20,522,open,test
+MR00135,MCF0135,Mohandessin,Giza,A,companionship;feeding_support;postoperative_support;wound_dressing_basic,frailty_support;postoperative_recovery,needs_substantial_support,Arabic;English,Tue,night,8,30,541,open,validation
+MR00136,MCF0136,Ismailia,Ismailia,B,companionship;dementia_care;vital_sign_recording;wound_dressing_basic,memory_support_need;postoperative_recovery,needs_substantial_support,Arabic,Fri;Sat;Sun;Thu;Wed,flexible,4,15,299,open,validation
+MR00137,MCF0137,Haram,Giza,B,companionship;dementia_care;medication_reminders;wound_dressing_basic,diabetes_monitoring;memory_support_need,independent,Arabic,Sat;Sun;Thu;Wed,day,10,15,535,matched,validation
+MR00138,MCF0138,Ismailia,Ismailia,B,vital_sign_recording,frailty_support,independent,Arabic,Wed,flexible,6,10,589,closed,train
+MR00139,MCF0139,6th of October,Giza,B,companionship;dementia_care;personal_care;postoperative_support,hypertension_monitoring;multiple_medications;postoperative_recovery,needs_some_support,Arabic,Sun,overnight,8,20,600,open,test
+MR00140,MCF0140,Tanta,Gharbia,B,dementia_care;feeding_support;postoperative_support;wound_dressing_basic,diabetes_monitoring;frailty_support,needs_some_support,Arabic,Thu,day,12,15,634,closed,train
+MR00141,MCF0141,Alexandria West,Alexandria,B,night_supervision,diabetes_monitoring;hypertension_monitoring;postoperative_recovery,needs_some_support,Arabic,Fri;Mon;Sat;Sun;Thu,flexible,6,30,551,closed,validation
+MR00142,MCF0142,Faisal,Giza,B,companionship;dementia_care;postoperative_support;vital_sign_recording,multiple_medications,independent,Arabic,Sat;Sun;Wed,day,10,30,627,open,train
+MR00143,MCF0143,Ismailia,Ismailia,B,postoperative_support;vital_sign_recording,diabetes_monitoring;memory_support_need,independent,Arabic;English,Mon;Sun;Thu;Tue,flexible,4,5,383,open,train
+MR00144,MCF0144,Mansoura,Dakahlia,B,mobility_support,frailty_support;hypertension_monitoring,needs_substantial_support,Arabic,Mon;Sat;Tue,night,8,30,588,matched,train
+MR00145,MCF0145,Minya,Minya,C,companionship;feeding_support;medication_reminders;night_supervision,memory_support_need,independent,Arabic;English,Fri;Mon;Sat;Thu,night,10,15,737,open,train
+MR00146,MCF0146,10th of Ramadan,Sharqia,B,companionship;vital_sign_recording,diabetes_monitoring;hypertension_monitoring;multiple_medications,needs_some_support,Arabic,Sat;Sun;Thu,night,24,5,1177,matched,train
+MR00147,MCF0147,6th of October,Giza,B,dementia_care;mobility_support;personal_care;vital_sign_recording,multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Mon;Sat;Tue,night,4,30,394,open,train
+MR00148,MCF0148,Sheikh Zayed,Giza,A,mobility_support;night_supervision;vital_sign_recording,hypertension_monitoring;memory_support_need;mobility_limitation,needs_some_support,Arabic;English,Fri;Sun;Thu;Tue;Wed,flexible,12,20,1160,open,validation
+MR00149,MCF0149,Minya,Minya,C,companionship;dementia_care;mobility_support,mobility_limitation,needs_substantial_support,Arabic,Wed,day,8,10,526,matched,train
+MR00150,MCF0150,Nasr City,Cairo,A,night_supervision,memory_support_need;multiple_medications,needs_some_support,Arabic,Mon;Thu;Tue;Wed,flexible,4,20,554,closed,train
+MR00151,MCF0151,New Cairo,Cairo,A,vital_sign_recording,diabetes_monitoring;memory_support_need;multiple_medications,needs_substantial_support,Arabic,Fri;Thu;Tue,night,4,5,526,closed,test
+MR00152,MCF0152,10th of Ramadan,Sharqia,B,feeding_support;medication_reminders;mobility_support;personal_care,frailty_support;hypertension_monitoring,independent,Arabic,Mon;Sat;Tue;Wed,flexible,8,10,561,closed,train
+MR00153,MCF0153,New Cairo,Cairo,A,mobility_support;personal_care;vital_sign_recording,limited_independence,independent,Arabic,Mon;Sun,flexible,8,5,603,matched,train
+MR00154,MCF0154,10th of Ramadan,Sharqia,B,night_supervision,diabetes_monitoring;memory_support_need,needs_some_support,Arabic,Fri;Mon;Sat;Thu;Tue,day,10,5,744,open,train
+MR00155,MCF0155,Suez,Suez,B,medication_reminders;personal_care,multiple_medications,needs_some_support,Arabic,Sun;Thu,night,8,15,529,open,test
+MR00156,MCF0156,Shubra,Cairo,B,feeding_support;mobility_support;vital_sign_recording;wound_dressing_basic,diabetes_monitoring;memory_support_need;mobility_limitation,needs_substantial_support,Arabic,Sun;Wed,day,12,20,597,matched,train
+MR00157,MCF0157,Minya,Minya,C,companionship;night_supervision;vital_sign_recording,mobility_limitation;multiple_medications,needs_substantial_support,Arabic,Tue;Wed,overnight,8,20,633,open,train
+MR00158,MCF0158,Suez,Suez,B,companionship;dementia_care;mobility_support;night_supervision,multiple_medications,independent,Arabic,Fri;Sat;Sun;Wed,flexible,8,20,381,closed,train
+MR00159,MCF0159,Beni Suef,Beni Suef,C,feeding_support;mobility_support,memory_support_need;mobility_limitation,independent,Arabic,Fri;Wed,overnight,4,15,407,matched,train
+MR00160,MCF0160,Beni Suef,Beni Suef,C,feeding_support;postoperative_support,frailty_support,needs_some_support,Arabic;English,Mon;Sat;Sun;Wed,overnight,10,5,585,open,validation
+MR00161,MCF0161,Suez,Suez,B,vital_sign_recording,limited_independence;memory_support_need;postoperative_recovery,needs_some_support,Arabic,Sun;Tue;Wed,day,12,10,784,matched,train
+MR00162,MCF0162,Mohandessin,Giza,A,companionship,diabetes_monitoring;frailty_support,independent,Arabic,Sat;Sun;Tue;Wed,overnight,8,30,681,open,train
+MR00163,MCF0163,Maadi,Cairo,A,companionship;feeding_support;vital_sign_recording;wound_dressing_basic,limited_independence,independent,Arabic,Mon;Sun;Tue,night,4,20,492,closed,train
+MR00164,MCF0164,Heliopolis,Cairo,A,personal_care;wound_dressing_basic,frailty_support,needs_some_support,Arabic,Mon;Sun;Thu;Tue;Wed,day,4,10,574,matched,train
+MR00165,MCF0165,Nasr City,Cairo,A,dementia_care;personal_care,hypertension_monitoring;mobility_limitation,needs_some_support,Arabic,Fri;Mon;Thu;Tue;Wed,overnight,12,30,855,open,train
+MR00166,MCF0166,Sheikh Zayed,Giza,A,companionship,multiple_medications,independent,Arabic,Fri;Mon;Sun,overnight,8,15,625,matched,train
+MR00167,MCF0167,Nasr City,Cairo,A,dementia_care;feeding_support;medication_reminders;postoperative_support,hypertension_monitoring;multiple_medications;postoperative_recovery,needs_some_support,Arabic,Sat;Sun;Thu;Tue;Wed,day,6,5,529,matched,test
+MR00168,MCF0168,New Cairo,Cairo,A,night_supervision;wound_dressing_basic,memory_support_need;postoperative_recovery,independent,Arabic,Fri;Wed,night,12,20,774,open,train
+MR00169,MCF0169,Dokki,Giza,A,medication_reminders;personal_care;vital_sign_recording,hypertension_monitoring;memory_support_need;postoperative_recovery,independent,Arabic,Mon;Sat;Sun,day,12,15,816,closed,train
+MR00170,MCF0170,Tanta,Gharbia,B,dementia_care,limited_independence,needs_some_support,Arabic;English,Mon;Sat;Thu;Wed,overnight,8,15,484,open,train
+MR00171,MCF0171,10th of Ramadan,Sharqia,B,mobility_support;vital_sign_recording,diabetes_monitoring,needs_substantial_support,Arabic,Fri;Mon;Sat;Thu;Wed,day,12,30,631,open,test
+MR00172,MCF0172,6th of October,Giza,B,companionship;medication_reminders;night_supervision,frailty_support;limited_independence;multiple_medications,needs_substantial_support,Arabic,Fri;Sat,overnight,10,15,628,matched,train
+MR00173,MCF0173,Ismailia,Ismailia,B,wound_dressing_basic,frailty_support;memory_support_need,independent,Arabic,Sun;Wed,night,24,5,1213,open,train
+MR00174,MCF0174,Nasr City,Cairo,A,dementia_care;medication_reminders;night_supervision;vital_sign_recording,diabetes_monitoring;limited_independence,needs_some_support,Arabic,Mon;Sat;Sun;Thu;Wed,day,8,5,722,matched,train
+MR00175,MCF0175,Dokki,Giza,A,mobility_support;vital_sign_recording;wound_dressing_basic,frailty_support,needs_some_support,Arabic,Mon;Sat;Thu;Tue,flexible,12,5,612,closed,train
+MR00176,MCF0176,Mansoura,Dakahlia,B,personal_care,mobility_limitation,needs_substantial_support,Arabic,Fri;Sat;Thu;Tue;Wed,overnight,6,15,343,open,train
+MR00177,MCF0177,Nasr City,Cairo,A,wound_dressing_basic,frailty_support;limited_independence;postoperative_recovery,independent,Arabic,Fri;Mon;Sat;Tue;Wed,flexible,8,10,832,open,train
+MR00178,MCF0178,Suez,Suez,B,medication_reminders;personal_care;postoperative_support;vital_sign_recording,limited_independence;memory_support_need;multiple_medications,needs_substantial_support,Arabic,Thu,night,12,10,650,matched,train
+MR00179,MCF0179,Shubra,Cairo,B,companionship;feeding_support;personal_care,diabetes_monitoring;hypertension_monitoring;memory_support_need,independent,Arabic,Sat;Thu;Wed,overnight,12,10,600,matched,validation
+MR00180,MCF0180,Suez,Suez,B,medication_reminders;personal_care,postoperative_recovery,needs_some_support,Arabic,Fri;Thu,day,12,15,754,matched,train
+MR00181,MCF0181,Mohandessin,Giza,A,night_supervision,diabetes_monitoring;frailty_support;memory_support_need,independent,Arabic;English,Mon;Sun;Thu;Tue;Wed,overnight,6,20,424,closed,test
+MR00182,MCF0182,Mohandessin,Giza,A,dementia_care;vital_sign_recording,frailty_support;hypertension_monitoring;memory_support_need,independent,Arabic,Sat;Sun;Thu,night,8,30,615,open,train
+MR00183,MCF0183,Mansoura,Dakahlia,B,personal_care,memory_support_need,needs_some_support,Arabic,Fri;Wed,night,8,5,336,matched,train
+MR00184,MCF0184,Ain Shams,Cairo,B,companionship;feeding_support;postoperative_support;vital_sign_recording,mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic,Mon;Thu,day,8,20,754,closed,train
+MR00185,MCF0185,10th of Ramadan,Sharqia,B,feeding_support;personal_care;postoperative_support;vital_sign_recording,postoperative_recovery,needs_substantial_support,Arabic;English,Fri;Tue,flexible,8,20,532,matched,train
+MR00186,MCF0186,Zamalek,Cairo,A,companionship;wound_dressing_basic,diabetes_monitoring;hypertension_monitoring,independent,Arabic,Sat;Sun;Thu;Tue;Wed,night,12,5,904,matched,train
+MR00187,MCF0187,Heliopolis,Cairo,A,feeding_support;medication_reminders;night_supervision,limited_independence,needs_some_support,Arabic,Mon;Wed,day,12,20,883,open,train
+MR00188,MCF0188,10th of Ramadan,Sharqia,B,dementia_care;mobility_support;vital_sign_recording,diabetes_monitoring,independent,Arabic,Fri;Sat;Sun;Tue,day,6,5,350,open,train
+MR00189,MCF0189,10th of Ramadan,Sharqia,B,feeding_support,memory_support_need;multiple_medications,needs_some_support,Arabic,Fri;Sun;Thu;Tue,flexible,4,30,338,closed,train
+MR00190,MCF0190,Helwan,Cairo,B,mobility_support;night_supervision;wound_dressing_basic,hypertension_monitoring;postoperative_recovery,needs_some_support,English,Sun;Tue;Wed,overnight,6,5,388,open,validation
+MR00191,MCF0191,Mansoura,Dakahlia,B,feeding_support,limited_independence;memory_support_need;multiple_medications,independent,English,Thu,day,8,20,546,open,test
+MR00192,MCF0192,Alexandria East,Alexandria,B,companionship;night_supervision;vital_sign_recording,frailty_support;hypertension_monitoring,independent,Arabic,Sat;Sun;Thu;Wed,night,12,20,744,closed,train
+MR00193,MCF0193,Ismailia,Ismailia,B,mobility_support;vital_sign_recording;wound_dressing_basic,diabetes_monitoring;frailty_support;multiple_medications,needs_some_support,Arabic;English,Fri;Mon;Tue,overnight,4,20,250,open,train
+MR00194,MCF0194,Mohandessin,Giza,A,mobility_support,frailty_support;hypertension_monitoring;limited_independence,independent,Arabic,Fri;Sat,day,6,10,409,closed,train
+MR00195,MCF0195,New Cairo,Cairo,A,night_supervision;postoperative_support;vital_sign_recording;wound_dressing_basic,memory_support_need;mobility_limitation,independent,Arabic,Mon;Sat;Sun;Wed,flexible,12,15,830,open,train
+MR00196,MCF0196,Sheikh Zayed,Giza,A,dementia_care,frailty_support;multiple_medications,independent,Arabic,Fri;Sat;Sun;Tue;Wed,flexible,6,30,536,open,train
+MR00197,MCF0197,Dokki,Giza,A,dementia_care;medication_reminders,memory_support_need,needs_substantial_support,Arabic,Fri;Mon;Thu;Tue;Wed,night,10,20,785,matched,validation
+MR00198,MCF0198,Heliopolis,Cairo,A,night_supervision,limited_independence,needs_substantial_support,Arabic;English,Fri;Mon;Thu;Tue;Wed,overnight,8,30,628,matched,test
+MR00199,MCF0199,Faisal,Giza,B,dementia_care;medication_reminders;personal_care;vital_sign_recording,hypertension_monitoring;multiple_medications,needs_some_support,Arabic,Fri,night,12,5,626,open,train
+MR00200,MCF0200,Dokki,Giza,A,feeding_support;medication_reminders;postoperative_support,frailty_support;hypertension_monitoring;multiple_medications,independent,Arabic,Fri;Mon;Sat;Thu;Wed,night,24,10,1477,matched,validation
+MR00201,MCF0201,New Cairo,Cairo,A,dementia_care;personal_care;vital_sign_recording,memory_support_need,independent,Arabic,Fri;Sat;Sun;Thu;Wed,overnight,6,20,631,matched,train
+MR00202,MCF0202,Tanta,Gharbia,B,mobility_support;night_supervision;vital_sign_recording;wound_dressing_basic,diabetes_monitoring;hypertension_monitoring;mobility_limitation,independent,Arabic,Mon;Sun;Thu,overnight,8,10,506,open,validation
+MR00203,MCF0203,Minya,Minya,C,feeding_support,mobility_limitation,needs_some_support,Arabic,Mon;Wed,flexible,24,20,1271,open,train
+MR00204,MCF0204,Heliopolis,Cairo,A,mobility_support;night_supervision;vital_sign_recording;wound_dressing_basic,frailty_support;postoperative_recovery,needs_substantial_support,Arabic,Thu,overnight,8,5,538,open,validation
+MR00205,MCF0205,Helwan,Cairo,B,companionship;feeding_support;night_supervision,hypertension_monitoring;memory_support_need;postoperative_recovery,needs_substantial_support,Arabic,Fri;Sun,night,10,20,979,matched,train
+MR00206,MCF0206,Haram,Giza,B,personal_care,frailty_support;limited_independence;mobility_limitation,needs_some_support,Arabic;English,Sun;Wed,day,4,15,308,open,validation
+MR00207,MCF0207,Heliopolis,Cairo,A,personal_care,hypertension_monitoring,independent,Arabic;English,Mon,overnight,12,15,972,open,train
+MR00208,MCF0208,Maadi,Cairo,A,medication_reminders;vital_sign_recording,mobility_limitation,needs_some_support,Arabic,Thu;Wed,flexible,24,20,1530,closed,train
+MR00209,MCF0209,Mansoura,Dakahlia,B,companionship;mobility_support;night_supervision;vital_sign_recording,frailty_support;mobility_limitation,needs_some_support,Arabic,Fri;Sat;Sun;Thu;Tue,overnight,10,15,701,closed,validation
+MR00210,MCF0210,Faiyum,Faiyum,C,dementia_care;vital_sign_recording,hypertension_monitoring;limited_independence,needs_some_support,Arabic,Fri;Mon;Sun;Thu;Wed,flexible,8,20,824,matched,train
+MR00211,MCF0211,Mansoura,Dakahlia,B,companionship;dementia_care;mobility_support,multiple_medications,needs_substantial_support,Arabic,Sun;Wed,night,12,15,706,closed,train
+MR00212,MCF0212,Suez,Suez,B,feeding_support;medication_reminders;mobility_support,diabetes_monitoring;hypertension_monitoring;memory_support_need,independent,Arabic,Mon;Sat;Sun,day,10,15,670,closed,train
+MR00213,MCF0213,Ain Shams,Cairo,B,mobility_support;night_supervision;wound_dressing_basic,diabetes_monitoring;memory_support_need,independent,Arabic,Fri;Sun,night,12,5,655,open,test
+MR00214,MCF0214,Haram,Giza,B,postoperative_support,limited_independence,needs_substantial_support,Arabic;English,Sun;Wed,night,6,30,420,matched,train
+MR00215,MCF0215,Suez,Suez,B,feeding_support;postoperative_support,frailty_support,needs_some_support,Arabic,Fri;Mon;Sat;Tue;Wed,day,12,20,754,open,train
+MR00216,MCF0216,Nasr City,Cairo,A,companionship;night_supervision;postoperative_support,diabetes_monitoring;hypertension_monitoring;postoperative_recovery,independent,Arabic,Tue,night,12,20,970,open,train
+MR00217,MCF0217,Haram,Giza,B,mobility_support;night_supervision,hypertension_monitoring,needs_some_support,Arabic,Fri;Mon;Sat;Sun;Tue,flexible,6,5,395,closed,validation
+MR00218,MCF0218,Dokki,Giza,A,dementia_care;medication_reminders;night_supervision;postoperative_support,frailty_support;hypertension_monitoring;limited_independence,needs_some_support,Arabic,Mon;Sat;Sun;Thu,day,6,30,594,open,train
+MR00219,MCF0219,Dokki,Giza,A,companionship;feeding_support;night_supervision,hypertension_monitoring;mobility_limitation,needs_some_support,Arabic,Sat;Thu;Wed,overnight,8,5,654,closed,train
+MR00220,MCF0220,Ismailia,Ismailia,B,night_supervision;postoperative_support,frailty_support;mobility_limitation,needs_some_support,Arabic;English,Tue,overnight,8,10,653,open,train
+MR00221,MCF0221,Faiyum,Faiyum,C,postoperative_support;vital_sign_recording,hypertension_monitoring;limited_independence;memory_support_need,needs_some_support,Arabic,Fri;Mon;Tue,overnight,12,10,557,open,train
+MR00222,MCF0222,Mohandessin,Giza,A,mobility_support;postoperative_support;wound_dressing_basic,postoperative_recovery,independent,Arabic,Mon;Sat;Sun;Tue,overnight,10,30,748,open,train
+MR00223,MCF0223,Zagazig,Sharqia,B,companionship;dementia_care;personal_care;wound_dressing_basic,diabetes_monitoring;frailty_support;hypertension_monitoring,needs_some_support,Arabic,Thu,day,12,30,813,matched,test
+MR00224,MCF0224,Faisal,Giza,B,feeding_support;medication_reminders;vital_sign_recording,diabetes_monitoring,independent,Arabic,Mon;Sun;Thu,night,10,30,472,closed,train
+MR00225,MCF0225,Mohandessin,Giza,A,medication_reminders;postoperative_support,hypertension_monitoring,needs_substantial_support,Arabic,Sat;Tue,flexible,10,30,659,matched,train
+MR00226,MCF0226,Faisal,Giza,B,companionship;mobility_support;vital_sign_recording,frailty_support,needs_some_support,Arabic,Fri;Wed,overnight,12,30,704,open,train
+MR00227,MCF0227,Beni Suef,Beni Suef,C,night_supervision;personal_care,hypertension_monitoring;multiple_medications,independent,English,Fri;Sat;Sun,day,6,30,421,closed,train
+MR00228,MCF0228,Alexandria East,Alexandria,B,dementia_care;personal_care,postoperative_recovery,independent,Arabic;English,Fri;Sun;Tue,night,8,30,438,open,validation
+MR00229,MCF0229,New Cairo,Cairo,A,mobility_support;personal_care;postoperative_support,hypertension_monitoring;postoperative_recovery,needs_some_support,Arabic,Fri;Mon;Sat;Sun;Tue,overnight,6,15,462,matched,test
+MR00230,MCF0230,Tanta,Gharbia,B,medication_reminders;postoperative_support,diabetes_monitoring;multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Fri;Mon,flexible,6,30,530,open,train
+MR00231,MCF0231,Ain Shams,Cairo,B,night_supervision;vital_sign_recording,frailty_support;mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic,Fri;Sun;Thu;Tue;Wed,day,12,20,736,open,train
+MR00232,MCF0232,Beni Suef,Beni Suef,C,mobility_support,memory_support_need,independent,Arabic,Mon,day,8,10,461,matched,train
+MR00233,MCF0233,Zamalek,Cairo,A,wound_dressing_basic,hypertension_monitoring;multiple_medications,independent,Arabic,Fri;Mon;Tue;Wed,flexible,10,20,589,open,train
+MR00234,MCF0234,Ain Shams,Cairo,B,mobility_support;wound_dressing_basic,limited_independence;multiple_medications,needs_some_support,Arabic,Mon;Thu;Tue;Wed,day,6,5,282,matched,train
+MR00235,MCF0235,Helwan,Cairo,B,companionship;mobility_support,diabetes_monitoring;hypertension_monitoring;mobility_limitation,needs_some_support,Arabic,Mon;Tue,overnight,24,5,1307,open,train
+MR00236,MCF0236,Nasr City,Cairo,A,night_supervision;personal_care;wound_dressing_basic,diabetes_monitoring;frailty_support;mobility_limitation,needs_substantial_support,Arabic,Fri;Tue,night,10,30,844,matched,validation
+MR00237,MCF0237,Mansoura,Dakahlia,B,companionship;dementia_care,diabetes_monitoring;frailty_support,needs_substantial_support,Arabic;English,Fri;Mon;Tue,flexible,6,5,324,open,train
+MR00238,MCF0238,Alexandria West,Alexandria,B,vital_sign_recording,limited_independence,independent,Arabic,Fri;Mon;Sat;Wed,day,4,10,250,closed,train
+MR00239,MCF0239,Zagazig,Sharqia,B,dementia_care,diabetes_monitoring,independent,Arabic,Fri;Mon;Sat;Thu;Wed,flexible,8,5,407,matched,train
+MR00240,MCF0240,Ain Shams,Cairo,B,companionship;feeding_support;night_supervision;wound_dressing_basic,frailty_support;limited_independence;multiple_medications,needs_some_support,Arabic,Mon,overnight,6,20,459,matched,train
+MR00241,MCF0241,Faiyum,Faiyum,C,medication_reminders;personal_care;wound_dressing_basic,frailty_support;memory_support_need;postoperative_recovery,needs_substantial_support,Arabic,Fri;Mon;Sat;Thu,night,4,30,250,matched,validation
+MR00242,MCF0242,10th of Ramadan,Sharqia,B,dementia_care;feeding_support;mobility_support;vital_sign_recording,hypertension_monitoring;mobility_limitation,needs_substantial_support,Arabic,Fri;Mon;Sun;Tue;Wed,flexible,6,10,535,open,train
+MR00243,MCF0243,Suez,Suez,B,companionship;feeding_support;mobility_support,mobility_limitation;multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Fri;Sat;Sun;Thu;Wed,night,12,30,744,closed,train
+MR00244,MCF0244,Alexandria East,Alexandria,B,wound_dressing_basic,mobility_limitation,independent,Arabic,Mon;Sat;Tue;Wed,night,6,5,602,matched,train
+MR00245,MCF0245,Zamalek,Cairo,A,dementia_care,hypertension_monitoring,independent,Arabic,Fri;Sun;Wed,overnight,6,10,566,open,train
+MR00246,MCF0246,6th of October,Giza,B,vital_sign_recording,diabetes_monitoring;mobility_limitation,needs_substantial_support,Arabic,Mon;Sun,night,4,10,303,open,validation
+MR00247,MCF0247,Faiyum,Faiyum,C,postoperative_support,diabetes_monitoring;memory_support_need;mobility_limitation,independent,Arabic,Tue,night,4,20,250,matched,test
+MR00248,MCF0248,Faisal,Giza,B,postoperative_support;vital_sign_recording,diabetes_monitoring;frailty_support;memory_support_need,needs_substantial_support,Arabic,Fri;Mon;Sat;Sun;Tue,overnight,8,30,583,open,validation
+MR00249,MCF0249,Ain Shams,Cairo,B,feeding_support;mobility_support,limited_independence;memory_support_need;postoperative_recovery,needs_substantial_support,Arabic,Tue;Wed,overnight,6,5,378,open,train
+MR00250,MCF0250,Shubra,Cairo,B,dementia_care;medication_reminders;postoperative_support;vital_sign_recording,diabetes_monitoring,independent,Arabic,Mon;Thu,overnight,6,5,271,open,train
+MR00251,MCF0001,Shubra,Cairo,B,companionship;dementia_care;postoperative_support;wound_dressing_basic,memory_support_need;multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Fri;Mon;Sat;Thu,flexible,8,5,589,open,test
+MR00252,MCF0002,Dokki,Giza,A,wound_dressing_basic,frailty_support;limited_independence;postoperative_recovery,needs_some_support,Arabic,Fri;Thu;Wed,night,4,20,481,open,train
+MR00253,MCF0003,Ain Shams,Cairo,B,dementia_care;medication_reminders;night_supervision;postoperative_support,hypertension_monitoring;mobility_limitation;multiple_medications,needs_substantial_support,Arabic,Thu;Tue,night,12,5,817,open,train
+MR00254,MCF0004,6th of October,Giza,B,feeding_support;medication_reminders,mobility_limitation,needs_substantial_support,Arabic,Fri;Mon;Sat;Sun;Tue,night,4,30,294,matched,validation
+MR00255,MCF0005,Beni Suef,Beni Suef,C,companionship;medication_reminders;wound_dressing_basic,memory_support_need;multiple_medications;postoperative_recovery,needs_some_support,Arabic,Sat;Thu;Tue;Wed,night,10,30,583,open,train
+MR00256,MCF0006,Zamalek,Cairo,A,companionship;wound_dressing_basic,memory_support_need,needs_some_support,Arabic,Mon,day,6,15,774,open,train
+MR00257,MCF0007,Suez,Suez,B,companionship;mobility_support,hypertension_monitoring;mobility_limitation,needs_some_support,Arabic,Sun;Wed,flexible,8,20,638,open,train
+MR00258,MCF0008,Ismailia,Ismailia,B,wound_dressing_basic,hypertension_monitoring,independent,Arabic,Fri;Tue,day,8,30,437,open,validation
+MR00259,MCF0009,New Cairo,Cairo,A,dementia_care,hypertension_monitoring;postoperative_recovery,independent,Arabic,Sat;Sun;Thu;Wed,night,10,10,808,matched,train
+MR00260,MCF0010,Suez,Suez,B,dementia_care;feeding_support;postoperative_support;wound_dressing_basic,diabetes_monitoring;hypertension_monitoring,needs_some_support,Arabic,Sat;Sun,flexible,10,10,715,matched,train
+MR00261,MCF0011,Mansoura,Dakahlia,B,night_supervision;wound_dressing_basic,diabetes_monitoring,needs_substantial_support,Arabic,Fri;Wed,night,12,15,565,open,train
+MR00262,MCF0012,Faisal,Giza,B,mobility_support,diabetes_monitoring;limited_independence;mobility_limitation,needs_substantial_support,Arabic,Thu,flexible,10,5,567,matched,train
+MR00263,MCF0013,Mohandessin,Giza,A,feeding_support;mobility_support;postoperative_support;wound_dressing_basic,multiple_medications,needs_substantial_support,Arabic,Sun;Wed,day,4,15,578,matched,test
+MR00264,MCF0014,Beni Suef,Beni Suef,C,dementia_care;feeding_support,multiple_medications,independent,Arabic;English,Mon;Sat,flexible,6,5,396,matched,test
+MR00265,MCF0015,Alexandria West,Alexandria,B,feeding_support;medication_reminders;postoperative_support,hypertension_monitoring;limited_independence;mobility_limitation,independent,Arabic,Fri;Mon;Sat;Sun;Thu,flexible,8,30,519,matched,test
+MR00266,MCF0016,Ismailia,Ismailia,B,medication_reminders;personal_care;vital_sign_recording;wound_dressing_basic,diabetes_monitoring;hypertension_monitoring;multiple_medications,needs_substantial_support,Arabic,Thu,night,8,15,295,open,train
+MR00267,MCF0017,Zagazig,Sharqia,B,medication_reminders;night_supervision,hypertension_monitoring,needs_substantial_support,Arabic,Mon;Thu;Tue;Wed,day,8,5,504,matched,validation
+MR00268,MCF0018,Maadi,Cairo,A,feeding_support;wound_dressing_basic,postoperative_recovery,independent,Arabic;English,Fri;Mon;Sat,night,12,20,880,closed,train
+MR00269,MCF0019,Beni Suef,Beni Suef,C,dementia_care;vital_sign_recording,diabetes_monitoring;multiple_medications;postoperative_recovery,needs_some_support,Arabic,Thu,flexible,12,10,627,matched,test
+MR00270,MCF0020,Zamalek,Cairo,A,mobility_support,postoperative_recovery,independent,Arabic,Mon;Tue,overnight,10,20,804,matched,train
+MR00271,MCF0021,Mohandessin,Giza,A,companionship;feeding_support;medication_reminders;mobility_support,hypertension_monitoring,needs_substantial_support,Arabic,Tue,flexible,4,5,630,matched,train
+MR00272,MCF0022,Dokki,Giza,A,dementia_care;night_supervision;personal_care;postoperative_support,frailty_support;memory_support_need;mobility_limitation,independent,Arabic,Fri;Sat;Thu,day,4,10,363,closed,train
+MR00273,MCF0023,Helwan,Cairo,B,postoperative_support,diabetes_monitoring;mobility_limitation,needs_substantial_support,Arabic;English,Fri;Mon;Thu;Tue;Wed,overnight,10,30,901,open,train
+MR00274,MCF0024,6th of October,Giza,B,wound_dressing_basic,limited_independence;memory_support_need;multiple_medications,needs_some_support,Arabic,Wed,flexible,10,30,620,closed,train
+MR00275,MCF0025,New Cairo,Cairo,A,feeding_support;night_supervision,memory_support_need;multiple_medications;postoperative_recovery,independent,Arabic,Thu,day,8,20,602,closed,train
+MR00276,MCF0026,New Cairo,Cairo,A,feeding_support;personal_care;vital_sign_recording,postoperative_recovery,needs_some_support,English,Fri;Thu;Tue,night,12,20,923,matched,train
+MR00277,MCF0027,Tanta,Gharbia,B,feeding_support;wound_dressing_basic,diabetes_monitoring;postoperative_recovery,needs_some_support,Arabic,Mon,night,8,20,441,open,train
+MR00278,MCF0028,10th of Ramadan,Sharqia,B,companionship;dementia_care;mobility_support,limited_independence;multiple_medications,needs_some_support,Arabic,Sun;Thu;Tue,day,4,20,352,matched,validation
+MR00279,MCF0029,Heliopolis,Cairo,A,feeding_support;mobility_support;wound_dressing_basic,memory_support_need;mobility_limitation,needs_some_support,Arabic,Fri;Mon;Sun;Wed,flexible,8,30,716,matched,train
+MR00280,MCF0030,Helwan,Cairo,B,dementia_care;feeding_support;mobility_support;personal_care,mobility_limitation,independent,Arabic;English,Fri;Sat;Sun;Thu,flexible,4,15,339,open,train
+MR00281,MCF0031,Suez,Suez,B,feeding_support;wound_dressing_basic,postoperative_recovery,needs_some_support,Arabic,Fri;Mon;Sat;Sun,overnight,8,20,449,open,test
+MR00282,MCF0032,Heliopolis,Cairo,A,companionship;feeding_support,diabetes_monitoring;frailty_support,independent,English,Mon;Sun;Wed,night,8,15,617,matched,test
+MR00283,MCF0033,Mansoura,Dakahlia,B,dementia_care;vital_sign_recording,memory_support_need,needs_some_support,Arabic,Fri;Sat;Sun;Thu;Wed,flexible,24,20,1360,open,train
+MR00284,MCF0034,Zagazig,Sharqia,B,night_supervision,memory_support_need;mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic,Fri;Mon;Sat;Thu;Wed,flexible,8,30,348,matched,train
+MR00285,MCF0035,Sheikh Zayed,Giza,A,mobility_support;night_supervision;personal_care,hypertension_monitoring;memory_support_need;postoperative_recovery,needs_substantial_support,Arabic,Wed,night,6,15,714,open,validation
+MR00286,MCF0036,Mansoura,Dakahlia,B,feeding_support;night_supervision;postoperative_support,mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Mon;Sat;Thu;Tue;Wed,overnight,8,10,590,open,train
+MR00287,MCF0037,Zamalek,Cairo,A,dementia_care;mobility_support,diabetes_monitoring;hypertension_monitoring,needs_some_support,Arabic,Fri;Mon;Tue,flexible,10,20,965,closed,train
+MR00288,MCF0038,Ismailia,Ismailia,B,dementia_care,memory_support_need,needs_some_support,Arabic,Fri;Sun;Thu,flexible,6,30,461,matched,train
+MR00289,MCF0039,New Cairo,Cairo,A,mobility_support,diabetes_monitoring;multiple_medications,needs_substantial_support,Arabic;English,Sun;Thu;Tue,night,12,20,770,closed,train
+MR00290,MCF0040,Tanta,Gharbia,B,personal_care;postoperative_support,multiple_medications,needs_some_support,Arabic,Sat;Thu;Tue;Wed,overnight,24,15,1204,matched,train
+MR00291,MCF0041,Faiyum,Faiyum,C,personal_care,hypertension_monitoring,needs_some_support,Arabic,Fri;Sat;Wed,flexible,12,20,834,matched,train
+MR00292,MCF0042,Alexandria East,Alexandria,B,feeding_support;vital_sign_recording,diabetes_monitoring;postoperative_recovery,independent,Arabic,Mon;Thu;Wed,day,8,30,416,open,train
+MR00293,MCF0043,Faisal,Giza,B,personal_care;postoperative_support;vital_sign_recording,diabetes_monitoring;mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic,Mon;Sat;Sun;Thu;Wed,day,8,5,607,matched,train
+MR00294,MCF0044,Alexandria East,Alexandria,B,companionship;personal_care,frailty_support;hypertension_monitoring,needs_some_support,Arabic,Fri;Mon;Wed,overnight,4,10,257,matched,train
+MR00295,MCF0045,Nasr City,Cairo,A,feeding_support;medication_reminders;night_supervision;wound_dressing_basic,limited_independence;multiple_medications,independent,Arabic,Sat;Wed,day,4,15,485,open,train
+MR00296,MCF0046,10th of Ramadan,Sharqia,B,feeding_support;mobility_support;postoperative_support;vital_sign_recording,limited_independence;multiple_medications;postoperative_recovery,independent,Arabic,Fri;Mon,flexible,12,30,538,open,train
+MR00297,MCF0047,Alexandria East,Alexandria,B,medication_reminders;postoperative_support,diabetes_monitoring;memory_support_need;multiple_medications,needs_substantial_support,Arabic,Fri;Mon;Sat;Sun,overnight,8,20,568,matched,train
+MR00298,MCF0048,Faisal,Giza,B,companionship;dementia_care;mobility_support;vital_sign_recording,hypertension_monitoring;memory_support_need;postoperative_recovery,needs_substantial_support,Arabic,Mon;Thu;Tue,flexible,10,15,309,closed,train
+MR00299,MCF0049,Helwan,Cairo,B,dementia_care;night_supervision;postoperative_support;vital_sign_recording,hypertension_monitoring;multiple_medications,independent,Arabic,Wed,night,8,10,368,closed,train
+MR00300,MCF0050,Sheikh Zayed,Giza,A,medication_reminders;night_supervision;vital_sign_recording;wound_dressing_basic,frailty_support;mobility_limitation;postoperative_recovery,independent,Arabic,Fri;Mon;Sat;Sun;Thu,overnight,8,5,598,open,train
+MR00301,MCF0051,Heliopolis,Cairo,A,companionship;dementia_care;medication_reminders,frailty_support;limited_independence,independent,Arabic,Mon;Sat;Sun;Wed,night,4,10,429,matched,validation
+MR00302,MCF0052,Ain Shams,Cairo,B,medication_reminders,diabetes_monitoring,needs_some_support,Arabic;English,Mon,overnight,12,20,798,open,train
+MR00303,MCF0053,Maadi,Cairo,A,dementia_care;feeding_support;vital_sign_recording;wound_dressing_basic,hypertension_monitoring,needs_substantial_support,Arabic,Mon;Sat;Sun;Wed,day,10,10,717,matched,validation
+MR00304,MCF0054,Alexandria West,Alexandria,B,medication_reminders;mobility_support;night_supervision;personal_care,postoperative_recovery,independent,Arabic,Fri;Mon;Sat;Sun;Wed,flexible,6,10,442,open,train
+MR00305,MCF0055,Alexandria West,Alexandria,B,dementia_care,postoperative_recovery,needs_some_support,Arabic,Fri;Thu;Wed,night,8,5,582,open,train
+MR00306,MCF0056,Zagazig,Sharqia,B,feeding_support;personal_care;vital_sign_recording;wound_dressing_basic,mobility_limitation,needs_some_support,Arabic,Sat;Sun;Thu;Tue;Wed,night,6,20,416,open,train
+MR00307,MCF0057,10th of Ramadan,Sharqia,B,personal_care;vital_sign_recording,frailty_support;limited_independence,independent,Arabic;English,Sun;Wed,day,6,10,353,open,train
+MR00308,MCF0058,Faisal,Giza,B,feeding_support;personal_care;postoperative_support;vital_sign_recording,frailty_support;memory_support_need;mobility_limitation,independent,English,Tue;Wed,flexible,8,5,531,closed,train
+MR00309,MCF0059,Heliopolis,Cairo,A,companionship;mobility_support;vital_sign_recording;wound_dressing_basic,memory_support_need;multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Sun,day,4,30,435,matched,test
+MR00310,MCF0060,Alexandria East,Alexandria,B,medication_reminders;personal_care;postoperative_support;vital_sign_recording,mobility_limitation,needs_some_support,Arabic,Sat,day,6,10,478,matched,test
+MR00311,MCF0061,Helwan,Cairo,B,medication_reminders;mobility_support;postoperative_support,frailty_support;multiple_medications;postoperative_recovery,independent,Arabic,Fri,night,6,5,396,open,train
+MR00312,MCF0062,New Cairo,Cairo,A,vital_sign_recording,diabetes_monitoring;mobility_limitation;multiple_medications,independent,Arabic,Fri;Sat;Thu;Wed,day,8,30,714,closed,train
+MR00313,MCF0063,Sheikh Zayed,Giza,A,dementia_care;night_supervision;postoperative_support;vital_sign_recording,hypertension_monitoring,needs_some_support,Arabic,Fri;Sat,overnight,10,20,903,closed,train
+MR00314,MCF0064,Shubra,Cairo,B,companionship,diabetes_monitoring;postoperative_recovery,independent,Arabic,Fri;Sun;Thu;Tue;Wed,day,10,10,618,open,train
+MR00315,MCF0065,Sheikh Zayed,Giza,A,dementia_care;mobility_support;night_supervision,frailty_support;memory_support_need;postoperative_recovery,needs_some_support,Arabic,Sat,flexible,6,5,571,open,validation
+MR00316,MCF0066,6th of October,Giza,B,medication_reminders;night_supervision;personal_care;postoperative_support,diabetes_monitoring;hypertension_monitoring,independent,Arabic;English,Sun;Tue,night,10,30,556,matched,train
+MR00317,MCF0067,Heliopolis,Cairo,A,vital_sign_recording,diabetes_monitoring;multiple_medications;postoperative_recovery,needs_some_support,English,Sun,flexible,6,30,617,matched,train
+MR00318,MCF0068,Sheikh Zayed,Giza,A,night_supervision;personal_care,postoperative_recovery,independent,Arabic,Fri;Mon;Sun;Thu;Wed,overnight,12,30,909,matched,train
+MR00319,MCF0069,Heliopolis,Cairo,A,night_supervision,diabetes_monitoring;frailty_support;postoperative_recovery,needs_some_support,Arabic;English,Mon;Sat;Tue;Wed,flexible,10,30,737,open,train
+MR00320,MCF0070,Sheikh Zayed,Giza,A,postoperative_support;wound_dressing_basic,diabetes_monitoring;limited_independence,independent,Arabic,Mon,flexible,8,5,586,open,validation
+MR00321,MCF0071,Faiyum,Faiyum,C,medication_reminders;night_supervision;personal_care;wound_dressing_basic,frailty_support;memory_support_need;multiple_medications,needs_substantial_support,Arabic,Fri;Sun,day,10,10,459,closed,train
+MR00322,MCF0072,Ain Shams,Cairo,B,feeding_support;mobility_support,limited_independence,needs_some_support,Arabic,Mon;Tue;Wed,overnight,12,10,830,matched,train
+MR00323,MCF0073,Helwan,Cairo,B,companionship;medication_reminders;night_supervision;postoperative_support,hypertension_monitoring;multiple_medications,needs_substantial_support,Arabic;English,Mon;Sun;Tue;Wed,flexible,10,5,685,open,test
+MR00324,MCF0074,Ain Shams,Cairo,B,personal_care,mobility_limitation,needs_substantial_support,Arabic,Sun;Tue,night,12,5,666,matched,train
+MR00325,MCF0075,Tanta,Gharbia,B,postoperative_support;vital_sign_recording,diabetes_monitoring;frailty_support;hypertension_monitoring,independent,Arabic,Mon;Sun;Thu,flexible,6,20,379,matched,validation
+MR00326,MCF0076,Zagazig,Sharqia,B,dementia_care;vital_sign_recording,hypertension_monitoring;limited_independence;postoperative_recovery,needs_substantial_support,Arabic,Sun;Tue,overnight,4,10,305,open,train
+MR00327,MCF0077,Faisal,Giza,B,companionship,memory_support_need;mobility_limitation,needs_some_support,Arabic,Mon;Sat;Wed,overnight,8,10,492,matched,test
+MR00328,MCF0078,Tanta,Gharbia,B,mobility_support;night_supervision;personal_care,diabetes_monitoring;limited_independence;memory_support_need,needs_substantial_support,Arabic;English,Fri;Mon;Sun;Wed,flexible,4,30,293,open,train
+MR00329,MCF0079,6th of October,Giza,B,medication_reminders;night_supervision,diabetes_monitoring;hypertension_monitoring;mobility_limitation,needs_some_support,Arabic,Fri;Sun;Thu;Wed,night,6,20,632,closed,train
+MR00330,MCF0080,10th of Ramadan,Sharqia,B,companionship;dementia_care;medication_reminders;postoperative_support,limited_independence,needs_some_support,Arabic,Mon,flexible,8,30,472,open,train
+MR00331,MCF0081,Suez,Suez,B,companionship;feeding_support;night_supervision;personal_care,diabetes_monitoring;frailty_support;multiple_medications,needs_substantial_support,Arabic,Sun;Tue,day,8,15,349,closed,train
+MR00332,MCF0082,Alexandria West,Alexandria,B,dementia_care;personal_care,memory_support_need;multiple_medications,independent,Arabic,Mon;Thu;Wed,flexible,6,10,279,matched,validation
+MR00333,MCF0083,Faisal,Giza,B,mobility_support;night_supervision,limited_independence;mobility_limitation;multiple_medications,needs_substantial_support,Arabic;English,Thu,day,12,20,584,closed,train
+MR00334,MCF0084,Alexandria East,Alexandria,B,vital_sign_recording,memory_support_need;postoperative_recovery,independent,Arabic,Sun;Tue;Wed,day,12,10,604,open,train
+MR00335,MCF0085,Zagazig,Sharqia,B,dementia_care;feeding_support;personal_care,frailty_support,independent,Arabic;English,Tue,flexible,6,30,542,closed,validation
+MR00336,MCF0086,Zagazig,Sharqia,B,companionship;medication_reminders;night_supervision;vital_sign_recording,hypertension_monitoring;limited_independence;mobility_limitation,independent,Arabic,Fri;Mon;Sun;Wed,flexible,8,5,566,closed,test
+MR00337,MCF0087,6th of October,Giza,B,mobility_support;night_supervision;personal_care,hypertension_monitoring,independent,Arabic,Fri;Mon;Sun;Thu,night,8,30,502,closed,train
+MR00338,MCF0088,Heliopolis,Cairo,A,feeding_support,diabetes_monitoring,independent,Arabic;English,Mon;Sat;Sun;Thu;Tue,overnight,8,15,700,closed,train
+MR00339,MCF0089,Nasr City,Cairo,A,personal_care;vital_sign_recording;wound_dressing_basic,limited_independence;memory_support_need,independent,Arabic,Fri;Sat;Sun;Thu,flexible,12,10,963,matched,train
+MR00340,MCF0090,Heliopolis,Cairo,A,dementia_care;mobility_support;personal_care;vital_sign_recording,hypertension_monitoring;limited_independence,needs_substantial_support,Arabic,Fri;Mon;Sat;Wed,flexible,12,15,810,open,train
+MR00341,MCF0091,Zagazig,Sharqia,B,dementia_care;medication_reminders;mobility_support,frailty_support;postoperative_recovery,independent,Arabic,Tue,day,10,15,544,matched,train
+MR00342,MCF0092,Shubra,Cairo,B,dementia_care;night_supervision;postoperative_support;wound_dressing_basic,limited_independence;mobility_limitation;multiple_medications,needs_substantial_support,Arabic,Mon;Sun,flexible,8,5,422,matched,train
+MR00343,MCF0093,Heliopolis,Cairo,A,dementia_care;feeding_support;mobility_support;vital_sign_recording,frailty_support;multiple_medications,needs_some_support,Arabic,Mon;Sat;Thu;Tue,day,12,10,799,open,train
+MR00344,MCF0094,10th of Ramadan,Sharqia,B,wound_dressing_basic,hypertension_monitoring;limited_independence;memory_support_need,needs_substantial_support,Arabic;English,Fri;Thu,night,24,20,1126,open,train
+MR00345,MCF0095,Dokki,Giza,A,postoperative_support,diabetes_monitoring,needs_some_support,Arabic,Fri;Mon;Sat;Sun,day,10,10,802,closed,validation
+MR00346,MCF0096,Minya,Minya,C,dementia_care;medication_reminders;mobility_support;wound_dressing_basic,hypertension_monitoring;mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic,Tue;Wed,night,10,20,513,open,validation
+MR00347,MCF0097,Zagazig,Sharqia,B,companionship;wound_dressing_basic,postoperative_recovery,needs_substantial_support,Arabic,Fri;Sun;Thu;Tue;Wed,day,12,10,532,open,train
+MR00348,MCF0098,Mohandessin,Giza,A,wound_dressing_basic,frailty_support;mobility_limitation;multiple_medications,needs_some_support,Arabic,Fri;Mon;Sun;Thu;Tue,flexible,8,10,603,open,test
+MR00349,MCF0099,Beni Suef,Beni Suef,C,companionship;night_supervision;vital_sign_recording,diabetes_monitoring;frailty_support;limited_independence,needs_substantial_support,Arabic,Sun,flexible,4,5,289,open,train
+MR00350,MCF0100,Alexandria West,Alexandria,B,medication_reminders;wound_dressing_basic,diabetes_monitoring;limited_independence,needs_some_support,Arabic,Fri,flexible,12,20,521,closed,train
+MR00351,MCF0101,Mohandessin,Giza,A,dementia_care,memory_support_need;mobility_limitation,needs_substantial_support,Arabic,Sun,night,6,15,605,open,train
+MR00352,MCF0102,Zagazig,Sharqia,B,companionship;dementia_care;feeding_support;mobility_support,postoperative_recovery,independent,Arabic,Fri;Sat;Sun;Thu,overnight,10,15,525,open,train
+MR00353,MCF0103,Sheikh Zayed,Giza,A,mobility_support;personal_care,limited_independence,needs_some_support,Arabic;English,Mon;Tue,flexible,12,10,847,closed,train
+MR00354,MCF0104,Mansoura,Dakahlia,B,feeding_support;night_supervision;wound_dressing_basic,diabetes_monitoring;multiple_medications,needs_substantial_support,Arabic,Mon;Sun;Thu;Wed,day,12,20,755,matched,test
+MR00355,MCF0105,Dokki,Giza,A,mobility_support,frailty_support;memory_support_need;multiple_medications,independent,Arabic,Fri;Sat;Sun;Wed,flexible,8,10,485,matched,test
+MR00356,MCF0106,Minya,Minya,C,mobility_support;night_supervision,frailty_support,needs_substantial_support,Arabic,Fri;Mon;Sat;Tue;Wed,overnight,12,20,489,matched,train
+MR00357,MCF0107,Zamalek,Cairo,A,medication_reminders;wound_dressing_basic,hypertension_monitoring;limited_independence;mobility_limitation,independent,Arabic,Mon;Thu;Tue,flexible,6,10,521,matched,train
+MR00358,MCF0108,Heliopolis,Cairo,A,night_supervision,frailty_support;multiple_medications,needs_substantial_support,Arabic,Fri;Thu;Tue;Wed,day,10,15,1020,open,train
+MR00359,MCF0109,Mansoura,Dakahlia,B,feeding_support;medication_reminders;night_supervision;vital_sign_recording,postoperative_recovery,independent,Arabic,Sun;Tue,flexible,8,20,381,open,train
+MR00360,MCF0110,Zamalek,Cairo,A,companionship;vital_sign_recording,hypertension_monitoring;memory_support_need;multiple_medications,needs_substantial_support,Arabic,Fri;Mon;Sun;Wed,flexible,24,20,1413,matched,train
+MR00361,MCF0111,6th of October,Giza,B,medication_reminders;mobility_support,diabetes_monitoring,needs_substantial_support,Arabic;English,Fri;Mon;Sat;Sun;Wed,overnight,6,10,399,closed,train
+MR00362,MCF0112,Nasr City,Cairo,A,vital_sign_recording,multiple_medications,needs_some_support,Arabic,Fri;Sat;Sun;Wed,flexible,8,10,815,matched,train
+MR00363,MCF0113,Heliopolis,Cairo,A,feeding_support;mobility_support;postoperative_support,frailty_support;hypertension_monitoring;postoperative_recovery,needs_some_support,Arabic,Fri;Tue,night,6,15,538,matched,train
+MR00364,MCF0114,Nasr City,Cairo,A,medication_reminders,diabetes_monitoring;hypertension_monitoring;multiple_medications,independent,Arabic,Fri;Mon;Sat,night,8,5,704,open,train
+MR00365,MCF0115,Sheikh Zayed,Giza,A,companionship;night_supervision;personal_care,diabetes_monitoring;frailty_support,independent,Arabic,Mon,flexible,12,30,972,matched,train
+MR00366,MCF0116,Sheikh Zayed,Giza,A,feeding_support;night_supervision,memory_support_need;mobility_limitation,independent,Arabic;English,Fri,flexible,8,10,774,closed,validation
+MR00367,MCF0117,Mohandessin,Giza,A,companionship;night_supervision,mobility_limitation,needs_some_support,Arabic,Sat;Sun;Thu,day,8,5,646,open,train
+MR00368,MCF0118,Minya,Minya,C,postoperative_support,diabetes_monitoring;memory_support_need,needs_some_support,English,Fri,day,12,5,666,matched,test
+MR00369,MCF0119,Sheikh Zayed,Giza,A,night_supervision;postoperative_support;vital_sign_recording,limited_independence;postoperative_recovery,needs_some_support,Arabic,Tue;Wed,overnight,6,20,619,matched,test
+MR00370,MCF0120,Mohandessin,Giza,A,night_supervision;postoperative_support,hypertension_monitoring;memory_support_need;mobility_limitation,needs_some_support,Arabic,Fri;Mon;Sat;Thu,night,12,20,748,matched,train
+MR00371,MCF0121,Ismailia,Ismailia,B,night_supervision,hypertension_monitoring;postoperative_recovery,needs_substantial_support,Arabic,Fri;Sat;Thu;Wed,day,24,5,1101,matched,train
+MR00372,MCF0122,Minya,Minya,C,dementia_care;personal_care;vital_sign_recording,diabetes_monitoring;postoperative_recovery,independent,Arabic;English,Sat,flexible,24,20,1217,open,train
+MR00373,MCF0123,Sheikh Zayed,Giza,A,dementia_care,limited_independence;mobility_limitation,needs_some_support,Arabic,Tue,overnight,10,30,688,closed,test
+MR00374,MCF0124,Suez,Suez,B,medication_reminders;night_supervision;postoperative_support,postoperative_recovery,needs_substantial_support,Arabic;English,Sun;Tue;Wed,overnight,6,10,387,open,test
+MR00375,MCF0125,Zagazig,Sharqia,B,dementia_care;vital_sign_recording,diabetes_monitoring;hypertension_monitoring;postoperative_recovery,needs_substantial_support,Arabic,Mon,night,8,10,591,open,validation
+MR00376,MCF0126,Zagazig,Sharqia,B,companionship;personal_care;postoperative_support;wound_dressing_basic,memory_support_need;mobility_limitation,independent,Arabic,Fri;Mon;Sat;Sun;Wed,overnight,10,5,624,closed,validation
+MR00377,MCF0127,Alexandria West,Alexandria,B,companionship;night_supervision;vital_sign_recording,frailty_support;postoperative_recovery,needs_substantial_support,Arabic,Sat;Sun,night,8,30,462,open,train
+MR00378,MCF0128,Mohandessin,Giza,A,mobility_support;postoperative_support;wound_dressing_basic,frailty_support,needs_substantial_support,Arabic,Thu,flexible,8,10,606,matched,train
+MR00379,MCF0129,Helwan,Cairo,B,night_supervision,frailty_support,needs_some_support,Arabic;English,Mon;Sat;Sun;Tue;Wed,day,6,15,426,closed,train
+MR00380,MCF0130,Alexandria West,Alexandria,B,medication_reminders;vital_sign_recording;wound_dressing_basic,frailty_support;limited_independence,needs_some_support,Arabic;English,Fri;Mon;Sat;Tue,day,6,20,520,open,validation
+MR00381,MCF0131,Minya,Minya,C,dementia_care;feeding_support;medication_reminders,diabetes_monitoring;multiple_medications,needs_some_support,Arabic,Fri;Mon;Sun;Tue;Wed,flexible,6,10,645,closed,test
+MR00382,MCF0132,Faiyum,Faiyum,C,companionship;feeding_support;night_supervision;wound_dressing_basic,mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic;English,Mon;Wed,night,12,5,662,matched,validation
+MR00383,MCF0133,Beni Suef,Beni Suef,C,companionship;postoperative_support;vital_sign_recording;wound_dressing_basic,frailty_support;mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic;English,Fri;Mon;Thu,night,8,10,524,matched,train
+MR00384,MCF0134,Ain Shams,Cairo,B,medication_reminders;personal_care,diabetes_monitoring;hypertension_monitoring;postoperative_recovery,needs_some_support,Arabic,Mon;Thu;Tue;Wed,flexible,4,5,250,closed,train
+MR00385,MCF0135,Mohandessin,Giza,A,companionship;wound_dressing_basic,multiple_medications,independent,Arabic;English,Sat;Sun;Thu,night,8,5,446,open,test
+MR00386,MCF0136,Mansoura,Dakahlia,B,feeding_support;vital_sign_recording;wound_dressing_basic,memory_support_need,needs_some_support,Arabic,Fri;Wed,flexible,6,5,434,open,train
+MR00387,MCF0137,Zamalek,Cairo,A,dementia_care;medication_reminders;vital_sign_recording;wound_dressing_basic,diabetes_monitoring;limited_independence;mobility_limitation,independent,Arabic,Mon;Sat;Sun,night,4,20,462,open,test
+MR00388,MCF0138,Faiyum,Faiyum,C,dementia_care;medication_reminders;night_supervision;personal_care,limited_independence;memory_support_need;multiple_medications,needs_substantial_support,Arabic,Sat,night,12,10,604,matched,train
+MR00389,MCF0139,New Cairo,Cairo,A,feeding_support;medication_reminders;vital_sign_recording,diabetes_monitoring;hypertension_monitoring,needs_some_support,Arabic,Fri;Sun;Tue;Wed,flexible,4,10,503,matched,train
+MR00390,MCF0140,Sheikh Zayed,Giza,A,dementia_care;mobility_support;wound_dressing_basic,memory_support_need,needs_substantial_support,Arabic;English,Fri;Sun,day,6,30,624,closed,train
+MR00391,MCF0141,Mansoura,Dakahlia,B,medication_reminders;postoperative_support;wound_dressing_basic,frailty_support,independent,Arabic;English,Fri;Wed,flexible,10,20,599,open,train
+MR00392,MCF0142,Mohandessin,Giza,A,dementia_care;feeding_support;vital_sign_recording,frailty_support;limited_independence;postoperative_recovery,needs_substantial_support,Arabic;English,Fri;Mon;Sun;Tue,night,4,15,395,matched,train
+MR00393,MCF0143,Sheikh Zayed,Giza,A,medication_reminders;night_supervision;personal_care;vital_sign_recording,frailty_support;multiple_medications,needs_some_support,Arabic,Sun;Tue,flexible,6,20,668,closed,train
+MR00394,MCF0144,Zamalek,Cairo,A,dementia_care;feeding_support;personal_care,limited_independence;multiple_medications;postoperative_recovery,independent,Arabic,Fri;Sun;Thu,flexible,12,10,834,matched,train
+MR00395,MCF0145,Minya,Minya,C,feeding_support,postoperative_recovery,needs_some_support,Arabic;English,Mon;Thu;Wed,flexible,12,5,610,matched,train
+MR00396,MCF0146,Mansoura,Dakahlia,B,mobility_support;wound_dressing_basic,limited_independence,independent,Arabic;English,Fri;Mon;Sat;Tue,overnight,12,20,701,open,train
+MR00397,MCF0147,Beni Suef,Beni Suef,C,feeding_support;mobility_support;personal_care;postoperative_support,diabetes_monitoring;multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Mon;Sun;Thu;Tue,flexible,6,10,445,matched,test
+MR00398,MCF0148,Ismailia,Ismailia,B,medication_reminders;night_supervision;vital_sign_recording;wound_dressing_basic,limited_independence,needs_some_support,Arabic,Fri;Sat;Sun;Tue,night,12,30,569,matched,train
+MR00399,MCF0149,Suez,Suez,B,feeding_support;mobility_support;night_supervision;vital_sign_recording,mobility_limitation;multiple_medications,independent,Arabic,Sun,overnight,8,5,565,open,test
+MR00400,MCF0150,New Cairo,Cairo,A,vital_sign_recording,frailty_support;hypertension_monitoring;postoperative_recovery,needs_substantial_support,Arabic;English,Fri;Mon;Sat;Tue;Wed,overnight,6,10,506,open,train
+MR00401,MCF0151,Suez,Suez,B,mobility_support,frailty_support;memory_support_need,needs_some_support,Arabic,Fri;Mon;Sat;Tue;Wed,overnight,12,10,773,closed,test
+MR00402,MCF0152,Alexandria East,Alexandria,B,medication_reminders;mobility_support;postoperative_support,diabetes_monitoring;limited_independence,needs_substantial_support,Arabic;English,Sat;Thu;Tue,night,6,30,434,open,train
+MR00403,MCF0153,Shubra,Cairo,B,personal_care,frailty_support;memory_support_need,needs_substantial_support,Arabic,Sun,overnight,8,30,438,open,validation
+MR00404,MCF0154,Maadi,Cairo,A,night_supervision,diabetes_monitoring;hypertension_monitoring;multiple_medications,needs_some_support,Arabic,Fri;Sat;Thu;Wed,night,12,10,864,open,train
+MR00405,MCF0155,Beni Suef,Beni Suef,C,night_supervision;personal_care;vital_sign_recording,postoperative_recovery,needs_some_support,Arabic,Fri;Mon;Sun;Thu;Wed,night,6,15,538,open,test
+MR00406,MCF0156,Faiyum,Faiyum,C,medication_reminders;mobility_support;vital_sign_recording,limited_independence;memory_support_need;mobility_limitation,needs_substantial_support,Arabic,Mon;Wed,night,12,15,598,open,train
+MR00407,MCF0157,Zagazig,Sharqia,B,feeding_support;medication_reminders;postoperative_support;wound_dressing_basic,frailty_support,independent,Arabic,Mon;Wed,day,8,10,309,closed,test
+MR00408,MCF0158,New Cairo,Cairo,A,dementia_care;medication_reminders;vital_sign_recording;wound_dressing_basic,diabetes_monitoring;frailty_support;memory_support_need,needs_substantial_support,Arabic,Sun;Thu;Tue,overnight,10,5,708,closed,train
+MR00409,MCF0159,Faiyum,Faiyum,C,dementia_care;night_supervision;postoperative_support;vital_sign_recording,diabetes_monitoring;mobility_limitation;multiple_medications,needs_substantial_support,Arabic,Mon;Sun;Thu;Wed,overnight,6,15,434,matched,train
+MR00410,MCF0160,Alexandria West,Alexandria,B,companionship;feeding_support;night_supervision;personal_care,hypertension_monitoring,needs_substantial_support,Arabic,Fri;Thu;Tue;Wed,night,24,5,1352,closed,train
+MR00411,MCF0161,Beni Suef,Beni Suef,C,companionship;medication_reminders;personal_care;vital_sign_recording,diabetes_monitoring;hypertension_monitoring,needs_some_support,Arabic,Fri;Mon;Sat;Wed,flexible,6,30,442,closed,train
+MR00412,MCF0162,Dokki,Giza,A,companionship;dementia_care;night_supervision;vital_sign_recording,limited_independence;memory_support_need;postoperative_recovery,independent,Arabic,Fri;Mon;Sat;Wed,flexible,12,10,851,closed,train
+MR00413,MCF0163,Minya,Minya,C,postoperative_support,memory_support_need;multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Sat;Tue,flexible,4,30,250,open,train
+MR00414,MCF0164,New Cairo,Cairo,A,night_supervision;vital_sign_recording;wound_dressing_basic,limited_independence;multiple_medications,needs_some_support,Arabic,Fri,night,24,10,1600,open,test
+MR00415,MCF0165,Dokki,Giza,A,dementia_care,diabetes_monitoring,independent,Arabic,Fri,night,10,30,644,open,train
+MR00416,MCF0166,Heliopolis,Cairo,A,mobility_support;postoperative_support,diabetes_monitoring,independent,English,Fri;Tue,overnight,24,10,1298,open,train
+MR00417,MCF0167,Alexandria West,Alexandria,B,postoperative_support,hypertension_monitoring;mobility_limitation;postoperative_recovery,independent,Arabic,Fri;Mon;Sun;Thu;Wed,flexible,8,10,450,closed,train
+MR00418,MCF0168,Shubra,Cairo,B,vital_sign_recording,limited_independence,needs_substantial_support,Arabic,Mon;Sat;Sun,day,8,20,545,matched,train
+MR00419,MCF0169,Tanta,Gharbia,B,companionship;night_supervision;personal_care;vital_sign_recording,limited_independence;mobility_limitation,needs_some_support,Arabic,Fri,overnight,8,15,531,matched,validation
+MR00420,MCF0170,New Cairo,Cairo,A,medication_reminders;mobility_support;vital_sign_recording,frailty_support;memory_support_need,needs_substantial_support,Arabic,Sat;Thu,day,8,20,489,matched,train
+MR00421,MCF0171,Minya,Minya,C,mobility_support;night_supervision;wound_dressing_basic,hypertension_monitoring;memory_support_need,needs_some_support,Arabic;English,Mon;Thu;Wed,overnight,8,15,559,open,test
+MR00422,MCF0172,Alexandria East,Alexandria,B,companionship,frailty_support;memory_support_need;multiple_medications,independent,Arabic,Sun,day,10,30,629,open,train
+MR00423,MCF0173,Beni Suef,Beni Suef,C,medication_reminders,frailty_support;mobility_limitation,independent,Arabic,Thu;Wed,overnight,8,10,695,open,validation
+MR00424,MCF0174,Faiyum,Faiyum,C,companionship;wound_dressing_basic,limited_independence;postoperative_recovery,needs_substantial_support,Arabic,Fri;Sat;Sun;Thu;Tue,day,8,5,564,matched,train
+MR00425,MCF0175,Ain Shams,Cairo,B,companionship;mobility_support;night_supervision;vital_sign_recording,diabetes_monitoring,independent,English,Tue,day,8,5,584,matched,train
+MR00426,MCF0176,Faisal,Giza,B,dementia_care;vital_sign_recording,frailty_support;memory_support_need;multiple_medications,independent,Arabic,Fri;Sat;Sun;Tue;Wed,overnight,12,15,746,open,test
+MR00427,MCF0177,Zagazig,Sharqia,B,feeding_support;medication_reminders;mobility_support;night_supervision,limited_independence,independent,Arabic,Fri;Sun;Thu;Tue;Wed,flexible,10,30,591,open,train
+MR00428,MCF0178,Alexandria East,Alexandria,B,feeding_support;personal_care;vital_sign_recording;wound_dressing_basic,diabetes_monitoring;limited_independence;multiple_medications,needs_substantial_support,Arabic,Mon;Thu;Tue;Wed,night,12,20,736,closed,train
+MR00429,MCF0179,Faiyum,Faiyum,C,feeding_support;medication_reminders;personal_care;wound_dressing_basic,limited_independence;multiple_medications,independent,Arabic,Sun;Wed,night,8,20,469,closed,train
+MR00430,MCF0180,Zamalek,Cairo,A,mobility_support;postoperative_support;wound_dressing_basic,limited_independence;multiple_medications,needs_substantial_support,Arabic,Wed,night,12,30,947,matched,train
+MR00431,MCF0181,Mansoura,Dakahlia,B,night_supervision;vital_sign_recording,hypertension_monitoring;limited_independence,needs_substantial_support,Arabic;English,Mon;Sat;Sun;Thu;Wed,flexible,12,5,638,closed,train
+MR00432,MCF0182,Dokki,Giza,A,dementia_care;night_supervision;vital_sign_recording;wound_dressing_basic,frailty_support;mobility_limitation;multiple_medications,needs_some_support,Arabic,Fri;Mon;Sat;Sun;Thu,flexible,8,10,612,open,train
+MR00433,MCF0183,Mohandessin,Giza,A,companionship;feeding_support;medication_reminders;night_supervision,frailty_support;limited_independence;postoperative_recovery,needs_some_support,Arabic;English,Wed,day,12,20,1049,open,train
+MR00434,MCF0184,Ain Shams,Cairo,B,companionship;dementia_care;feeding_support;mobility_support,hypertension_monitoring;memory_support_need;mobility_limitation,needs_some_support,Arabic,Wed,flexible,24,10,1078,matched,train
+MR00435,MCF0185,Mansoura,Dakahlia,B,night_supervision,diabetes_monitoring;limited_independence;memory_support_need,independent,Arabic,Sat,flexible,8,20,715,matched,train
+MR00436,MCF0186,Ismailia,Ismailia,B,medication_reminders;night_supervision;wound_dressing_basic,limited_independence;memory_support_need,needs_some_support,Arabic,Sat,overnight,6,30,466,matched,train
+MR00437,MCF0187,Mohandessin,Giza,A,night_supervision;wound_dressing_basic,limited_independence;mobility_limitation,needs_substantial_support,Arabic,Mon;Sun;Thu,day,24,20,1266,closed,validation
+MR00438,MCF0188,Tanta,Gharbia,B,dementia_care;mobility_support;postoperative_support;vital_sign_recording,diabetes_monitoring;limited_independence,needs_some_support,Arabic,Sun,day,12,20,651,matched,train
+MR00439,MCF0189,Dokki,Giza,A,feeding_support;mobility_support;night_supervision;postoperative_support,hypertension_monitoring;mobility_limitation,independent,English,Tue;Wed,day,10,20,584,open,validation
+MR00440,MCF0190,10th of Ramadan,Sharqia,B,vital_sign_recording,diabetes_monitoring;multiple_medications,needs_substantial_support,Arabic,Sat;Sun;Thu;Tue,overnight,6,5,416,closed,train
+MR00441,MCF0191,Ismailia,Ismailia,B,night_supervision;wound_dressing_basic,limited_independence;mobility_limitation,independent,Arabic,Fri;Mon;Tue;Wed,flexible,8,10,428,open,train
+MR00442,MCF0192,6th of October,Giza,B,dementia_care;medication_reminders;mobility_support;wound_dressing_basic,mobility_limitation,needs_substantial_support,Arabic,Fri;Sat;Sun;Tue;Wed,overnight,10,5,489,open,train
+MR00443,MCF0193,Nasr City,Cairo,A,companionship;feeding_support;personal_care;wound_dressing_basic,postoperative_recovery,needs_substantial_support,Arabic;English,Fri;Tue,night,10,30,664,matched,train
+MR00444,MCF0194,Alexandria East,Alexandria,B,feeding_support;night_supervision;personal_care,memory_support_need;mobility_limitation,needs_some_support,Arabic,Mon;Sat;Sun;Thu,flexible,12,30,711,matched,train
+MR00445,MCF0195,10th of Ramadan,Sharqia,B,feeding_support;medication_reminders;postoperative_support,memory_support_need,independent,Arabic,Mon;Tue;Wed,day,8,15,429,open,validation
+MR00446,MCF0196,10th of Ramadan,Sharqia,B,medication_reminders;postoperative_support;vital_sign_recording,diabetes_monitoring;frailty_support;memory_support_need,needs_substantial_support,Arabic,Tue,night,8,15,324,open,train
+MR00447,MCF0197,Dokki,Giza,A,medication_reminders;wound_dressing_basic,diabetes_monitoring;mobility_limitation,needs_substantial_support,Arabic,Sat;Thu;Tue;Wed,flexible,8,15,678,open,train
+MR00448,MCF0198,Nasr City,Cairo,A,medication_reminders;night_supervision;personal_care;vital_sign_recording,memory_support_need;mobility_limitation;multiple_medications,needs_some_support,Arabic,Thu;Tue,night,24,15,1514,open,test
+MR00449,MCF0199,Haram,Giza,B,medication_reminders;postoperative_support,limited_independence;postoperative_recovery,independent,Arabic,Fri,overnight,12,5,806,matched,validation
+MR00450,MCF0200,Haram,Giza,B,companionship;medication_reminders,frailty_support;hypertension_monitoring,needs_substantial_support,Arabic,Sat,night,8,5,547,open,validation
+MR00451,MCF0201,Faisal,Giza,B,companionship;medication_reminders;postoperative_support;vital_sign_recording,frailty_support;mobility_limitation,needs_some_support,Arabic,Fri;Wed,night,10,30,613,open,train
+MR00452,MCF0202,Dokki,Giza,A,companionship;dementia_care;personal_care;postoperative_support,frailty_support;memory_support_need;mobility_limitation,needs_some_support,Arabic,Thu,overnight,8,30,624,closed,train
+MR00453,MCF0203,Alexandria East,Alexandria,B,postoperative_support;vital_sign_recording,diabetes_monitoring;memory_support_need,independent,Arabic,Fri;Tue,night,12,30,689,matched,train
+MR00454,MCF0204,Minya,Minya,C,mobility_support;personal_care,limited_independence;mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic,Sun;Thu,overnight,6,5,373,open,train
+MR00455,MCF0205,Faiyum,Faiyum,C,companionship;feeding_support;personal_care;postoperative_support,postoperative_recovery,needs_substantial_support,Arabic,Fri;Sat,night,12,5,643,open,train
+MR00456,MCF0206,Heliopolis,Cairo,A,postoperative_support;wound_dressing_basic,frailty_support,independent,Arabic,Fri;Mon;Sat;Thu;Tue,overnight,6,20,415,open,train
+MR00457,MCF0207,New Cairo,Cairo,A,mobility_support;postoperative_support,frailty_support;limited_independence;mobility_limitation,needs_substantial_support,English,Sat;Sun,day,8,10,619,matched,train
+MR00458,MCF0208,Mansoura,Dakahlia,B,dementia_care;feeding_support;postoperative_support,limited_independence;postoperative_recovery,independent,Arabic;English,Fri;Mon;Sat;Thu;Tue,overnight,10,15,645,closed,train
+MR00459,MCF0209,Faisal,Giza,B,companionship,hypertension_monitoring,needs_substantial_support,Arabic,Fri;Mon;Sat;Sun;Wed,day,8,5,544,open,validation
+MR00460,MCF0210,Zamalek,Cairo,A,dementia_care;personal_care;postoperative_support;vital_sign_recording,diabetes_monitoring;memory_support_need,needs_some_support,Arabic,Fri;Mon;Sat;Tue,day,6,15,696,matched,train
+MR00461,MCF0211,New Cairo,Cairo,A,dementia_care,frailty_support;hypertension_monitoring,needs_substantial_support,Arabic,Fri;Mon,day,24,5,1422,matched,train
+MR00462,MCF0212,Zamalek,Cairo,A,feeding_support;personal_care;postoperative_support,memory_support_need,independent,Arabic,Thu,overnight,8,20,575,matched,train
+MR00463,MCF0213,Sheikh Zayed,Giza,A,companionship;mobility_support;night_supervision;personal_care,postoperative_recovery,needs_substantial_support,Arabic,Sun,night,12,15,710,matched,train
+MR00464,MCF0214,Zamalek,Cairo,A,dementia_care;feeding_support;night_supervision;personal_care,diabetes_monitoring;multiple_medications,needs_some_support,Arabic,Fri;Mon;Thu;Tue,flexible,8,5,713,open,train
+MR00465,MCF0215,Haram,Giza,B,companionship;feeding_support,frailty_support;memory_support_need,needs_some_support,Arabic,Mon;Sat;Thu;Wed,day,8,5,643,matched,train
+MR00466,MCF0216,Dokki,Giza,A,feeding_support;vital_sign_recording,limited_independence;mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Thu,night,6,10,669,matched,train
+MR00467,MCF0217,Mohandessin,Giza,A,companionship,diabetes_monitoring;limited_independence,needs_substantial_support,Arabic,Fri;Sat;Sun,overnight,12,5,708,closed,train
+MR00468,MCF0218,Sheikh Zayed,Giza,A,night_supervision,limited_independence;memory_support_need,independent,Arabic,Thu;Tue;Wed,flexible,24,15,1502,open,train
+MR00469,MCF0219,Sheikh Zayed,Giza,A,feeding_support;personal_care;postoperative_support,memory_support_need,needs_some_support,Arabic,Sat;Thu;Tue;Wed,day,12,10,803,matched,train
+MR00470,MCF0220,Zagazig,Sharqia,B,dementia_care,diabetes_monitoring,independent,Arabic;English,Fri;Sat;Sun;Tue,night,12,15,502,open,train
+MR00471,MCF0221,Minya,Minya,C,companionship;medication_reminders;personal_care,memory_support_need,needs_some_support,Arabic,Mon;Sat;Sun;Tue;Wed,day,12,5,727,open,train
+MR00472,MCF0222,Tanta,Gharbia,B,dementia_care;mobility_support;wound_dressing_basic,hypertension_monitoring;memory_support_need,needs_some_support,Arabic,Sat;Thu;Tue;Wed,overnight,6,30,462,open,train
+MR00473,MCF0223,Ismailia,Ismailia,B,companionship;medication_reminders,diabetes_monitoring,needs_substantial_support,Arabic,Tue,night,24,20,1148,open,validation
+MR00474,MCF0224,Dokki,Giza,A,medication_reminders;night_supervision,diabetes_monitoring,independent,Arabic;English,Fri;Mon;Sun;Thu;Tue,day,6,10,480,open,train
+MR00475,MCF0225,Beni Suef,Beni Suef,C,companionship;night_supervision;personal_care,multiple_medications,needs_substantial_support,Arabic,Fri,overnight,8,10,596,matched,train
+MR00476,MCF0226,Minya,Minya,C,vital_sign_recording;wound_dressing_basic,memory_support_need;multiple_medications,independent,Arabic;English,Fri;Mon;Sun;Thu;Tue,flexible,8,20,427,closed,train
+MR00477,MCF0227,Heliopolis,Cairo,A,companionship;feeding_support;mobility_support;vital_sign_recording,hypertension_monitoring,independent,Arabic,Fri;Mon;Sun,overnight,8,20,552,closed,validation
+MR00478,MCF0228,Helwan,Cairo,B,companionship;feeding_support;medication_reminders;postoperative_support,diabetes_monitoring,needs_substantial_support,Arabic;English,Mon;Sat;Tue,day,6,5,477,matched,validation
+MR00479,MCF0229,Minya,Minya,C,companionship;feeding_support;medication_reminders;postoperative_support,limited_independence;multiple_medications,independent,Arabic,Sun;Wed,flexible,4,15,289,matched,train
+MR00480,MCF0230,Faiyum,Faiyum,C,wound_dressing_basic,mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Mon;Tue,day,12,30,802,open,train
+MR00481,MCF0231,Suez,Suez,B,night_supervision;personal_care;wound_dressing_basic,limited_independence;memory_support_need,needs_some_support,Arabic,Fri;Tue,night,6,20,250,open,validation
+MR00482,MCF0232,New Cairo,Cairo,A,dementia_care;night_supervision;wound_dressing_basic,diabetes_monitoring;limited_independence;mobility_limitation,needs_substantial_support,Arabic,Sun;Thu;Wed,overnight,12,15,813,open,train
+MR00483,MCF0233,Mohandessin,Giza,A,dementia_care;feeding_support;night_supervision;postoperative_support,postoperative_recovery,independent,Arabic,Fri;Sun;Thu,overnight,4,30,250,open,train
+MR00484,MCF0234,Minya,Minya,C,postoperative_support,diabetes_monitoring;frailty_support;multiple_medications,needs_some_support,Arabic,Fri;Tue;Wed,day,8,15,733,open,validation
+MR00485,MCF0235,Faisal,Giza,B,medication_reminders;personal_care;vital_sign_recording,memory_support_need,independent,Arabic;English,Sat,night,12,20,856,closed,test
+MR00486,MCF0236,Shubra,Cairo,B,dementia_care;feeding_support;medication_reminders,limited_independence,needs_substantial_support,Arabic,Mon,day,6,20,580,open,train
+MR00487,MCF0237,Alexandria East,Alexandria,B,companionship;dementia_care,memory_support_need;multiple_medications,needs_substantial_support,Arabic;English,Mon;Sat,day,12,20,749,matched,train
+MR00488,MCF0238,10th of Ramadan,Sharqia,B,medication_reminders;mobility_support;vital_sign_recording,diabetes_monitoring;frailty_support,independent,English,Sat;Sun,flexible,12,15,744,matched,test
+MR00489,MCF0239,Sheikh Zayed,Giza,A,feeding_support;mobility_support;vital_sign_recording;wound_dressing_basic,diabetes_monitoring;hypertension_monitoring;limited_independence,needs_substantial_support,English,Mon;Sat;Sun;Tue;Wed,flexible,10,5,899,matched,train
+MR00490,MCF0240,Alexandria East,Alexandria,B,dementia_care;medication_reminders;night_supervision;vital_sign_recording,hypertension_monitoring;limited_independence,needs_substantial_support,Arabic,Fri;Mon;Sat;Sun,day,8,30,597,open,validation
+MR00491,MCF0241,10th of Ramadan,Sharqia,B,night_supervision;personal_care,postoperative_recovery,needs_substantial_support,Arabic,Sat,day,12,5,889,closed,validation
+MR00492,MCF0242,Mansoura,Dakahlia,B,feeding_support;mobility_support;night_supervision;vital_sign_recording,frailty_support;limited_independence;mobility_limitation,needs_some_support,Arabic,Sun;Thu;Wed,night,4,15,348,closed,train
+MR00493,MCF0243,6th of October,Giza,B,medication_reminders;vital_sign_recording;wound_dressing_basic,frailty_support;mobility_limitation,needs_some_support,Arabic,Fri;Mon;Sun;Thu;Tue,overnight,8,5,444,matched,train
+MR00494,MCF0244,Mansoura,Dakahlia,B,mobility_support;night_supervision,hypertension_monitoring;limited_independence,needs_substantial_support,Arabic,Tue,flexible,10,10,549,open,validation
+MR00495,MCF0245,Helwan,Cairo,B,mobility_support,diabetes_monitoring;hypertension_monitoring;multiple_medications,independent,Arabic,Thu,flexible,24,20,1210,open,train
+MR00496,MCF0246,Nasr City,Cairo,A,feeding_support;medication_reminders;personal_care;postoperative_support,diabetes_monitoring;mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Thu;Tue,flexible,10,5,792,matched,train
+MR00497,MCF0247,New Cairo,Cairo,A,companionship;mobility_support;personal_care;vital_sign_recording,diabetes_monitoring;memory_support_need,needs_some_support,Arabic,Fri;Thu,overnight,8,15,641,closed,train
+MR00498,MCF0248,6th of October,Giza,B,companionship;mobility_support;postoperative_support,frailty_support;memory_support_need;postoperative_recovery,needs_substantial_support,English,Tue,overnight,10,5,632,matched,train
+MR00499,MCF0249,Shubra,Cairo,B,feeding_support;medication_reminders;night_supervision;personal_care,multiple_medications;postoperative_recovery,independent,Arabic,Fri;Sat;Sun;Tue;Wed,night,12,15,631,closed,train
+MR00500,MCF0250,Zagazig,Sharqia,B,companionship;feeding_support;mobility_support,hypertension_monitoring;multiple_medications,independent,Arabic,Fri;Sat;Tue;Wed,flexible,12,10,787,open,test
+MR00501,MCF0001,Ismailia,Ismailia,B,night_supervision;vital_sign_recording;wound_dressing_basic,postoperative_recovery,needs_some_support,Arabic;English,Wed,day,8,5,612,matched,train
+MR00502,MCF0002,Zamalek,Cairo,A,dementia_care;medication_reminders,postoperative_recovery,independent,Arabic,Fri;Sat;Tue;Wed,night,8,15,736,matched,train
+MR00503,MCF0003,Minya,Minya,C,feeding_support;mobility_support,limited_independence,independent,Arabic,Fri;Sat;Thu;Tue;Wed,overnight,12,20,698,open,test
+MR00504,MCF0004,Helwan,Cairo,B,feeding_support;medication_reminders;postoperative_support,diabetes_monitoring;mobility_limitation,independent,Arabic,Fri;Sun;Thu;Tue;Wed,day,8,15,498,matched,train
+MR00505,MCF0005,Mansoura,Dakahlia,B,companionship;mobility_support;postoperative_support,diabetes_monitoring;limited_independence,needs_substantial_support,Arabic,Fri;Mon;Sat;Sun;Thu,day,10,10,561,matched,train
+MR00506,MCF0006,6th of October,Giza,B,postoperative_support,diabetes_monitoring;frailty_support;hypertension_monitoring,needs_substantial_support,Arabic,Sat;Sun;Tue;Wed,night,8,10,290,open,train
+MR00507,MCF0007,Alexandria East,Alexandria,B,mobility_support;personal_care,limited_independence,needs_substantial_support,Arabic,Wed,flexible,8,10,595,matched,train
+MR00508,MCF0008,Haram,Giza,B,companionship;night_supervision;wound_dressing_basic,diabetes_monitoring;limited_independence,needs_some_support,Arabic,Sat;Thu;Tue;Wed,flexible,12,5,509,open,validation
+MR00509,MCF0009,10th of Ramadan,Sharqia,B,mobility_support,memory_support_need,needs_substantial_support,Arabic,Fri;Wed,day,6,10,448,matched,test
+MR00510,MCF0010,Nasr City,Cairo,A,medication_reminders;night_supervision;postoperative_support;wound_dressing_basic,diabetes_monitoring;mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Sun;Tue,overnight,12,30,728,open,train
+MR00511,MCF0011,Suez,Suez,B,dementia_care,hypertension_monitoring;memory_support_need;mobility_limitation,needs_substantial_support,Arabic;English,Fri;Mon;Sat,day,12,5,703,open,train
+MR00512,MCF0012,Zagazig,Sharqia,B,night_supervision;personal_care;postoperative_support;wound_dressing_basic,postoperative_recovery,needs_substantial_support,Arabic;English,Mon;Sat;Sun;Thu,overnight,4,5,250,open,validation
+MR00513,MCF0013,Maadi,Cairo,A,dementia_care;wound_dressing_basic,frailty_support,needs_some_support,Arabic;English,Fri;Sat;Sun;Tue;Wed,night,12,10,787,matched,test
+MR00514,MCF0014,Helwan,Cairo,B,feeding_support,hypertension_monitoring,needs_substantial_support,Arabic,Wed,flexible,8,10,502,matched,test
+MR00515,MCF0015,Ismailia,Ismailia,B,companionship;personal_care;vital_sign_recording,frailty_support;memory_support_need;multiple_medications,needs_some_support,English,Fri;Sat;Sun;Tue,day,4,20,250,open,train
+MR00516,MCF0016,Mohandessin,Giza,A,dementia_care;postoperative_support;vital_sign_recording,frailty_support;hypertension_monitoring;memory_support_need,needs_substantial_support,Arabic,Fri;Mon;Sat;Thu;Wed,flexible,4,30,467,open,test
+MR00517,MCF0017,Mansoura,Dakahlia,B,dementia_care;postoperative_support,postoperative_recovery,needs_substantial_support,Arabic,Fri;Sat;Sun;Tue;Wed,flexible,12,15,732,matched,validation
+MR00518,MCF0018,Beni Suef,Beni Suef,C,wound_dressing_basic,memory_support_need;multiple_medications;postoperative_recovery,needs_some_support,Arabic,Fri;Mon;Thu;Wed,flexible,6,15,292,open,train
+MR00519,MCF0019,Faiyum,Faiyum,C,companionship;feeding_support;medication_reminders;wound_dressing_basic,diabetes_monitoring;hypertension_monitoring;postoperative_recovery,needs_some_support,Arabic,Mon;Sun;Wed,flexible,6,15,399,open,train
+MR00520,MCF0020,Mansoura,Dakahlia,B,feeding_support;night_supervision;wound_dressing_basic,mobility_limitation;multiple_medications,needs_some_support,Arabic,Fri;Sat;Tue;Wed,flexible,6,10,456,closed,train
+MR00521,MCF0021,Tanta,Gharbia,B,companionship;night_supervision;postoperative_support,hypertension_monitoring;memory_support_need;mobility_limitation,needs_some_support,Arabic,Mon;Sat;Sun;Thu;Tue,overnight,8,5,413,closed,train
+MR00522,MCF0022,Suez,Suez,B,companionship;dementia_care;vital_sign_recording,memory_support_need,needs_some_support,Arabic,Fri;Mon;Thu;Wed,day,4,20,354,matched,test
+MR00523,MCF0023,Tanta,Gharbia,B,mobility_support;wound_dressing_basic,hypertension_monitoring,needs_some_support,Arabic,Mon;Sat;Thu;Wed,overnight,10,15,793,matched,train
+MR00524,MCF0024,Mohandessin,Giza,A,personal_care,diabetes_monitoring,independent,Arabic,Mon,flexible,12,20,823,open,train
+MR00525,MCF0025,Faisal,Giza,B,medication_reminders;mobility_support,memory_support_need;multiple_medications,independent,Arabic,Thu;Tue,overnight,10,5,386,matched,train
+MR00526,MCF0026,Mansoura,Dakahlia,B,medication_reminders;vital_sign_recording,hypertension_monitoring;postoperative_recovery,needs_substantial_support,Arabic,Tue,flexible,12,10,590,matched,train
+MR00527,MCF0027,Faiyum,Faiyum,C,dementia_care,memory_support_need,needs_some_support,Arabic,Sat;Sun;Tue,night,10,10,699,open,train
+MR00528,MCF0028,10th of Ramadan,Sharqia,B,dementia_care;night_supervision;wound_dressing_basic,frailty_support;hypertension_monitoring;mobility_limitation,needs_substantial_support,Arabic,Sun;Thu;Tue;Wed,night,12,15,708,open,test
+MR00529,MCF0029,Dokki,Giza,A,companionship;feeding_support;vital_sign_recording,mobility_limitation;multiple_medications,independent,Arabic,Fri;Mon;Sat;Sun;Wed,overnight,8,20,666,open,test
+MR00530,MCF0030,Zamalek,Cairo,A,feeding_support;medication_reminders;mobility_support;personal_care,hypertension_monitoring,needs_substantial_support,Arabic,Fri;Mon;Thu,day,8,10,558,matched,train
+MR00531,MCF0031,Alexandria West,Alexandria,B,vital_sign_recording,mobility_limitation,independent,Arabic;English,Sat;Thu;Wed,overnight,6,10,466,open,test
+MR00532,MCF0032,Ismailia,Ismailia,B,personal_care;vital_sign_recording,hypertension_monitoring;memory_support_need;postoperative_recovery,needs_substantial_support,Arabic;English,Fri,overnight,8,15,507,open,train
+MR00533,MCF0033,Suez,Suez,B,postoperative_support,hypertension_monitoring;memory_support_need;postoperative_recovery,needs_some_support,Arabic,Sat,day,12,15,610,matched,validation
+MR00534,MCF0034,Zagazig,Sharqia,B,personal_care,diabetes_monitoring;memory_support_need;multiple_medications,independent,Arabic,Fri;Thu,flexible,10,5,589,open,train
+MR00535,MCF0035,Ain Shams,Cairo,B,night_supervision,diabetes_monitoring,independent,Arabic;English,Sun;Tue,day,8,15,524,closed,train
+MR00536,MCF0036,Alexandria East,Alexandria,B,medication_reminders,frailty_support,needs_substantial_support,Arabic,Mon;Sat;Sun;Tue;Wed,overnight,12,20,461,open,train
+MR00537,MCF0037,Faisal,Giza,B,companionship;feeding_support;postoperative_support;wound_dressing_basic,diabetes_monitoring;multiple_medications,needs_some_support,Arabic;English,Fri;Sat;Sun;Tue;Wed,flexible,8,5,417,closed,train
+MR00538,MCF0038,Dokki,Giza,A,companionship;feeding_support;medication_reminders;wound_dressing_basic,postoperative_recovery,needs_substantial_support,Arabic,Fri;Mon;Sat;Sun;Tue,overnight,4,15,314,open,train
+MR00539,MCF0039,New Cairo,Cairo,A,feeding_support;personal_care,diabetes_monitoring,needs_some_support,Arabic;English,Fri;Sat;Tue,night,12,5,715,matched,train
+MR00540,MCF0040,Shubra,Cairo,B,companionship;vital_sign_recording;wound_dressing_basic,diabetes_monitoring;hypertension_monitoring;mobility_limitation,independent,Arabic,Thu,overnight,12,30,694,closed,train
+MR00541,MCF0041,Alexandria East,Alexandria,B,dementia_care;feeding_support,diabetes_monitoring;hypertension_monitoring,needs_substantial_support,Arabic,Fri;Sat;Sun;Thu;Wed,flexible,12,20,679,matched,train
+MR00542,MCF0042,Heliopolis,Cairo,A,companionship;mobility_support;postoperative_support;wound_dressing_basic,mobility_limitation,needs_some_support,Arabic,Fri,overnight,8,15,670,closed,train
+MR00543,MCF0043,Dokki,Giza,A,dementia_care;vital_sign_recording,limited_independence,needs_some_support,Arabic,Mon;Sat;Sun;Thu;Wed,day,8,20,678,matched,train
+MR00544,MCF0044,6th of October,Giza,B,feeding_support;mobility_support;personal_care;vital_sign_recording,diabetes_monitoring;frailty_support;mobility_limitation,independent,Arabic;English,Fri;Mon;Sun,day,24,10,1440,open,train
+MR00545,MCF0045,Alexandria West,Alexandria,B,mobility_support;personal_care;vital_sign_recording,hypertension_monitoring;mobility_limitation;multiple_medications,needs_substantial_support,Arabic,Sun,night,8,10,411,matched,train
+MR00546,MCF0046,Nasr City,Cairo,A,vital_sign_recording,postoperative_recovery,needs_substantial_support,Arabic;English,Fri;Sat;Sun;Thu;Tue,night,8,10,622,closed,train
+MR00547,MCF0047,Maadi,Cairo,A,night_supervision,diabetes_monitoring;frailty_support,independent,Arabic,Fri;Mon;Sat;Sun,flexible,8,15,658,closed,test
+MR00548,MCF0048,New Cairo,Cairo,A,medication_reminders;mobility_support;night_supervision;postoperative_support,limited_independence,needs_substantial_support,Arabic;English,Tue;Wed,day,12,10,849,open,train
+MR00549,MCF0049,Faisal,Giza,B,mobility_support,memory_support_need;multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Thu;Tue;Wed,day,8,20,592,matched,train
+MR00550,MCF0050,Mohandessin,Giza,A,feeding_support,frailty_support;mobility_limitation,needs_some_support,Arabic,Thu;Wed,night,12,15,784,closed,train
+MR00551,MCF0051,Haram,Giza,B,personal_care;wound_dressing_basic,frailty_support;hypertension_monitoring;mobility_limitation,needs_substantial_support,Arabic,Tue,overnight,12,5,798,open,train
+MR00552,MCF0052,Faiyum,Faiyum,C,dementia_care;feeding_support;postoperative_support;wound_dressing_basic,hypertension_monitoring;mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic;English,Fri;Mon;Sun;Tue,day,8,5,717,open,train
+MR00553,MCF0053,Alexandria West,Alexandria,B,feeding_support;postoperative_support;wound_dressing_basic,memory_support_need;multiple_medications,needs_substantial_support,Arabic,Mon;Sat;Sun;Thu;Tue,overnight,8,10,722,closed,train
+MR00554,MCF0054,Alexandria East,Alexandria,B,night_supervision,diabetes_monitoring;mobility_limitation,needs_some_support,Arabic;English,Sat;Sun;Thu;Tue;Wed,overnight,10,5,706,open,train
+MR00555,MCF0055,Heliopolis,Cairo,A,feeding_support,diabetes_monitoring;frailty_support;limited_independence,needs_substantial_support,Arabic,Mon,overnight,4,20,528,open,validation
+MR00556,MCF0056,Shubra,Cairo,B,night_supervision,multiple_medications,needs_substantial_support,Arabic;English,Mon;Sat;Sun;Tue;Wed,day,4,30,336,closed,train
+MR00557,MCF0057,Tanta,Gharbia,B,companionship;feeding_support;medication_reminders,memory_support_need,independent,Arabic,Sat;Sun;Thu;Tue;Wed,flexible,6,30,524,closed,test
+MR00558,MCF0058,Haram,Giza,B,wound_dressing_basic,frailty_support;mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic,Tue,overnight,6,20,436,open,train
+MR00559,MCF0059,Nasr City,Cairo,A,feeding_support;medication_reminders;night_supervision;personal_care,diabetes_monitoring;hypertension_monitoring;postoperative_recovery,needs_substantial_support,Arabic,Wed,flexible,24,30,1259,closed,train
+MR00560,MCF0060,Dokki,Giza,A,postoperative_support,memory_support_need;multiple_medications,needs_some_support,Arabic,Fri;Mon;Sat,night,6,15,529,open,train
+MR00561,MCF0061,Suez,Suez,B,feeding_support;personal_care,diabetes_monitoring;limited_independence;mobility_limitation,independent,Arabic,Fri;Mon;Thu;Wed,flexible,24,5,1166,open,test
+MR00562,MCF0062,Suez,Suez,B,dementia_care;feeding_support;postoperative_support;vital_sign_recording,frailty_support,needs_substantial_support,Arabic,Fri;Mon;Sat;Tue;Wed,day,8,10,638,matched,train
+MR00563,MCF0063,10th of Ramadan,Sharqia,B,dementia_care;postoperative_support;vital_sign_recording,mobility_limitation,needs_some_support,Arabic;English,Mon,flexible,8,15,633,matched,train
+MR00564,MCF0064,10th of Ramadan,Sharqia,B,personal_care;vital_sign_recording;wound_dressing_basic,diabetes_monitoring;mobility_limitation,needs_some_support,Arabic,Wed,overnight,4,20,250,open,test
+MR00565,MCF0065,Ismailia,Ismailia,B,night_supervision;postoperative_support,frailty_support;limited_independence;mobility_limitation,needs_substantial_support,Arabic,Sun;Thu;Wed,night,8,5,708,matched,train
+MR00566,MCF0066,Mohandessin,Giza,A,dementia_care;feeding_support;postoperative_support;wound_dressing_basic,mobility_limitation;multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Tue,day,8,30,745,matched,validation
+MR00567,MCF0067,Suez,Suez,B,dementia_care;mobility_support;night_supervision;vital_sign_recording,frailty_support;hypertension_monitoring;postoperative_recovery,needs_substantial_support,Arabic,Fri;Mon;Sat;Tue;Wed,flexible,6,5,250,open,train
+MR00568,MCF0068,Zamalek,Cairo,A,wound_dressing_basic,frailty_support;hypertension_monitoring,independent,Arabic,Sat;Sun;Thu;Tue;Wed,overnight,12,10,819,matched,train
+MR00569,MCF0069,Zamalek,Cairo,A,mobility_support;postoperative_support,frailty_support,needs_some_support,Arabic,Fri;Sat;Tue,flexible,12,10,968,matched,test
+MR00570,MCF0070,Faiyum,Faiyum,C,feeding_support,multiple_medications,needs_some_support,Arabic,Mon;Sat;Sun;Wed,overnight,8,15,417,closed,train
+MR00571,MCF0071,Ain Shams,Cairo,B,companionship;feeding_support;postoperative_support,frailty_support;limited_independence;mobility_limitation,needs_some_support,Arabic,Mon;Sat;Sun;Thu;Tue,night,6,10,387,open,train
+MR00572,MCF0072,Heliopolis,Cairo,A,companionship;postoperative_support,hypertension_monitoring;limited_independence,needs_some_support,Arabic,Fri;Wed,day,8,20,673,open,train
+MR00573,MCF0073,Helwan,Cairo,B,night_supervision,frailty_support;postoperative_recovery,needs_some_support,Arabic,Thu,flexible,6,20,542,open,train
+MR00574,MCF0074,6th of October,Giza,B,mobility_support;night_supervision,mobility_limitation;multiple_medications;postoperative_recovery,needs_some_support,Arabic;English,Fri;Mon;Sat;Sun,flexible,6,20,536,closed,train
+MR00575,MCF0075,Faiyum,Faiyum,C,personal_care;postoperative_support;vital_sign_recording,diabetes_monitoring,independent,English,Wed,flexible,6,10,385,open,train
+MR00576,MCF0076,Dokki,Giza,A,dementia_care;feeding_support;personal_care;wound_dressing_basic,diabetes_monitoring;limited_independence;postoperative_recovery,needs_some_support,Arabic,Sun;Thu,day,8,20,625,matched,train
+MR00577,MCF0077,New Cairo,Cairo,A,feeding_support;wound_dressing_basic,diabetes_monitoring;hypertension_monitoring,needs_some_support,Arabic,Thu,day,8,5,562,open,test
+MR00578,MCF0078,Heliopolis,Cairo,A,feeding_support;vital_sign_recording,frailty_support;limited_independence,needs_some_support,Arabic;English,Fri;Mon;Thu;Tue;Wed,flexible,24,5,1358,open,test
+MR00579,MCF0079,6th of October,Giza,B,companionship;medication_reminders;vital_sign_recording,hypertension_monitoring;mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic,Sat,night,6,15,551,closed,test
+MR00580,MCF0080,10th of Ramadan,Sharqia,B,mobility_support;night_supervision;vital_sign_recording;wound_dressing_basic,diabetes_monitoring;hypertension_monitoring;postoperative_recovery,independent,Arabic;English,Mon;Sat;Sun,flexible,8,30,518,matched,train
+MR00581,MCF0081,Zagazig,Sharqia,B,companionship;medication_reminders,multiple_medications;postoperative_recovery,needs_substantial_support,Arabic;English,Fri;Mon;Sat;Tue,day,10,10,577,open,train
+MR00582,MCF0082,Shubra,Cairo,B,dementia_care;postoperative_support;wound_dressing_basic,hypertension_monitoring;mobility_limitation,independent,Arabic,Mon;Sun;Thu;Tue,overnight,6,20,323,closed,train
+MR00583,MCF0083,Mansoura,Dakahlia,B,personal_care;vital_sign_recording;wound_dressing_basic,frailty_support;memory_support_need,needs_some_support,Arabic,Mon;Sat;Wed,day,6,10,407,matched,train
+MR00584,MCF0084,Beni Suef,Beni Suef,C,companionship,diabetes_monitoring;hypertension_monitoring,needs_substantial_support,Arabic,Fri;Sat;Sun,overnight,8,15,650,open,test
+MR00585,MCF0085,Helwan,Cairo,B,dementia_care;medication_reminders;postoperative_support,diabetes_monitoring;mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Sun,day,4,20,334,matched,test
+MR00586,MCF0086,Alexandria West,Alexandria,B,companionship;dementia_care;feeding_support;postoperative_support,limited_independence;memory_support_need,needs_some_support,Arabic,Mon;Sat;Tue;Wed,overnight,6,20,331,matched,validation
+MR00587,MCF0087,Mansoura,Dakahlia,B,dementia_care;night_supervision,memory_support_need;mobility_limitation,needs_substantial_support,Arabic,Sun,flexible,8,5,369,open,train
+MR00588,MCF0088,Sheikh Zayed,Giza,A,companionship;dementia_care;vital_sign_recording,mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Fri,night,8,20,632,open,train
+MR00589,MCF0089,Beni Suef,Beni Suef,C,medication_reminders,limited_independence;memory_support_need;postoperative_recovery,independent,Arabic,Sun,overnight,10,15,559,open,train
+MR00590,MCF0090,Sheikh Zayed,Giza,A,vital_sign_recording,mobility_limitation,needs_some_support,Arabic,Fri;Mon;Sat;Sun;Tue,day,12,10,959,matched,train
+MR00591,MCF0091,Nasr City,Cairo,A,wound_dressing_basic,frailty_support;hypertension_monitoring;postoperative_recovery,needs_substantial_support,Arabic;English,Fri;Mon;Sat;Wed,night,6,20,342,matched,train
+MR00592,MCF0092,Tanta,Gharbia,B,dementia_care;medication_reminders;mobility_support;personal_care,limited_independence,independent,Arabic;English,Mon;Sat;Wed,night,6,5,432,open,test
+MR00593,MCF0093,Zagazig,Sharqia,B,night_supervision;personal_care,frailty_support;limited_independence;memory_support_need,independent,Arabic,Sat;Sun,flexible,6,5,250,matched,train
+MR00594,MCF0094,Ismailia,Ismailia,B,companionship;dementia_care;feeding_support;postoperative_support,memory_support_need;multiple_medications,needs_substantial_support,Arabic,Fri;Sat;Thu,day,10,10,578,matched,train
+MR00595,MCF0095,Alexandria East,Alexandria,B,dementia_care;mobility_support;personal_care,mobility_limitation;multiple_medications,needs_some_support,Arabic,Fri;Mon;Sat;Thu;Tue,day,12,30,696,closed,train
+MR00596,MCF0096,Suez,Suez,B,companionship;dementia_care;personal_care,diabetes_monitoring;frailty_support;memory_support_need,independent,Arabic,Mon;Sun;Thu;Tue;Wed,night,8,30,544,closed,train
+MR00597,MCF0097,Maadi,Cairo,A,vital_sign_recording,frailty_support;limited_independence,needs_substantial_support,Arabic,Mon;Thu,flexible,6,15,376,closed,train
+MR00598,MCF0098,Ismailia,Ismailia,B,medication_reminders;night_supervision;personal_care;vital_sign_recording,hypertension_monitoring;memory_support_need;mobility_limitation,independent,Arabic,Fri;Sun;Tue;Wed,flexible,12,5,727,open,train
+MR00599,MCF0099,Beni Suef,Beni Suef,C,personal_care,frailty_support;multiple_medications,independent,Arabic,Mon;Sat;Sun;Thu,overnight,6,30,492,matched,validation
+MR00600,MCF0100,Zagazig,Sharqia,B,mobility_support;wound_dressing_basic,hypertension_monitoring;postoperative_recovery,needs_substantial_support,Arabic,Mon;Sat;Tue,overnight,6,5,522,open,train
+MR00601,MCF0101,Zagazig,Sharqia,B,wound_dressing_basic,diabetes_monitoring;frailty_support;multiple_medications,independent,Arabic,Wed,day,8,5,578,matched,train
+MR00602,MCF0102,Maadi,Cairo,A,mobility_support;vital_sign_recording,postoperative_recovery,needs_substantial_support,English,Wed,day,12,5,792,open,train
+MR00603,MCF0103,Alexandria West,Alexandria,B,dementia_care;medication_reminders;personal_care;vital_sign_recording,memory_support_need;postoperative_recovery,needs_some_support,Arabic,Mon,day,12,30,701,matched,validation
+MR00604,MCF0104,Sheikh Zayed,Giza,A,companionship;vital_sign_recording,memory_support_need;multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Sat;Sun;Thu;Tue;Wed,night,8,20,859,open,validation
+MR00605,MCF0105,Heliopolis,Cairo,A,night_supervision;vital_sign_recording,frailty_support;memory_support_need,independent,Arabic;English,Thu,overnight,8,30,607,open,train
+MR00606,MCF0106,Shubra,Cairo,B,personal_care,multiple_medications,independent,English,Mon;Sat;Thu;Tue;Wed,flexible,10,30,537,open,train
+MR00607,MCF0107,Beni Suef,Beni Suef,C,medication_reminders,frailty_support,independent,Arabic;English,Sat,overnight,8,5,517,matched,validation
+MR00608,MCF0108,Zamalek,Cairo,A,night_supervision,limited_independence,independent,Arabic;English,Sun,overnight,8,5,670,open,test
+MR00609,MCF0109,Faiyum,Faiyum,C,vital_sign_recording,mobility_limitation;multiple_medications,needs_some_support,Arabic,Mon;Thu,night,6,30,438,matched,train
+MR00610,MCF0110,6th of October,Giza,B,feeding_support;medication_reminders;vital_sign_recording;wound_dressing_basic,limited_independence;mobility_limitation,needs_some_support,Arabic,Mon,night,24,20,1123,open,train
+MR00611,MCF0111,Faiyum,Faiyum,C,feeding_support;night_supervision;vital_sign_recording,diabetes_monitoring;limited_independence;multiple_medications,needs_some_support,Arabic,Fri;Sat;Tue,night,6,5,470,matched,validation
+MR00612,MCF0112,Alexandria East,Alexandria,B,companionship;feeding_support;mobility_support;wound_dressing_basic,diabetes_monitoring;hypertension_monitoring,needs_substantial_support,Arabic,Fri;Thu;Tue;Wed,day,10,10,562,closed,test
+MR00613,MCF0113,Zagazig,Sharqia,B,dementia_care;medication_reminders,diabetes_monitoring;hypertension_monitoring;memory_support_need,needs_substantial_support,Arabic,Sat,night,12,20,796,matched,test
+MR00614,MCF0114,Faiyum,Faiyum,C,medication_reminders;mobility_support;postoperative_support;vital_sign_recording,diabetes_monitoring;hypertension_monitoring;memory_support_need,needs_some_support,Arabic,Sat;Tue,day,4,20,392,open,validation
+MR00615,MCF0115,Nasr City,Cairo,A,feeding_support;medication_reminders;night_supervision;wound_dressing_basic,diabetes_monitoring;limited_independence;memory_support_need,independent,Arabic,Fri;Mon;Sun;Thu;Wed,overnight,6,5,532,open,train
+MR00616,MCF0116,Faisal,Giza,B,dementia_care;vital_sign_recording,multiple_medications,needs_some_support,Arabic;English,Fri;Mon;Sun;Thu;Wed,overnight,8,30,474,closed,train
+MR00617,MCF0117,6th of October,Giza,B,companionship;postoperative_support;vital_sign_recording,hypertension_monitoring;mobility_limitation,needs_some_support,Arabic,Fri;Sun;Thu;Tue,flexible,6,30,396,matched,validation
+MR00618,MCF0118,Sheikh Zayed,Giza,A,medication_reminders;mobility_support;night_supervision;personal_care,memory_support_need;multiple_medications,independent,Arabic,Fri;Thu;Tue;Wed,flexible,10,15,641,open,validation
+MR00619,MCF0119,Nasr City,Cairo,A,dementia_care;feeding_support;mobility_support,memory_support_need;mobility_limitation;multiple_medications,independent,Arabic;English,Thu;Wed,night,4,30,564,matched,train
+MR00620,MCF0120,Alexandria West,Alexandria,B,vital_sign_recording,multiple_medications,needs_substantial_support,Arabic;English,Thu,flexible,10,5,562,matched,train
+MR00621,MCF0121,Ain Shams,Cairo,B,feeding_support;personal_care,diabetes_monitoring;limited_independence;postoperative_recovery,needs_substantial_support,Arabic;English,Sat,flexible,4,10,332,matched,test
+MR00622,MCF0122,Sheikh Zayed,Giza,A,medication_reminders,frailty_support;memory_support_need,independent,Arabic,Fri;Mon;Sat;Thu;Tue,day,10,30,849,closed,train
+MR00623,MCF0123,Nasr City,Cairo,A,personal_care;vital_sign_recording,frailty_support;limited_independence;postoperative_recovery,needs_some_support,Arabic,Mon;Sun;Thu;Tue;Wed,day,12,15,761,matched,validation
+MR00624,MCF0124,Heliopolis,Cairo,A,dementia_care;wound_dressing_basic,frailty_support;hypertension_monitoring;mobility_limitation,independent,Arabic,Mon;Sat;Tue,night,10,20,830,open,test
+MR00625,MCF0125,Ain Shams,Cairo,B,personal_care,frailty_support;mobility_limitation;postoperative_recovery,needs_some_support,Arabic;English,Sun;Thu;Wed,night,8,20,473,matched,train
+MR00626,MCF0126,Zamalek,Cairo,A,companionship;medication_reminders;personal_care;postoperative_support,diabetes_monitoring,needs_substantial_support,English,Fri;Sun;Thu;Tue,flexible,12,10,901,open,train
+MR00627,MCF0127,Mansoura,Dakahlia,B,feeding_support;medication_reminders,mobility_limitation;multiple_medications,needs_substantial_support,Arabic,Sun;Tue;Wed,night,10,30,730,matched,train
+MR00628,MCF0128,Shubra,Cairo,B,dementia_care;feeding_support,multiple_medications,needs_some_support,Arabic,Sun;Tue;Wed,day,4,15,392,open,train
+MR00629,MCF0129,Sheikh Zayed,Giza,A,companionship;postoperative_support,multiple_medications,needs_substantial_support,Arabic,Fri;Sat,day,8,10,633,open,train
+MR00630,MCF0130,Helwan,Cairo,B,dementia_care;personal_care;vital_sign_recording,frailty_support;hypertension_monitoring;mobility_limitation,needs_some_support,Arabic;English,Fri,night,4,10,276,open,train
+MR00631,MCF0131,Ismailia,Ismailia,B,dementia_care;mobility_support,frailty_support,needs_substantial_support,Arabic,Fri;Mon;Sun;Thu;Tue,flexible,8,10,392,closed,train
+MR00632,MCF0132,Shubra,Cairo,B,mobility_support;wound_dressing_basic,diabetes_monitoring;frailty_support;hypertension_monitoring,needs_substantial_support,Arabic,Fri;Sat;Wed,flexible,4,10,298,closed,train
+MR00633,MCF0133,Zamalek,Cairo,A,feeding_support;postoperative_support,diabetes_monitoring;limited_independence;postoperative_recovery,independent,Arabic,Fri;Sat;Sun;Thu;Wed,night,4,5,571,open,train
+MR00634,MCF0134,Sheikh Zayed,Giza,A,feeding_support;wound_dressing_basic,mobility_limitation,needs_some_support,Arabic,Fri;Mon;Sun;Thu,flexible,6,30,625,matched,train
+MR00635,MCF0135,Tanta,Gharbia,B,companionship;personal_care;postoperative_support;wound_dressing_basic,frailty_support;mobility_limitation,needs_substantial_support,Arabic,Mon;Thu,day,4,15,250,open,test
+MR00636,MCF0136,Ain Shams,Cairo,B,personal_care;postoperative_support;vital_sign_recording;wound_dressing_basic,frailty_support;mobility_limitation,needs_some_support,Arabic,Sun,night,10,10,748,matched,train
+MR00637,MCF0137,Minya,Minya,C,feeding_support;night_supervision;wound_dressing_basic,limited_independence;mobility_limitation,needs_some_support,Arabic;English,Fri;Sat;Sun;Tue;Wed,day,12,15,592,closed,train
+MR00638,MCF0138,Nasr City,Cairo,A,feeding_support;wound_dressing_basic,limited_independence,needs_some_support,Arabic,Fri;Mon;Thu;Tue,night,4,15,533,open,test
+MR00639,MCF0139,Maadi,Cairo,A,companionship;postoperative_support,frailty_support;memory_support_need,needs_some_support,Arabic,Sat;Wed,flexible,12,30,919,matched,validation
+MR00640,MCF0140,Alexandria West,Alexandria,B,medication_reminders;postoperative_support,limited_independence;mobility_limitation,needs_substantial_support,Arabic,Fri;Mon;Sun;Tue,day,12,10,536,closed,validation
+MR00641,MCF0141,10th of Ramadan,Sharqia,B,companionship;dementia_care;wound_dressing_basic,frailty_support,independent,Arabic,Sun;Tue,night,24,20,1136,open,test
+MR00642,MCF0142,Mohandessin,Giza,A,feeding_support;mobility_support,frailty_support,needs_some_support,Arabic,Fri;Thu,day,12,5,679,matched,validation
+MR00643,MCF0143,Mohandessin,Giza,A,dementia_care;feeding_support;vital_sign_recording;wound_dressing_basic,limited_independence;memory_support_need,independent,Arabic,Fri;Thu;Tue;Wed,flexible,12,10,882,open,train
+MR00644,MCF0144,Alexandria West,Alexandria,B,medication_reminders;mobility_support;personal_care;vital_sign_recording,memory_support_need;mobility_limitation;multiple_medications,needs_some_support,Arabic,Fri;Sat;Tue;Wed,flexible,12,30,593,open,train
+MR00645,MCF0145,Tanta,Gharbia,B,dementia_care;night_supervision,memory_support_need;postoperative_recovery,independent,Arabic;English,Fri;Thu;Wed,flexible,10,15,592,open,train
+MR00646,MCF0146,Faiyum,Faiyum,C,personal_care;postoperative_support,frailty_support;limited_independence;postoperative_recovery,independent,Arabic;English,Sat;Sun,night,6,10,533,open,train
+MR00647,MCF0147,Zagazig,Sharqia,B,medication_reminders;mobility_support,diabetes_monitoring;mobility_limitation;multiple_medications,independent,Arabic,Fri;Sun,day,6,20,498,open,train
+MR00648,MCF0148,New Cairo,Cairo,A,mobility_support,frailty_support;memory_support_need,independent,Arabic,Fri;Sat;Sun;Tue,overnight,10,30,591,open,train
+MR00649,MCF0149,Alexandria West,Alexandria,B,feeding_support;medication_reminders;mobility_support;night_supervision,limited_independence,independent,Arabic,Sat;Sun;Thu,night,8,30,405,open,train
+MR00650,MCF0150,10th of Ramadan,Sharqia,B,night_supervision;postoperative_support;wound_dressing_basic,frailty_support;limited_independence;mobility_limitation,independent,Arabic,Fri;Mon;Sun;Tue;Wed,flexible,4,20,250,matched,validation
+MR00651,MCF0151,Beni Suef,Beni Suef,C,personal_care,hypertension_monitoring,needs_some_support,Arabic,Sat;Sun,night,12,15,536,open,train
+MR00652,MCF0152,Dokki,Giza,A,companionship;dementia_care;mobility_support;postoperative_support,multiple_medications,independent,Arabic,Fri;Tue,day,8,15,870,open,test
+MR00653,MCF0153,Dokki,Giza,A,feeding_support;mobility_support;personal_care;wound_dressing_basic,frailty_support;hypertension_monitoring,needs_substantial_support,Arabic,Fri;Mon;Sat;Tue;Wed,night,12,5,684,closed,train
+MR00654,MCF0154,Faisal,Giza,B,dementia_care,memory_support_need;mobility_limitation;multiple_medications,independent,Arabic,Mon;Sun;Thu;Wed,flexible,8,20,570,matched,train
+MR00655,MCF0155,Zamalek,Cairo,A,personal_care;wound_dressing_basic,diabetes_monitoring;frailty_support;mobility_limitation,needs_substantial_support,Arabic;English,Fri;Mon;Sat;Sun;Tue,flexible,12,5,782,closed,train
+MR00656,MCF0156,Zamalek,Cairo,A,feeding_support;postoperative_support;vital_sign_recording,limited_independence;mobility_limitation,independent,Arabic,Fri;Sat;Thu;Wed,day,10,5,656,open,train
+MR00657,MCF0157,Shubra,Cairo,B,feeding_support;postoperative_support,diabetes_monitoring;memory_support_need,needs_substantial_support,Arabic,Fri;Mon;Sun;Thu,flexible,6,15,542,open,train
+MR00658,MCF0158,Sheikh Zayed,Giza,A,dementia_care;wound_dressing_basic,limited_independence;multiple_medications,needs_some_support,Arabic,Fri;Mon;Thu,overnight,10,15,878,open,test
+MR00659,MCF0159,Beni Suef,Beni Suef,C,medication_reminders;mobility_support,diabetes_monitoring;frailty_support;mobility_limitation,independent,Arabic,Sat;Thu,overnight,4,10,380,open,train
+MR00660,MCF0160,Ain Shams,Cairo,B,feeding_support;night_supervision,hypertension_monitoring,independent,English,Mon;Sun;Thu;Tue;Wed,overnight,8,20,634,open,train
+MR00661,MCF0161,6th of October,Giza,B,companionship;medication_reminders;mobility_support;postoperative_support,hypertension_monitoring;mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Mon,night,12,15,623,open,train
+MR00662,MCF0162,Shubra,Cairo,B,dementia_care;feeding_support;postoperative_support;wound_dressing_basic,diabetes_monitoring;memory_support_need;postoperative_recovery,independent,Arabic,Sun;Thu,flexible,12,30,711,closed,validation
+MR00663,MCF0163,New Cairo,Cairo,A,medication_reminders;mobility_support,mobility_limitation,needs_some_support,English,Mon,day,4,15,553,open,test
+MR00664,MCF0164,Faiyum,Faiyum,C,companionship;dementia_care;night_supervision;vital_sign_recording,hypertension_monitoring;limited_independence,independent,Arabic,Fri;Thu;Tue;Wed,flexible,10,5,546,matched,train
+MR00665,MCF0165,Tanta,Gharbia,B,dementia_care;medication_reminders;vital_sign_recording;wound_dressing_basic,postoperative_recovery,needs_substantial_support,Arabic,Mon;Sat;Sun;Thu;Tue,night,8,5,446,open,train
+MR00666,MCF0166,Faiyum,Faiyum,C,companionship;mobility_support,diabetes_monitoring;mobility_limitation;multiple_medications,needs_some_support,Arabic;English,Mon;Sat;Sun;Thu;Tue,night,12,20,588,closed,test
+MR00667,MCF0167,Dokki,Giza,A,night_supervision;wound_dressing_basic,limited_independence;postoperative_recovery,needs_substantial_support,Arabic;English,Fri;Thu,day,12,20,866,closed,validation
+MR00668,MCF0168,Suez,Suez,B,dementia_care;feeding_support;medication_reminders,mobility_limitation,needs_some_support,Arabic,Fri;Thu,flexible,10,30,748,open,train
+MR00669,MCF0169,Alexandria West,Alexandria,B,personal_care,hypertension_monitoring;multiple_medications,needs_substantial_support,Arabic;English,Thu;Tue,night,12,15,698,open,validation
+MR00670,MCF0170,Maadi,Cairo,A,feeding_support;mobility_support;personal_care;postoperative_support,frailty_support;mobility_limitation;multiple_medications,independent,Arabic,Fri;Sun;Thu,overnight,12,10,852,matched,validation
+MR00671,MCF0171,Beni Suef,Beni Suef,C,medication_reminders;mobility_support;vital_sign_recording,hypertension_monitoring,independent,Arabic,Mon;Sat;Sun;Tue;Wed,flexible,8,5,636,matched,train
+MR00672,MCF0172,Dokki,Giza,A,dementia_care;mobility_support;wound_dressing_basic,frailty_support;memory_support_need;multiple_medications,needs_substantial_support,Arabic,Fri;Sat;Tue;Wed,flexible,6,10,679,closed,validation
+MR00673,MCF0173,New Cairo,Cairo,A,medication_reminders,postoperative_recovery,independent,Arabic,Fri;Mon;Sun;Tue;Wed,flexible,6,15,711,closed,train
+MR00674,MCF0174,Minya,Minya,C,medication_reminders;wound_dressing_basic,diabetes_monitoring;memory_support_need,needs_substantial_support,Arabic,Thu,day,12,5,670,matched,train
+MR00675,MCF0175,Helwan,Cairo,B,dementia_care;postoperative_support;vital_sign_recording,hypertension_monitoring;mobility_limitation;postoperative_recovery,needs_some_support,English,Thu,flexible,8,30,352,matched,train
+MR00676,MCF0176,New Cairo,Cairo,A,feeding_support,diabetes_monitoring;limited_independence;memory_support_need,needs_substantial_support,Arabic,Fri;Sat,day,8,5,688,open,train
+MR00677,MCF0177,Haram,Giza,B,medication_reminders,hypertension_monitoring;postoperative_recovery,independent,Arabic,Tue;Wed,night,6,10,310,closed,train
+MR00678,MCF0178,Mohandessin,Giza,A,companionship;dementia_care;feeding_support,memory_support_need;mobility_limitation;multiple_medications,needs_substantial_support,Arabic,Tue,night,8,30,673,open,train
+MR00679,MCF0179,Tanta,Gharbia,B,postoperative_support,hypertension_monitoring;limited_independence;multiple_medications,needs_some_support,Arabic;English,Fri;Mon;Sun;Wed,day,8,20,771,closed,test
+MR00680,MCF0180,Dokki,Giza,A,feeding_support;medication_reminders;postoperative_support;vital_sign_recording,hypertension_monitoring,needs_some_support,Arabic,Sun;Wed,overnight,8,20,550,matched,train
+MR00681,MCF0181,Shubra,Cairo,B,mobility_support;wound_dressing_basic,limited_independence;postoperative_recovery,needs_substantial_support,Arabic,Sat;Thu;Tue;Wed,day,6,30,346,matched,validation
+MR00682,MCF0182,Mohandessin,Giza,A,companionship;medication_reminders;wound_dressing_basic,mobility_limitation;multiple_medications,needs_substantial_support,Arabic;English,Fri;Sat;Sun;Thu;Tue,night,8,30,669,open,train
+MR00683,MCF0183,Tanta,Gharbia,B,companionship;mobility_support;wound_dressing_basic,frailty_support;hypertension_monitoring;mobility_limitation,independent,English,Fri,night,12,30,743,open,train
+MR00684,MCF0184,Haram,Giza,B,medication_reminders,frailty_support;postoperative_recovery,needs_substantial_support,Arabic,Thu;Wed,day,12,30,712,open,train
+MR00685,MCF0185,Nasr City,Cairo,A,feeding_support;night_supervision;personal_care;wound_dressing_basic,diabetes_monitoring,needs_substantial_support,Arabic,Sun,overnight,8,30,397,open,train
+MR00686,MCF0186,10th of Ramadan,Sharqia,B,night_supervision;personal_care,frailty_support,independent,Arabic;English,Sun;Tue;Wed,day,6,5,391,matched,train
+MR00687,MCF0187,Suez,Suez,B,companionship;dementia_care;postoperative_support,diabetes_monitoring;postoperative_recovery,needs_some_support,Arabic,Fri;Sat;Sun;Thu;Wed,night,4,5,419,open,train
+MR00688,MCF0188,Maadi,Cairo,A,feeding_support,limited_independence,needs_substantial_support,Arabic,Fri;Sun;Thu,night,8,10,731,closed,train
+MR00689,MCF0189,Zamalek,Cairo,A,companionship;dementia_care;feeding_support;night_supervision,memory_support_need,needs_some_support,Arabic,Tue,day,10,20,702,open,train
+MR00690,MCF0190,Mohandessin,Giza,A,medication_reminders;mobility_support,multiple_medications,independent,Arabic,Mon;Thu;Tue;Wed,flexible,4,10,438,open,test
+MR00691,MCF0191,Faisal,Giza,B,companionship;feeding_support,hypertension_monitoring;postoperative_recovery,needs_some_support,Arabic,Sun;Wed,night,4,10,250,open,validation
+MR00692,MCF0192,New Cairo,Cairo,A,dementia_care;personal_care,hypertension_monitoring,needs_some_support,Arabic,Sat,day,8,5,666,closed,train
+MR00693,MCF0193,10th of Ramadan,Sharqia,B,companionship;feeding_support;night_supervision;postoperative_support,frailty_support;limited_independence,needs_substantial_support,Arabic,Mon;Tue,night,8,15,627,open,train
+MR00694,MCF0194,Sheikh Zayed,Giza,A,feeding_support;personal_care,frailty_support;postoperative_recovery,needs_some_support,Arabic,Fri;Sun;Thu;Tue,night,8,10,654,open,train
+MR00695,MCF0195,Zamalek,Cairo,A,companionship;medication_reminders;night_supervision,frailty_support;memory_support_need;multiple_medications,independent,Arabic,Mon;Sat;Thu,night,12,10,1085,open,train
+MR00696,MCF0196,Tanta,Gharbia,B,feeding_support,hypertension_monitoring;limited_independence,independent,Arabic,Mon;Sat;Sun;Thu,night,12,10,665,open,train
+MR00697,MCF0197,Alexandria West,Alexandria,B,dementia_care;mobility_support;personal_care;vital_sign_recording,mobility_limitation;multiple_medications,needs_some_support,Arabic;English,Fri;Sat;Sun;Thu;Wed,day,6,30,323,matched,validation
+MR00698,MCF0198,Faisal,Giza,B,feeding_support,diabetes_monitoring;limited_independence;mobility_limitation,independent,Arabic,Mon;Thu,day,8,15,548,open,validation
+MR00699,MCF0199,Heliopolis,Cairo,A,companionship;feeding_support;wound_dressing_basic,frailty_support;mobility_limitation;multiple_medications,independent,Arabic,Sat;Sun;Thu;Tue;Wed,flexible,6,15,611,closed,train
+MR00700,MCF0200,Maadi,Cairo,A,companionship;dementia_care;feeding_support;medication_reminders,postoperative_recovery,needs_substantial_support,Arabic;English,Mon;Sun;Thu;Tue;Wed,overnight,6,30,706,closed,train
+MR00701,MCF0201,Heliopolis,Cairo,A,mobility_support;personal_care;vital_sign_recording,limited_independence;multiple_medications;postoperative_recovery,needs_some_support,Arabic;English,Fri;Sun;Thu;Wed,overnight,8,30,452,open,train
+MR00702,MCF0202,Ain Shams,Cairo,B,personal_care,memory_support_need,needs_some_support,Arabic,Fri;Mon;Thu;Tue;Wed,night,6,10,533,closed,train
+MR00703,MCF0203,Suez,Suez,B,companionship;feeding_support;night_supervision,hypertension_monitoring;memory_support_need,needs_substantial_support,Arabic;English,Sat,night,4,15,253,matched,train
+MR00704,MCF0204,Mansoura,Dakahlia,B,companionship;medication_reminders;night_supervision;wound_dressing_basic,diabetes_monitoring;frailty_support;memory_support_need,needs_some_support,Arabic,Fri;Tue;Wed,overnight,12,20,793,matched,train
+MR00705,MCF0205,Mohandessin,Giza,A,medication_reminders;mobility_support;night_supervision,multiple_medications,needs_substantial_support,Arabic,Fri,flexible,12,10,831,closed,test
+MR00706,MCF0206,Shubra,Cairo,B,companionship;dementia_care;feeding_support;postoperative_support,diabetes_monitoring;hypertension_monitoring;multiple_medications,needs_some_support,Arabic,Fri;Sat;Thu;Tue,flexible,8,5,543,closed,train
+MR00707,MCF0207,Ismailia,Ismailia,B,vital_sign_recording,postoperative_recovery,needs_substantial_support,Arabic,Sun,day,8,10,331,closed,test
+MR00708,MCF0208,Beni Suef,Beni Suef,C,dementia_care;wound_dressing_basic,mobility_limitation;multiple_medications,independent,Arabic,Fri;Mon;Sat;Thu,flexible,6,5,342,open,train
+MR00709,MCF0209,Alexandria West,Alexandria,B,companionship;personal_care;postoperative_support;wound_dressing_basic,multiple_medications,independent,Arabic,Sat;Sun;Thu,night,4,5,303,open,train
+MR00710,MCF0210,Alexandria East,Alexandria,B,feeding_support;night_supervision;vital_sign_recording;wound_dressing_basic,frailty_support;multiple_medications,needs_some_support,Arabic;English,Fri;Mon;Sun;Wed,overnight,6,30,549,matched,validation
+MR00711,MCF0211,Faisal,Giza,B,companionship;feeding_support;medication_reminders;personal_care,multiple_medications;postoperative_recovery,independent,Arabic,Fri;Mon;Thu;Tue;Wed,day,24,30,1278,open,train
+MR00712,MCF0212,6th of October,Giza,B,companionship;dementia_care;feeding_support;postoperative_support,limited_independence;postoperative_recovery,independent,Arabic,Sat,night,4,15,373,matched,test
+MR00713,MCF0213,Mohandessin,Giza,A,feeding_support;medication_reminders;night_supervision,frailty_support,needs_substantial_support,Arabic,Fri;Mon;Sat;Tue;Wed,day,6,20,670,matched,train
+MR00714,MCF0214,Tanta,Gharbia,B,medication_reminders;night_supervision;wound_dressing_basic,frailty_support,needs_substantial_support,Arabic,Fri;Sat;Sun;Thu,day,6,5,447,open,train
+MR00715,MCF0215,Shubra,Cairo,B,dementia_care;medication_reminders;vital_sign_recording,multiple_medications,independent,Arabic;English,Fri;Sun;Thu;Wed,overnight,8,15,450,matched,train
+MR00716,MCF0216,Nasr City,Cairo,A,companionship;dementia_care;night_supervision;vital_sign_recording,mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic,Mon;Sun;Tue,overnight,12,15,790,matched,train
+MR00717,MCF0217,6th of October,Giza,B,feeding_support;night_supervision,diabetes_monitoring;hypertension_monitoring;memory_support_need,needs_some_support,Arabic;English,Fri;Mon;Thu;Tue;Wed,day,12,20,818,matched,train
+MR00718,MCF0218,New Cairo,Cairo,A,companionship;night_supervision;postoperative_support,multiple_medications;postoperative_recovery,independent,Arabic,Mon;Sat;Thu;Tue;Wed,overnight,12,10,644,matched,train
+MR00719,MCF0219,Helwan,Cairo,B,companionship;night_supervision,mobility_limitation,needs_substantial_support,Arabic,Mon;Thu,overnight,10,15,546,matched,train
+MR00720,MCF0220,Faisal,Giza,B,vital_sign_recording,hypertension_monitoring;limited_independence;postoperative_recovery,needs_substantial_support,Arabic,Sat;Thu;Tue;Wed,flexible,8,20,564,matched,train
+MR00721,MCF0221,Beni Suef,Beni Suef,C,feeding_support;medication_reminders;mobility_support;wound_dressing_basic,diabetes_monitoring;mobility_limitation,independent,Arabic;English,Fri;Sat;Wed,night,4,20,559,open,train
+MR00722,MCF0222,Mohandessin,Giza,A,dementia_care;medication_reminders;night_supervision,postoperative_recovery,needs_substantial_support,Arabic,Mon,night,8,10,838,open,validation
+MR00723,MCF0223,Nasr City,Cairo,A,mobility_support;postoperative_support;wound_dressing_basic,hypertension_monitoring;limited_independence,needs_substantial_support,Arabic,Fri;Mon;Sun;Thu;Tue,day,4,5,409,open,train
+MR00724,MCF0224,Sheikh Zayed,Giza,A,feeding_support,frailty_support,needs_substantial_support,Arabic;English,Fri;Mon;Sat;Thu,flexible,4,30,439,closed,train
+MR00725,MCF0225,10th of Ramadan,Sharqia,B,night_supervision;personal_care,diabetes_monitoring;limited_independence;memory_support_need,independent,Arabic,Sun;Tue;Wed,flexible,12,20,614,matched,train
+MR00726,MCF0226,Minya,Minya,C,personal_care;vital_sign_recording;wound_dressing_basic,memory_support_need;multiple_medications,needs_some_support,Arabic;English,Mon;Sat;Sun;Tue;Wed,flexible,8,5,428,closed,train
+MR00727,MCF0227,Mohandessin,Giza,A,dementia_care;feeding_support;postoperative_support,mobility_limitation,needs_substantial_support,Arabic,Fri;Tue;Wed,flexible,10,15,824,open,train
+MR00728,MCF0228,Faiyum,Faiyum,C,companionship;feeding_support;postoperative_support;wound_dressing_basic,diabetes_monitoring;postoperative_recovery,independent,Arabic;English,Mon;Sun;Wed,overnight,10,30,549,closed,train
+MR00729,MCF0229,Ain Shams,Cairo,B,companionship;medication_reminders;postoperative_support,diabetes_monitoring;limited_independence;multiple_medications,needs_substantial_support,Arabic,Sat;Thu,day,8,30,453,open,train
+MR00730,MCF0230,Tanta,Gharbia,B,feeding_support;medication_reminders,postoperative_recovery,independent,Arabic,Tue,night,12,15,798,closed,test
+MR00731,MCF0231,Beni Suef,Beni Suef,C,personal_care,diabetes_monitoring;frailty_support;limited_independence,independent,Arabic,Mon;Sun;Thu;Wed,flexible,6,20,470,matched,train
+MR00732,MCF0232,Tanta,Gharbia,B,companionship;medication_reminders,frailty_support;hypertension_monitoring;memory_support_need,independent,Arabic,Fri;Mon;Sat;Tue,overnight,6,30,386,open,validation
+MR00733,MCF0233,Faiyum,Faiyum,C,companionship;dementia_care;postoperative_support;wound_dressing_basic,hypertension_monitoring;memory_support_need,needs_substantial_support,Arabic;English,Fri;Mon;Sat;Sun;Thu,day,8,15,592,open,train
+MR00734,MCF0234,New Cairo,Cairo,A,feeding_support,hypertension_monitoring,independent,English,Fri;Mon;Sun;Tue,flexible,8,5,636,matched,train
+MR00735,MCF0235,Ismailia,Ismailia,B,medication_reminders;night_supervision;wound_dressing_basic,frailty_support,needs_some_support,Arabic,Fri;Sun;Tue,flexible,24,30,1272,open,validation
+MR00736,MCF0236,Ain Shams,Cairo,B,companionship;dementia_care;feeding_support;vital_sign_recording,frailty_support,needs_substantial_support,Arabic;English,Sat;Wed,flexible,8,5,444,closed,train
+MR00737,MCF0237,Ismailia,Ismailia,B,mobility_support;personal_care;vital_sign_recording,multiple_medications,needs_substantial_support,Arabic,Fri;Sun,flexible,8,30,558,closed,validation
+MR00738,MCF0238,Dokki,Giza,A,vital_sign_recording;wound_dressing_basic,memory_support_need,independent,Arabic,Fri;Mon;Sat;Tue;Wed,day,4,5,520,closed,validation
+MR00739,MCF0239,Helwan,Cairo,B,companionship,postoperative_recovery,independent,Arabic,Fri;Mon;Thu;Wed,flexible,8,5,448,matched,validation
+MR00740,MCF0240,Mohandessin,Giza,A,personal_care,limited_independence;multiple_medications,needs_substantial_support,Arabic,Mon;Sun;Thu,flexible,6,5,619,matched,validation
+MR00741,MCF0241,Ain Shams,Cairo,B,feeding_support;night_supervision;postoperative_support,multiple_medications,needs_some_support,Arabic,Mon;Sat;Thu;Tue;Wed,flexible,8,15,490,open,train
+MR00742,MCF0242,Suez,Suez,B,medication_reminders;night_supervision;postoperative_support;wound_dressing_basic,multiple_medications;postoperative_recovery,needs_some_support,Arabic,Fri;Mon;Sat;Tue;Wed,day,6,30,374,matched,test
+MR00743,MCF0243,Maadi,Cairo,A,mobility_support;night_supervision;postoperative_support,memory_support_need;postoperative_recovery,needs_substantial_support,Arabic;English,Fri;Sat;Sun,night,24,10,1226,closed,train
+MR00744,MCF0244,Dokki,Giza,A,medication_reminders,frailty_support,needs_substantial_support,Arabic,Tue,day,6,30,466,matched,test
+MR00745,MCF0245,10th of Ramadan,Sharqia,B,dementia_care;vital_sign_recording,hypertension_monitoring;multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Fri;Sun;Wed,night,24,15,1267,matched,validation
+MR00746,MCF0246,Heliopolis,Cairo,A,companionship;medication_reminders;personal_care,postoperative_recovery,needs_some_support,Arabic,Fri;Mon;Sat;Sun,day,4,30,544,open,train
+MR00747,MCF0247,Ismailia,Ismailia,B,dementia_care;feeding_support;mobility_support;wound_dressing_basic,frailty_support;postoperative_recovery,needs_some_support,Arabic,Fri;Sat;Sun;Tue,night,8,20,524,open,train
+MR00748,MCF0248,6th of October,Giza,B,mobility_support,frailty_support;mobility_limitation;multiple_medications,independent,Arabic,Sat,night,6,20,363,closed,train
+MR00749,MCF0249,Zagazig,Sharqia,B,postoperative_support,frailty_support;hypertension_monitoring;multiple_medications,needs_substantial_support,Arabic,Sat,flexible,10,5,692,closed,train
+MR00750,MCF0250,Faisal,Giza,B,dementia_care;medication_reminders;personal_care,frailty_support;mobility_limitation,needs_substantial_support,Arabic,Mon;Sat;Thu,night,10,15,649,open,train
+MR00751,MCF0001,Suez,Suez,B,dementia_care;feeding_support;medication_reminders;wound_dressing_basic,diabetes_monitoring;multiple_medications;postoperative_recovery,independent,Arabic,Mon;Wed,night,12,30,706,matched,test
+MR00752,MCF0002,Dokki,Giza,A,companionship;night_supervision;personal_care;wound_dressing_basic,diabetes_monitoring;mobility_limitation,needs_some_support,Arabic,Fri;Sat;Wed,night,4,20,557,closed,validation
+MR00753,MCF0003,10th of Ramadan,Sharqia,B,companionship;postoperative_support;vital_sign_recording,limited_independence;memory_support_need;postoperative_recovery,independent,Arabic;English,Fri;Thu;Wed,night,8,5,424,closed,train
+MR00754,MCF0004,Helwan,Cairo,B,companionship;feeding_support;night_supervision;vital_sign_recording,hypertension_monitoring,independent,Arabic,Fri;Sun;Thu;Tue,overnight,10,5,614,open,train
+MR00755,MCF0005,10th of Ramadan,Sharqia,B,medication_reminders;personal_care;postoperative_support;wound_dressing_basic,frailty_support,independent,Arabic,Mon;Sun;Wed,overnight,10,5,764,open,train
+MR00756,MCF0006,6th of October,Giza,B,dementia_care;mobility_support,diabetes_monitoring;limited_independence;memory_support_need,needs_some_support,Arabic,Mon;Sun;Wed,day,10,10,644,closed,validation
+MR00757,MCF0007,Helwan,Cairo,B,dementia_care;mobility_support;personal_care;wound_dressing_basic,multiple_medications,needs_substantial_support,Arabic,Sat;Sun;Tue,flexible,4,5,250,open,validation
+MR00758,MCF0008,Alexandria East,Alexandria,B,dementia_care;medication_reminders;mobility_support;wound_dressing_basic,limited_independence,needs_substantial_support,Arabic,Mon;Sat;Sun;Wed,day,6,5,489,open,train
+MR00759,MCF0009,Dokki,Giza,A,personal_care,diabetes_monitoring;frailty_support;mobility_limitation,independent,Arabic,Tue,overnight,4,10,458,closed,train
+MR00760,MCF0010,Helwan,Cairo,B,companionship;mobility_support;vital_sign_recording,frailty_support;hypertension_monitoring;memory_support_need,needs_some_support,Arabic,Mon;Tue,day,8,5,454,open,train
+MR00761,MCF0011,Faisal,Giza,B,personal_care,hypertension_monitoring;limited_independence;mobility_limitation,needs_substantial_support,Arabic,Fri;Mon;Sat;Tue,overnight,8,10,336,open,train
+MR00762,MCF0012,Ismailia,Ismailia,B,feeding_support;mobility_support;night_supervision;personal_care,mobility_limitation,needs_some_support,Arabic;English,Mon,overnight,8,20,379,matched,validation
+MR00763,MCF0013,Haram,Giza,B,medication_reminders;night_supervision;postoperative_support;wound_dressing_basic,limited_independence;multiple_medications,needs_some_support,Arabic,Mon,flexible,4,30,392,open,train
+MR00764,MCF0014,Shubra,Cairo,B,feeding_support;mobility_support;night_supervision,diabetes_monitoring;frailty_support;postoperative_recovery,needs_substantial_support,Arabic,Thu,day,24,15,1235,closed,train
+MR00765,MCF0015,Shubra,Cairo,B,feeding_support;mobility_support;personal_care,diabetes_monitoring;memory_support_need;multiple_medications,needs_some_support,Arabic,Fri;Sat;Sun,flexible,10,20,696,open,train
+MR00766,MCF0016,6th of October,Giza,B,feeding_support;night_supervision;personal_care;wound_dressing_basic,diabetes_monitoring;limited_independence;mobility_limitation,needs_substantial_support,Arabic;English,Sat;Sun,flexible,8,15,492,open,train
+MR00767,MCF0017,Maadi,Cairo,A,night_supervision;postoperative_support;vital_sign_recording,mobility_limitation,independent,Arabic;English,Sat;Sun;Tue;Wed,night,8,15,668,matched,train
+MR00768,MCF0018,Maadi,Cairo,A,personal_care,memory_support_need;postoperative_recovery,needs_some_support,Arabic;English,Mon;Sun,flexible,8,30,855,closed,validation
+MR00769,MCF0019,Faisal,Giza,B,companionship;dementia_care;mobility_support;vital_sign_recording,limited_independence,needs_substantial_support,Arabic,Fri,overnight,24,20,1215,open,train
+MR00770,MCF0020,Alexandria East,Alexandria,B,vital_sign_recording,frailty_support;postoperative_recovery,needs_some_support,Arabic,Mon;Sat;Sun;Thu;Tue,day,6,30,418,open,test
+MR00771,MCF0021,Haram,Giza,B,night_supervision;personal_care,frailty_support,needs_substantial_support,Arabic,Tue,flexible,12,20,676,matched,validation
+MR00772,MCF0022,Maadi,Cairo,A,personal_care;postoperative_support;wound_dressing_basic,frailty_support,independent,Arabic;English,Fri;Mon;Sun;Tue;Wed,flexible,10,10,680,matched,test
+MR00773,MCF0023,Haram,Giza,B,night_supervision,frailty_support,independent,Arabic,Fri;Mon;Sun;Thu,day,12,30,656,open,train
+MR00774,MCF0024,Sheikh Zayed,Giza,A,dementia_care;wound_dressing_basic,diabetes_monitoring;memory_support_need;postoperative_recovery,independent,Arabic,Sat,night,6,10,562,open,train
+MR00775,MCF0025,Zagazig,Sharqia,B,vital_sign_recording;wound_dressing_basic,limited_independence,independent,Arabic,Fri;Mon;Sun;Thu;Wed,day,6,10,356,closed,train
+MR00776,MCF0026,Mansoura,Dakahlia,B,medication_reminders;night_supervision;postoperative_support,frailty_support;limited_independence;memory_support_need,independent,Arabic,Fri;Sun;Wed,overnight,8,30,597,open,train
+MR00777,MCF0027,Faiyum,Faiyum,C,companionship,diabetes_monitoring;memory_support_need;mobility_limitation,needs_some_support,English,Mon;Sat;Sun;Tue;Wed,flexible,8,15,402,open,train
+MR00778,MCF0028,Maadi,Cairo,A,companionship;dementia_care;personal_care,hypertension_monitoring,needs_some_support,Arabic,Mon;Sat;Thu;Tue,day,6,30,659,open,train
+MR00779,MCF0029,Faiyum,Faiyum,C,companionship;night_supervision,mobility_limitation;multiple_medications,needs_substantial_support,Arabic,Fri;Sat;Sun;Thu,overnight,10,5,614,closed,train
+MR00780,MCF0030,Alexandria West,Alexandria,B,feeding_support;night_supervision;postoperative_support,frailty_support;limited_independence,needs_substantial_support,Arabic;English,Wed,day,12,5,530,closed,train
+MR00781,MCF0031,Mohandessin,Giza,A,companionship;night_supervision,hypertension_monitoring,independent,Arabic,Sat;Thu;Tue,overnight,10,20,815,matched,train
+MR00782,MCF0032,Faiyum,Faiyum,C,night_supervision;wound_dressing_basic,diabetes_monitoring;hypertension_monitoring;mobility_limitation,independent,Arabic,Sat,day,8,20,644,closed,test
+MR00783,MCF0033,Mansoura,Dakahlia,B,companionship;mobility_support,multiple_medications,independent,Arabic,Fri;Thu,flexible,6,15,574,open,validation
+MR00784,MCF0034,Zagazig,Sharqia,B,vital_sign_recording,frailty_support;hypertension_monitoring,needs_substantial_support,Arabic;English,Wed,night,24,10,1150,closed,train
+MR00785,MCF0035,Haram,Giza,B,dementia_care,diabetes_monitoring;memory_support_need,needs_some_support,Arabic,Mon;Sat;Wed,night,8,30,612,matched,train
+MR00786,MCF0036,Dokki,Giza,A,personal_care,multiple_medications,independent,Arabic,Mon;Thu;Tue,flexible,4,30,494,matched,test
+MR00787,MCF0037,10th of Ramadan,Sharqia,B,feeding_support;mobility_support,memory_support_need;mobility_limitation;multiple_medications,needs_some_support,Arabic;English,Fri;Sun;Thu;Tue,flexible,24,5,1135,matched,train
+MR00788,MCF0038,Ismailia,Ismailia,B,feeding_support,diabetes_monitoring;mobility_limitation,needs_some_support,Arabic,Fri;Sun;Wed,flexible,8,5,567,open,validation
+MR00789,MCF0039,10th of Ramadan,Sharqia,B,feeding_support;night_supervision;vital_sign_recording,hypertension_monitoring,needs_substantial_support,Arabic,Sat,flexible,4,20,275,matched,train
+MR00790,MCF0040,6th of October,Giza,B,personal_care;vital_sign_recording,memory_support_need;mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Sat;Sun;Thu,night,12,5,735,open,train
+MR00791,MCF0041,New Cairo,Cairo,A,companionship;night_supervision;wound_dressing_basic,diabetes_monitoring;memory_support_need;postoperative_recovery,independent,Arabic,Fri;Sun;Wed,flexible,12,15,739,matched,train
+MR00792,MCF0042,Ismailia,Ismailia,B,companionship;dementia_care;night_supervision,diabetes_monitoring;multiple_medications,needs_some_support,Arabic,Fri;Mon;Sat;Thu;Wed,flexible,8,10,481,open,train
+MR00793,MCF0043,10th of Ramadan,Sharqia,B,medication_reminders;vital_sign_recording;wound_dressing_basic,mobility_limitation;multiple_medications;postoperative_recovery,needs_some_support,Arabic,Thu;Tue;Wed,overnight,12,5,592,closed,train
+MR00794,MCF0044,6th of October,Giza,B,feeding_support;night_supervision;wound_dressing_basic,limited_independence,needs_some_support,Arabic,Fri;Sat;Sun;Wed,day,6,30,297,open,train
+MR00795,MCF0045,Minya,Minya,C,medication_reminders;night_supervision,diabetes_monitoring,needs_some_support,Arabic,Tue,day,6,10,365,matched,train
+MR00796,MCF0046,Alexandria West,Alexandria,B,feeding_support;night_supervision;vital_sign_recording;wound_dressing_basic,hypertension_monitoring;limited_independence,needs_substantial_support,Arabic,Mon;Sat;Sun;Wed,night,8,20,554,open,train
+MR00797,MCF0047,Maadi,Cairo,A,feeding_support;postoperative_support,hypertension_monitoring;mobility_limitation;postoperative_recovery,needs_some_support,Arabic;English,Thu;Wed,night,8,10,514,open,train
+MR00798,MCF0048,Haram,Giza,B,dementia_care;medication_reminders;mobility_support;wound_dressing_basic,hypertension_monitoring;limited_independence,needs_substantial_support,Arabic;English,Fri;Mon;Sun,flexible,4,30,300,matched,train
+MR00799,MCF0049,New Cairo,Cairo,A,companionship;feeding_support;medication_reminders;personal_care,memory_support_need,needs_some_support,Arabic;English,Fri;Sun;Tue;Wed,overnight,10,20,806,closed,train
+MR00800,MCF0050,Ain Shams,Cairo,B,companionship;vital_sign_recording,frailty_support;limited_independence,needs_some_support,Arabic,Mon;Sun;Thu;Tue;Wed,day,12,15,729,open,test
+MR00801,MCF0051,Sheikh Zayed,Giza,A,companionship;feeding_support;night_supervision;vital_sign_recording,postoperative_recovery,independent,Arabic,Sat;Sun;Thu,night,12,10,768,open,train
+MR00802,MCF0052,Suez,Suez,B,medication_reminders;personal_care,memory_support_need,independent,Arabic,Mon;Sat;Wed,overnight,4,15,452,open,validation
+MR00803,MCF0053,Helwan,Cairo,B,feeding_support;medication_reminders;vital_sign_recording;wound_dressing_basic,memory_support_need,independent,Arabic,Fri;Sat;Sun;Thu;Tue,flexible,8,20,599,closed,train
+MR00804,MCF0054,Helwan,Cairo,B,wound_dressing_basic,limited_independence;mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Fri;Wed,overnight,24,10,1249,open,train
+MR00805,MCF0055,6th of October,Giza,B,companionship;medication_reminders;vital_sign_recording,memory_support_need,needs_substantial_support,Arabic;English,Wed,day,6,15,469,matched,train
+MR00806,MCF0056,Mansoura,Dakahlia,B,feeding_support;medication_reminders;personal_care,mobility_limitation,independent,Arabic,Mon;Sun;Thu;Tue;Wed,night,4,30,313,open,test
+MR00807,MCF0057,Maadi,Cairo,A,dementia_care;night_supervision;postoperative_support;wound_dressing_basic,limited_independence;memory_support_need;postoperative_recovery,needs_some_support,Arabic,Sat,day,8,10,691,open,train
+MR00808,MCF0058,Tanta,Gharbia,B,night_supervision,mobility_limitation,needs_substantial_support,Arabic,Fri;Thu;Tue;Wed,night,4,10,250,matched,train
+MR00809,MCF0059,Sheikh Zayed,Giza,A,companionship;dementia_care;personal_care,hypertension_monitoring;multiple_medications;postoperative_recovery,independent,Arabic,Sun;Tue,night,8,10,576,closed,validation
+MR00810,MCF0060,10th of Ramadan,Sharqia,B,companionship;feeding_support;postoperative_support,memory_support_need,needs_some_support,Arabic,Mon,flexible,10,15,555,matched,train
+MR00811,MCF0061,Faisal,Giza,B,companionship;feeding_support;night_supervision;postoperative_support,diabetes_monitoring,independent,Arabic,Fri;Mon;Sat;Sun;Wed,night,12,20,630,open,train
+MR00812,MCF0062,Mansoura,Dakahlia,B,feeding_support,diabetes_monitoring;limited_independence;memory_support_need,independent,Arabic;English,Fri;Wed,day,10,15,622,matched,train
+MR00813,MCF0063,Mohandessin,Giza,A,night_supervision;vital_sign_recording,frailty_support;multiple_medications,independent,Arabic,Fri,day,8,10,545,open,validation
+MR00814,MCF0064,New Cairo,Cairo,A,mobility_support,limited_independence;mobility_limitation;multiple_medications,independent,Arabic;English,Fri;Mon;Sat;Thu,day,12,10,703,open,train
+MR00815,MCF0065,6th of October,Giza,B,night_supervision,frailty_support,needs_some_support,Arabic;English,Fri;Mon;Sat;Sun;Tue,day,12,30,825,open,validation
+MR00816,MCF0066,6th of October,Giza,B,companionship;medication_reminders;mobility_support;wound_dressing_basic,hypertension_monitoring;mobility_limitation,needs_substantial_support,Arabic,Fri;Sun;Thu;Wed,flexible,8,5,445,open,train
+MR00817,MCF0067,Ain Shams,Cairo,B,companionship;mobility_support,frailty_support;limited_independence;mobility_limitation,independent,Arabic,Sat;Sun;Thu,night,24,20,1276,open,train
+MR00818,MCF0068,Zagazig,Sharqia,B,companionship;dementia_care;personal_care,mobility_limitation,independent,Arabic,Fri;Thu,day,12,5,637,open,test
+MR00819,MCF0069,Suez,Suez,B,mobility_support;vital_sign_recording;wound_dressing_basic,hypertension_monitoring;memory_support_need;postoperative_recovery,needs_substantial_support,Arabic,Sat,night,6,20,494,open,train
+MR00820,MCF0070,New Cairo,Cairo,A,personal_care;wound_dressing_basic,limited_independence;mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Mon;Sat;Thu;Wed,day,10,20,698,closed,test
+MR00821,MCF0071,Zagazig,Sharqia,B,feeding_support,diabetes_monitoring;frailty_support;memory_support_need,needs_substantial_support,Arabic,Sat;Sun,overnight,4,30,329,matched,train
+MR00822,MCF0072,Mohandessin,Giza,A,feeding_support;medication_reminders,frailty_support;mobility_limitation,needs_substantial_support,Arabic,Mon;Sun;Thu;Tue;Wed,overnight,8,30,707,matched,test
+MR00823,MCF0073,Ain Shams,Cairo,B,postoperative_support;wound_dressing_basic,limited_independence;postoperative_recovery,needs_some_support,Arabic,Fri;Sat;Tue;Wed,day,12,30,600,open,test
+MR00824,MCF0074,Faisal,Giza,B,companionship;postoperative_support;vital_sign_recording;wound_dressing_basic,memory_support_need;mobility_limitation;multiple_medications,independent,Arabic,Fri;Mon;Sat;Tue,flexible,12,10,679,matched,train
+MR00825,MCF0075,Alexandria West,Alexandria,B,feeding_support;personal_care;postoperative_support;wound_dressing_basic,multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Mon;Thu;Tue;Wed,overnight,4,10,405,matched,validation
+MR00826,MCF0076,Alexandria West,Alexandria,B,feeding_support;night_supervision;postoperative_support;vital_sign_recording,memory_support_need;multiple_medications;postoperative_recovery,independent,Arabic;English,Mon;Sun;Tue,night,24,10,1333,matched,test
+MR00827,MCF0077,Nasr City,Cairo,A,dementia_care;postoperative_support,diabetes_monitoring;mobility_limitation,needs_substantial_support,Arabic;English,Fri;Sat;Tue;Wed,day,4,5,435,open,train
+MR00828,MCF0078,Nasr City,Cairo,A,feeding_support;personal_care;postoperative_support,frailty_support,needs_some_support,Arabic,Mon;Sat;Sun,day,8,15,620,open,train
+MR00829,MCF0079,10th of Ramadan,Sharqia,B,feeding_support,memory_support_need;multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Thu,overnight,24,30,1191,closed,train
+MR00830,MCF0080,Nasr City,Cairo,A,feeding_support;mobility_support;vital_sign_recording;wound_dressing_basic,limited_independence,needs_substantial_support,Arabic;English,Fri;Wed,night,8,30,632,matched,train
+MR00831,MCF0081,Mansoura,Dakahlia,B,companionship;dementia_care;feeding_support;mobility_support,limited_independence;multiple_medications,needs_substantial_support,Arabic,Sat;Wed,night,8,10,328,matched,validation
+MR00832,MCF0082,Mansoura,Dakahlia,B,feeding_support,frailty_support,independent,Arabic,Fri;Mon;Sat;Sun;Thu,night,24,5,1104,matched,train
+MR00833,MCF0083,Sheikh Zayed,Giza,A,feeding_support,limited_independence,needs_some_support,Arabic,Tue;Wed,overnight,12,20,702,matched,test
+MR00834,MCF0084,Shubra,Cairo,B,dementia_care,memory_support_need,needs_substantial_support,Arabic,Sat;Tue;Wed,day,8,10,739,open,test
+MR00835,MCF0085,10th of Ramadan,Sharqia,B,dementia_care;mobility_support;personal_care;wound_dressing_basic,limited_independence;memory_support_need,needs_substantial_support,Arabic,Fri;Mon;Tue;Wed,flexible,12,30,708,closed,train
+MR00836,MCF0086,6th of October,Giza,B,vital_sign_recording,multiple_medications;postoperative_recovery,independent,Arabic,Fri;Thu,day,10,30,590,matched,validation
+MR00837,MCF0087,10th of Ramadan,Sharqia,B,companionship;dementia_care;postoperative_support;vital_sign_recording,hypertension_monitoring,needs_some_support,English,Wed,day,8,10,744,open,train
+MR00838,MCF0088,Beni Suef,Beni Suef,C,companionship;feeding_support;wound_dressing_basic,memory_support_need;mobility_limitation,needs_some_support,Arabic;English,Tue,night,4,10,407,open,train
+MR00839,MCF0089,Helwan,Cairo,B,dementia_care;medication_reminders,frailty_support;hypertension_monitoring;memory_support_need,needs_some_support,Arabic,Fri,flexible,10,20,523,matched,train
+MR00840,MCF0090,Faisal,Giza,B,postoperative_support;wound_dressing_basic,postoperative_recovery,needs_substantial_support,Arabic,Sat;Sun,night,12,15,779,matched,train
+MR00841,MCF0091,Beni Suef,Beni Suef,C,mobility_support;night_supervision,hypertension_monitoring,independent,Arabic,Sat;Sun;Tue,day,6,5,503,closed,validation
+MR00842,MCF0092,Mansoura,Dakahlia,B,companionship,hypertension_monitoring;memory_support_need;multiple_medications,independent,Arabic,Fri;Thu,flexible,8,15,373,open,train
+MR00843,MCF0093,Maadi,Cairo,A,companionship,diabetes_monitoring;frailty_support,independent,Arabic,Mon,day,6,30,500,closed,train
+MR00844,MCF0094,Shubra,Cairo,B,feeding_support,diabetes_monitoring;hypertension_monitoring;multiple_medications,independent,Arabic,Mon;Sat;Sun;Thu,overnight,12,30,564,open,train
+MR00845,MCF0095,Dokki,Giza,A,night_supervision,frailty_support;memory_support_need,needs_some_support,Arabic,Tue,day,12,15,983,matched,train
+MR00846,MCF0096,Suez,Suez,B,dementia_care;night_supervision;personal_care,postoperative_recovery,needs_substantial_support,Arabic;English,Fri;Tue;Wed,overnight,24,20,1205,matched,test
+MR00847,MCF0097,Faisal,Giza,B,personal_care;postoperative_support,hypertension_monitoring,needs_substantial_support,Arabic,Sun;Thu;Tue,flexible,6,10,393,matched,train
+MR00848,MCF0098,Sheikh Zayed,Giza,A,night_supervision;postoperative_support;vital_sign_recording,hypertension_monitoring;memory_support_need,needs_substantial_support,Arabic;English,Fri;Mon;Sat;Sun;Tue,flexible,6,5,636,open,train
+MR00849,MCF0099,Shubra,Cairo,B,dementia_care;personal_care;vital_sign_recording,limited_independence;mobility_limitation,needs_substantial_support,Arabic,Fri;Mon;Sat;Wed,day,12,30,767,matched,validation
+MR00850,MCF0100,New Cairo,Cairo,A,feeding_support;mobility_support,hypertension_monitoring,needs_some_support,Arabic;English,Sun;Wed,overnight,6,10,493,open,train
+MR00851,MCF0101,Haram,Giza,B,dementia_care;feeding_support;mobility_support;wound_dressing_basic,frailty_support;hypertension_monitoring;memory_support_need,needs_some_support,Arabic,Fri;Mon;Sat;Thu,overnight,12,15,690,open,test
+MR00852,MCF0102,Helwan,Cairo,B,feeding_support;wound_dressing_basic,diabetes_monitoring,needs_substantial_support,Arabic,Sat;Thu;Wed,night,8,30,552,open,train
+MR00853,MCF0103,Beni Suef,Beni Suef,C,dementia_care,diabetes_monitoring;hypertension_monitoring,needs_some_support,Arabic,Fri;Sat,night,12,15,652,matched,train
+MR00854,MCF0104,Ismailia,Ismailia,B,companionship;dementia_care;postoperative_support;wound_dressing_basic,limited_independence,needs_some_support,Arabic,Fri;Mon;Wed,night,12,20,590,matched,train
+MR00855,MCF0105,Zamalek,Cairo,A,night_supervision,mobility_limitation,needs_some_support,Arabic;English,Sun,night,8,10,528,open,train
+MR00856,MCF0106,Tanta,Gharbia,B,feeding_support;medication_reminders;mobility_support;night_supervision,limited_independence,independent,Arabic;English,Mon,overnight,10,15,601,matched,train
+MR00857,MCF0107,Mansoura,Dakahlia,B,dementia_care;personal_care;vital_sign_recording,hypertension_monitoring;limited_independence;postoperative_recovery,needs_some_support,Arabic,Fri;Mon;Sun;Tue,night,8,15,537,matched,train
+MR00858,MCF0108,Mansoura,Dakahlia,B,dementia_care;feeding_support;medication_reminders;wound_dressing_basic,frailty_support;memory_support_need,independent,Arabic,Sat;Sun;Thu;Tue;Wed,day,8,20,698,open,train
+MR00859,MCF0109,Minya,Minya,C,feeding_support,frailty_support;mobility_limitation;multiple_medications,needs_substantial_support,Arabic;English,Fri;Sat;Sun;Thu;Wed,flexible,6,10,250,open,train
+MR00860,MCF0110,Nasr City,Cairo,A,companionship;night_supervision;personal_care;wound_dressing_basic,frailty_support,needs_substantial_support,Arabic,Sat;Thu;Tue,night,8,5,655,closed,test
+MR00861,MCF0111,Ain Shams,Cairo,B,companionship;feeding_support;night_supervision;wound_dressing_basic,hypertension_monitoring,needs_some_support,Arabic;English,Fri;Mon;Tue;Wed,flexible,6,30,660,closed,train
+MR00862,MCF0112,Zagazig,Sharqia,B,companionship;feeding_support;medication_reminders;personal_care,frailty_support,independent,Arabic,Sun;Thu;Tue,night,12,15,769,matched,train
+MR00863,MCF0113,New Cairo,Cairo,A,companionship;mobility_support;personal_care;wound_dressing_basic,multiple_medications,needs_substantial_support,Arabic,Fri;Sun;Wed,overnight,8,15,611,open,train
+MR00864,MCF0114,Nasr City,Cairo,A,companionship;dementia_care;vital_sign_recording,multiple_medications;postoperative_recovery,independent,Arabic;English,Mon,flexible,12,5,807,matched,train
+MR00865,MCF0115,Minya,Minya,C,feeding_support;medication_reminders;night_supervision;postoperative_support,hypertension_monitoring,needs_some_support,Arabic,Sun,day,8,5,586,open,test
+MR00866,MCF0116,New Cairo,Cairo,A,dementia_care;personal_care,limited_independence;postoperative_recovery,needs_some_support,Arabic,Fri;Mon;Thu;Wed,night,12,10,948,matched,train
+MR00867,MCF0117,Suez,Suez,B,dementia_care;mobility_support,memory_support_need,needs_some_support,Arabic,Sun;Tue,night,8,10,558,closed,train
+MR00868,MCF0118,Faiyum,Faiyum,C,mobility_support;wound_dressing_basic,diabetes_monitoring;limited_independence;memory_support_need,needs_substantial_support,Arabic,Sat;Sun;Thu,night,12,15,597,open,test
+MR00869,MCF0119,Zagazig,Sharqia,B,feeding_support;night_supervision;wound_dressing_basic,postoperative_recovery,independent,Arabic,Sat;Sun;Tue;Wed,day,8,15,535,open,train
+MR00870,MCF0120,Alexandria East,Alexandria,B,companionship,limited_independence,needs_substantial_support,Arabic,Thu,day,6,30,475,matched,train
+MR00871,MCF0121,Sheikh Zayed,Giza,A,postoperative_support;wound_dressing_basic,frailty_support;hypertension_monitoring,needs_substantial_support,Arabic,Fri;Mon;Sat;Sun;Wed,flexible,24,15,1330,matched,train
+MR00872,MCF0122,Shubra,Cairo,B,mobility_support;personal_care,multiple_medications,needs_some_support,English,Mon;Sat;Sun;Thu;Wed,day,8,20,487,open,test
+MR00873,MCF0123,Shubra,Cairo,B,dementia_care;postoperative_support,diabetes_monitoring;postoperative_recovery,needs_substantial_support,English,Fri;Sat;Tue,flexible,8,20,492,matched,validation
+MR00874,MCF0124,Helwan,Cairo,B,companionship;feeding_support;vital_sign_recording,limited_independence;memory_support_need;multiple_medications,needs_substantial_support,Arabic,Thu,day,6,10,401,closed,train
+MR00875,MCF0125,10th of Ramadan,Sharqia,B,night_supervision;personal_care;vital_sign_recording;wound_dressing_basic,postoperative_recovery,needs_some_support,Arabic;English,Thu,night,8,30,340,matched,train
+MR00876,MCF0126,Minya,Minya,C,dementia_care,hypertension_monitoring;memory_support_need,needs_some_support,Arabic,Thu,overnight,12,20,792,open,test
+MR00877,MCF0127,Alexandria East,Alexandria,B,companionship;feeding_support;personal_care;wound_dressing_basic,diabetes_monitoring;postoperative_recovery,independent,Arabic,Fri;Sat;Sun;Thu;Wed,night,12,20,821,open,validation
+MR00878,MCF0128,Minya,Minya,C,dementia_care;feeding_support;night_supervision,hypertension_monitoring;memory_support_need;postoperative_recovery,independent,Arabic,Sun;Thu;Tue;Wed,flexible,12,10,1047,matched,train
+MR00879,MCF0129,Haram,Giza,B,mobility_support;personal_care;postoperative_support,diabetes_monitoring;hypertension_monitoring;mobility_limitation,needs_substantial_support,Arabic,Thu,night,6,15,250,open,train
+MR00880,MCF0130,6th of October,Giza,B,companionship;medication_reminders;personal_care,frailty_support;limited_independence,independent,Arabic,Sat,overnight,12,10,741,open,validation
+MR00881,MCF0131,Mohandessin,Giza,A,companionship;wound_dressing_basic,hypertension_monitoring;memory_support_need,independent,Arabic,Sun,overnight,12,30,861,open,validation
+MR00882,MCF0132,Faisal,Giza,B,wound_dressing_basic,hypertension_monitoring;mobility_limitation;multiple_medications,independent,Arabic;English,Mon;Sat;Sun;Wed,flexible,8,30,495,closed,validation
+MR00883,MCF0133,Faiyum,Faiyum,C,dementia_care;night_supervision,mobility_limitation;multiple_medications,needs_some_support,Arabic,Fri;Mon;Tue;Wed,flexible,4,10,250,closed,train
+MR00884,MCF0134,Zamalek,Cairo,A,dementia_care;night_supervision;vital_sign_recording,postoperative_recovery,independent,Arabic;English,Sat;Sun;Thu;Tue;Wed,overnight,4,10,660,matched,train
+MR00885,MCF0135,Shubra,Cairo,B,feeding_support,frailty_support;hypertension_monitoring,needs_some_support,Arabic;English,Sun,night,12,20,686,matched,train
+MR00886,MCF0136,Sheikh Zayed,Giza,A,companionship;dementia_care;postoperative_support,hypertension_monitoring,needs_substantial_support,Arabic,Thu;Wed,overnight,12,10,775,open,train
+MR00887,MCF0137,New Cairo,Cairo,A,medication_reminders;personal_care;vital_sign_recording,multiple_medications,needs_some_support,Arabic,Fri;Mon;Thu;Tue;Wed,night,10,5,696,open,train
+MR00888,MCF0138,Faiyum,Faiyum,C,companionship;dementia_care;medication_reminders;personal_care,mobility_limitation;multiple_medications,needs_substantial_support,Arabic,Sat;Sun;Tue;Wed,flexible,12,15,752,open,train
+MR00889,MCF0139,Maadi,Cairo,A,companionship;dementia_care;vital_sign_recording,memory_support_need;multiple_medications,needs_some_support,Arabic,Wed,flexible,24,30,1456,open,validation
+MR00890,MCF0140,Zamalek,Cairo,A,companionship;medication_reminders,limited_independence,needs_substantial_support,Arabic,Sun;Thu;Tue;Wed,overnight,12,15,866,matched,train
+MR00891,MCF0141,Helwan,Cairo,B,night_supervision,diabetes_monitoring;postoperative_recovery,needs_substantial_support,Arabic,Fri;Thu,flexible,8,30,640,open,train
+MR00892,MCF0142,Sheikh Zayed,Giza,A,dementia_care,diabetes_monitoring,needs_substantial_support,Arabic,Sun,overnight,8,30,648,open,validation
+MR00893,MCF0143,Alexandria West,Alexandria,B,companionship;dementia_care,limited_independence;memory_support_need;multiple_medications,needs_substantial_support,Arabic,Fri;Mon;Thu;Wed,overnight,12,20,853,matched,train
+MR00894,MCF0144,Helwan,Cairo,B,medication_reminders;personal_care;postoperative_support;wound_dressing_basic,limited_independence;memory_support_need,needs_substantial_support,Arabic,Sun;Tue;Wed,overnight,10,10,582,open,train
+MR00895,MCF0145,Zamalek,Cairo,A,feeding_support,diabetes_monitoring;frailty_support;postoperative_recovery,needs_substantial_support,Arabic,Fri;Sat;Sun;Thu,day,8,20,595,matched,train
+MR00896,MCF0146,Tanta,Gharbia,B,companionship,memory_support_need,needs_some_support,Arabic,Fri;Sat;Thu;Tue;Wed,overnight,8,15,365,closed,train
+MR00897,MCF0147,10th of Ramadan,Sharqia,B,wound_dressing_basic,limited_independence,needs_some_support,Arabic,Fri;Sun;Wed,flexible,8,15,483,matched,train
+MR00898,MCF0148,Tanta,Gharbia,B,feeding_support;postoperative_support;vital_sign_recording;wound_dressing_basic,hypertension_monitoring;mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic,Mon;Thu;Tue;Wed,flexible,6,5,464,open,train
+MR00899,MCF0149,Minya,Minya,C,companionship;medication_reminders,hypertension_monitoring,independent,Arabic;English,Fri;Sun;Thu;Tue;Wed,flexible,12,5,823,open,train
+MR00900,MCF0150,Nasr City,Cairo,A,companionship;feeding_support;vital_sign_recording;wound_dressing_basic,diabetes_monitoring,needs_substantial_support,Arabic,Fri;Tue,day,6,10,556,matched,train
+MR00901,MCF0151,Mansoura,Dakahlia,B,postoperative_support,frailty_support;mobility_limitation;multiple_medications,needs_some_support,Arabic,Mon;Sat;Sun;Thu;Tue,day,10,30,523,closed,train
+MR00902,MCF0152,Ismailia,Ismailia,B,postoperative_support;vital_sign_recording,diabetes_monitoring;hypertension_monitoring;limited_independence,needs_some_support,Arabic,Mon;Tue;Wed,overnight,8,20,400,matched,train
+MR00903,MCF0153,Haram,Giza,B,dementia_care;feeding_support;wound_dressing_basic,diabetes_monitoring;hypertension_monitoring;memory_support_need,independent,Arabic,Sat;Sun;Thu;Wed,overnight,4,10,330,open,train
+MR00904,MCF0154,Suez,Suez,B,companionship;medication_reminders;vital_sign_recording,mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Fri;Thu,flexible,10,30,617,matched,train
+MR00905,MCF0155,Shubra,Cairo,B,companionship;personal_care,frailty_support;limited_independence,independent,Arabic,Mon;Sat;Sun;Thu;Tue,day,4,15,250,matched,train
+MR00906,MCF0156,Alexandria West,Alexandria,B,feeding_support;mobility_support,postoperative_recovery,independent,Arabic,Fri;Mon;Thu;Tue,night,4,20,250,open,validation
+MR00907,MCF0157,Zagazig,Sharqia,B,dementia_care,hypertension_monitoring;memory_support_need,needs_some_support,Arabic,Fri;Sun;Tue,overnight,8,10,505,open,train
+MR00908,MCF0158,Tanta,Gharbia,B,feeding_support;medication_reminders;vital_sign_recording,postoperative_recovery,independent,Arabic,Fri;Thu;Tue,flexible,6,5,402,open,validation
+MR00909,MCF0159,10th of Ramadan,Sharqia,B,postoperative_support;vital_sign_recording,diabetes_monitoring,needs_substantial_support,Arabic;English,Tue,flexible,12,15,639,open,validation
+MR00910,MCF0160,Ismailia,Ismailia,B,vital_sign_recording,limited_independence,needs_some_support,Arabic,Sun;Wed,day,24,10,1196,matched,train
+MR00911,MCF0161,Faiyum,Faiyum,C,mobility_support,diabetes_monitoring;limited_independence;mobility_limitation,needs_substantial_support,Arabic;English,Sat;Sun;Thu;Wed,night,24,10,1387,matched,train
+MR00912,MCF0162,Dokki,Giza,A,mobility_support;night_supervision;postoperative_support;vital_sign_recording,limited_independence;postoperative_recovery,needs_some_support,Arabic;English,Mon;Sat;Sun,flexible,10,15,658,matched,train
+MR00913,MCF0163,Faisal,Giza,B,wound_dressing_basic,memory_support_need;mobility_limitation,needs_substantial_support,Arabic,Fri;Sat;Sun;Wed,overnight,8,15,577,matched,test
+MR00914,MCF0164,Faisal,Giza,B,personal_care;postoperative_support;wound_dressing_basic,diabetes_monitoring;limited_independence,needs_some_support,Arabic,Thu,night,8,10,441,open,train
+MR00915,MCF0165,Maadi,Cairo,A,feeding_support,diabetes_monitoring;memory_support_need,independent,Arabic,Fri;Mon;Sun,overnight,6,10,513,closed,test
+MR00916,MCF0166,Heliopolis,Cairo,A,dementia_care;mobility_support,frailty_support;hypertension_monitoring;limited_independence,needs_some_support,Arabic,Mon;Sat;Thu;Tue;Wed,day,8,10,712,matched,train
+MR00917,MCF0167,Nasr City,Cairo,A,wound_dressing_basic,mobility_limitation,needs_substantial_support,Arabic;English,Fri;Sun;Thu;Tue,overnight,6,30,571,closed,train
+MR00918,MCF0168,Dokki,Giza,A,companionship;feeding_support,memory_support_need;mobility_limitation;postoperative_recovery,independent,Arabic,Sun;Thu;Tue;Wed,flexible,8,10,833,matched,train
+MR00919,MCF0169,Zamalek,Cairo,A,companionship;personal_care;postoperative_support;wound_dressing_basic,frailty_support;multiple_medications;postoperative_recovery,needs_substantial_support,Arabic,Sat;Sun;Wed,flexible,10,5,690,open,train
+MR00920,MCF0170,Tanta,Gharbia,B,companionship;mobility_support;personal_care;wound_dressing_basic,hypertension_monitoring;limited_independence,needs_some_support,English,Fri;Sun;Thu,flexible,12,5,651,closed,train
+MR00921,MCF0171,Mansoura,Dakahlia,B,companionship;dementia_care;feeding_support;personal_care,diabetes_monitoring;memory_support_need;multiple_medications,needs_some_support,Arabic,Fri;Mon;Thu;Tue;Wed,day,12,10,720,open,train
+MR00922,MCF0172,New Cairo,Cairo,A,mobility_support;personal_care,hypertension_monitoring,needs_substantial_support,Arabic,Sat;Thu;Tue,flexible,6,5,501,matched,train
+MR00923,MCF0173,Nasr City,Cairo,A,companionship;mobility_support;postoperative_support,frailty_support;limited_independence;multiple_medications,independent,Arabic,Sun,night,10,30,666,matched,test
+MR00924,MCF0174,Haram,Giza,B,companionship,diabetes_monitoring,needs_substantial_support,Arabic;English,Fri;Sat;Sun;Thu;Wed,flexible,10,5,497,open,train
+MR00925,MCF0175,Ain Shams,Cairo,B,dementia_care;feeding_support,frailty_support;multiple_medications,needs_substantial_support,Arabic,Fri;Mon;Sun;Thu,day,6,15,429,matched,train
+MR00926,MCF0176,Faisal,Giza,B,vital_sign_recording,diabetes_monitoring,needs_substantial_support,Arabic,Mon;Thu,day,8,5,509,matched,train
+MR00927,MCF0177,Ain Shams,Cairo,B,companionship;night_supervision,diabetes_monitoring;memory_support_need,needs_some_support,Arabic,Sat;Thu;Wed,night,8,15,721,open,train
+MR00928,MCF0178,Ismailia,Ismailia,B,mobility_support;vital_sign_recording,frailty_support;mobility_limitation;postoperative_recovery,independent,Arabic,Tue;Wed,day,6,15,388,open,test
+MR00929,MCF0179,Faiyum,Faiyum,C,companionship;feeding_support;postoperative_support,diabetes_monitoring;hypertension_monitoring,needs_some_support,Arabic,Fri;Wed,day,12,5,534,closed,train
+MR00930,MCF0180,Ismailia,Ismailia,B,companionship;personal_care;postoperative_support,frailty_support,needs_some_support,Arabic,Sat;Thu,flexible,10,20,700,open,train
+MR00931,MCF0181,Suez,Suez,B,postoperative_support,diabetes_monitoring,needs_some_support,Arabic,Fri;Sat;Sun;Wed,overnight,10,5,579,closed,test
+MR00932,MCF0182,Minya,Minya,C,mobility_support,diabetes_monitoring,needs_some_support,Arabic,Wed,overnight,12,15,504,closed,train
+MR00933,MCF0183,Alexandria West,Alexandria,B,feeding_support;medication_reminders;personal_care,diabetes_monitoring,independent,Arabic,Mon;Sat;Thu;Tue,flexible,10,30,632,closed,test
+MR00934,MCF0184,Heliopolis,Cairo,A,companionship;dementia_care;night_supervision,diabetes_monitoring;memory_support_need;multiple_medications,needs_some_support,Arabic,Sun;Thu;Wed,overnight,10,15,853,open,train
+MR00935,MCF0185,Mohandessin,Giza,A,medication_reminders;mobility_support;night_supervision;wound_dressing_basic,frailty_support,independent,Arabic;English,Mon;Sun;Thu;Wed,night,8,15,662,open,train
+MR00936,MCF0186,Sheikh Zayed,Giza,A,personal_care,diabetes_monitoring;mobility_limitation;multiple_medications,independent,Arabic,Fri;Mon;Wed,overnight,4,10,524,open,test
+MR00937,MCF0187,Minya,Minya,C,mobility_support;personal_care;postoperative_support;vital_sign_recording,hypertension_monitoring;postoperative_recovery,independent,Arabic,Tue,day,12,20,656,open,train
+MR00938,MCF0188,Heliopolis,Cairo,A,companionship;postoperative_support;vital_sign_recording,hypertension_monitoring;limited_independence;memory_support_need,independent,Arabic,Mon;Sat;Sun;Thu;Tue,overnight,12,30,690,closed,test
+MR00939,MCF0189,Heliopolis,Cairo,A,feeding_support;medication_reminders;vital_sign_recording;wound_dressing_basic,hypertension_monitoring;limited_independence,independent,Arabic,Tue;Wed,day,10,10,713,open,validation
+MR00940,MCF0190,Helwan,Cairo,B,feeding_support;night_supervision,frailty_support;mobility_limitation,independent,English,Thu;Wed,overnight,12,15,792,open,train
+MR00941,MCF0191,Minya,Minya,C,companionship;night_supervision,multiple_medications,independent,Arabic;English,Fri;Tue;Wed,day,6,15,525,open,train
+MR00942,MCF0192,Faiyum,Faiyum,C,night_supervision;postoperative_support,frailty_support;multiple_medications,independent,Arabic,Thu;Tue,day,8,5,647,closed,validation
+MR00943,MCF0193,Faisal,Giza,B,mobility_support;night_supervision,memory_support_need;mobility_limitation,independent,Arabic;English,Tue,flexible,8,10,462,matched,train
+MR00944,MCF0194,Suez,Suez,B,mobility_support,hypertension_monitoring;memory_support_need,needs_some_support,Arabic,Fri;Mon;Sat;Thu;Wed,night,10,15,515,matched,train
+MR00945,MCF0195,Helwan,Cairo,B,dementia_care;feeding_support,limited_independence,needs_substantial_support,Arabic,Sun;Tue,overnight,12,15,724,open,train
+MR00946,MCF0196,Suez,Suez,B,mobility_support;personal_care;vital_sign_recording,hypertension_monitoring;limited_independence;postoperative_recovery,needs_substantial_support,Arabic;English,Mon;Thu;Wed,overnight,6,20,440,open,train
+MR00947,MCF0197,Nasr City,Cairo,A,companionship;mobility_support;night_supervision,limited_independence;memory_support_need;postoperative_recovery,needs_some_support,Arabic;English,Fri;Mon;Sat;Sun;Thu,overnight,24,15,1356,open,train
+MR00948,MCF0198,Dokki,Giza,A,dementia_care;medication_reminders;vital_sign_recording,hypertension_monitoring;memory_support_need;mobility_limitation,needs_substantial_support,Arabic,Fri;Mon;Sat;Thu;Wed,overnight,8,30,796,matched,train
+MR00949,MCF0199,Faisal,Giza,B,dementia_care;vital_sign_recording,multiple_medications,independent,Arabic,Tue;Wed,overnight,8,10,493,open,test
+MR00950,MCF0200,6th of October,Giza,B,companionship;feeding_support;medication_reminders;vital_sign_recording,hypertension_monitoring;limited_independence,needs_some_support,Arabic,Mon;Sun;Thu,flexible,10,5,546,open,train
+MR00951,MCF0201,Minya,Minya,C,personal_care;postoperative_support;wound_dressing_basic,diabetes_monitoring;limited_independence;memory_support_need,independent,Arabic,Sat,night,10,30,635,open,train
+MR00952,MCF0202,Faiyum,Faiyum,C,companionship;dementia_care;medication_reminders;wound_dressing_basic,frailty_support;memory_support_need;mobility_limitation,needs_some_support,Arabic,Wed,overnight,6,5,431,matched,train
+MR00953,MCF0203,Maadi,Cairo,A,feeding_support;personal_care;vital_sign_recording;wound_dressing_basic,multiple_medications;postoperative_recovery,independent,Arabic,Fri;Sun;Thu;Wed,night,24,20,1463,closed,train
+MR00954,MCF0204,Shubra,Cairo,B,medication_reminders,diabetes_monitoring;hypertension_monitoring;mobility_limitation,needs_some_support,Arabic,Sat;Thu;Tue,overnight,8,10,429,open,train
+MR00955,MCF0205,Minya,Minya,C,companionship;mobility_support;vital_sign_recording;wound_dressing_basic,memory_support_need;multiple_medications,independent,Arabic,Fri;Sun;Thu,flexible,4,10,368,matched,train
+MR00956,MCF0206,Mansoura,Dakahlia,B,medication_reminders,frailty_support,needs_some_support,Arabic,Sat;Tue,night,24,5,1396,matched,train
+MR00957,MCF0207,Alexandria East,Alexandria,B,dementia_care,mobility_limitation,needs_some_support,Arabic,Fri;Mon;Tue,flexible,8,30,406,matched,validation
+MR00958,MCF0208,Helwan,Cairo,B,night_supervision,limited_independence;postoperative_recovery,needs_some_support,Arabic;English,Sat;Thu;Tue;Wed,day,8,15,449,closed,train
+MR00959,MCF0209,Zamalek,Cairo,A,medication_reminders;mobility_support;personal_care,memory_support_need,needs_substantial_support,Arabic,Fri;Mon;Sat;Sun;Tue,flexible,10,30,753,closed,train
+MR00960,MCF0210,Alexandria West,Alexandria,B,companionship;feeding_support;postoperative_support,hypertension_monitoring;limited_independence,needs_some_support,Arabic,Mon;Sat;Tue,day,10,5,712,open,train
+MR00961,MCF0211,Ismailia,Ismailia,B,companionship,diabetes_monitoring;mobility_limitation,needs_some_support,Arabic,Mon;Sat;Thu;Wed,overnight,4,20,503,matched,test
+MR00962,MCF0212,Dokki,Giza,A,companionship;medication_reminders;vital_sign_recording;wound_dressing_basic,limited_independence;mobility_limitation;postoperative_recovery,needs_substantial_support,Arabic,Sat;Sun;Thu;Wed,day,6,30,405,closed,train
+MR00963,MCF0213,10th of Ramadan,Sharqia,B,companionship;dementia_care;night_supervision,memory_support_need,independent,Arabic,Fri;Sun;Tue,day,12,30,727,open,validation
+MR00964,MCF0214,Suez,Suez,B,feeding_support;medication_reminders,diabetes_monitoring;limited_independence;postoperative_recovery,needs_some_support,Arabic;English,Fri;Mon;Sun;Tue;Wed,day,10,10,529,matched,train
+MR00965,MCF0215,Tanta,Gharbia,B,vital_sign_recording,frailty_support;hypertension_monitoring;mobility_limitation,independent,Arabic,Fri;Mon;Sat;Sun;Wed,night,12,30,571,matched,train
+MR00966,MCF0216,Dokki,Giza,A,vital_sign_recording,postoperative_recovery,needs_substantial_support,Arabic;English,Fri;Sun;Tue,night,12,20,948,open,validation
+MR00967,MCF0217,Dokki,Giza,A,mobility_support;postoperative_support;vital_sign_recording,frailty_support;memory_support_need,needs_substantial_support,Arabic,Fri;Thu,overnight,4,5,445,matched,test
+MR00968,MCF0218,Nasr City,Cairo,A,medication_reminders;postoperative_support,frailty_support;multiple_medications,needs_some_support,Arabic,Mon;Sat;Wed,flexible,4,20,351,open,validation
+MR00969,MCF0219,Heliopolis,Cairo,A,dementia_care;feeding_support;postoperative_support;wound_dressing_basic,hypertension_monitoring;limited_independence;postoperative_recovery,needs_substantial_support,Arabic;English,Sun;Thu;Tue,night,12,15,942,closed,train
+MR00970,MCF0220,Alexandria West,Alexandria,B,personal_care;wound_dressing_basic,postoperative_recovery,needs_some_support,Arabic,Fri;Sun;Thu;Tue;Wed,flexible,4,20,269,open,train
+MR00971,MCF0221,Minya,Minya,C,mobility_support;personal_care;wound_dressing_basic,frailty_support;memory_support_need;mobility_limitation,needs_some_support,Arabic,Fri;Thu;Tue,day,10,10,567,matched,train
+MR00972,MCF0222,New Cairo,Cairo,A,postoperative_support;vital_sign_recording;wound_dressing_basic,diabetes_monitoring;limited_independence;memory_support_need,needs_some_support,Arabic,Fri;Mon;Thu;Tue;Wed,overnight,12,30,754,open,train
+MR00973,MCF0223,Dokki,Giza,A,feeding_support,mobility_limitation,needs_some_support,Arabic,Mon;Sat;Tue;Wed,flexible,8,5,579,open,train
+MR00974,MCF0224,New Cairo,Cairo,A,companionship;medication_reminders;wound_dressing_basic,diabetes_monitoring;frailty_support;memory_support_need,independent,Arabic,Mon;Sun,flexible,8,20,692,open,train
+MR00975,MCF0225,Dokki,Giza,A,companionship;dementia_care;personal_care;wound_dressing_basic,diabetes_monitoring;hypertension_monitoring;postoperative_recovery,needs_substantial_support,English,Mon;Sun;Thu;Tue;Wed,overnight,8,20,726,open,validation
+MR00976,MCF0226,Faiyum,Faiyum,C,companionship;feeding_support;medication_reminders;postoperative_support,hypertension_monitoring;multiple_medications;postoperative_recovery,needs_some_support,Arabic,Mon;Sun;Thu,day,12,5,715,open,train
+MR00977,MCF0227,10th of Ramadan,Sharqia,B,medication_reminders;mobility_support;night_supervision;vital_sign_recording,postoperative_recovery,independent,Arabic,Fri;Sat;Thu;Tue,flexible,6,20,274,matched,validation
+MR00978,MCF0228,Ain Shams,Cairo,B,companionship;medication_reminders;personal_care;wound_dressing_basic,frailty_support;memory_support_need;multiple_medications,needs_some_support,Arabic,Mon;Sat;Tue;Wed,night,12,15,653,matched,train
+MR00979,MCF0229,Faiyum,Faiyum,C,feeding_support;night_supervision,diabetes_monitoring;frailty_support;limited_independence,independent,Arabic,Mon,overnight,24,30,1355,matched,validation
+MR00980,MCF0230,6th of October,Giza,B,night_supervision;personal_care,frailty_support;memory_support_need;multiple_medications,needs_substantial_support,Arabic,Fri;Mon;Sat,overnight,12,30,655,matched,train
+MR00981,MCF0231,Heliopolis,Cairo,A,postoperative_support;vital_sign_recording,multiple_medications,independent,Arabic,Fri;Mon;Thu;Tue,day,6,15,514,matched,test
+MR00982,MCF0232,Nasr City,Cairo,A,companionship,diabetes_monitoring,needs_substantial_support,Arabic,Sun;Tue,day,6,15,542,matched,train
+MR00983,MCF0233,Nasr City,Cairo,A,dementia_care;personal_care;postoperative_support;wound_dressing_basic,hypertension_monitoring;limited_independence;multiple_medications,independent,English,Sat;Sun,flexible,6,5,588,open,train
+MR00984,MCF0234,Faiyum,Faiyum,C,mobility_support;wound_dressing_basic,memory_support_need,independent,Arabic,Thu;Tue,overnight,6,10,508,closed,validation
+MR00985,MCF0235,Minya,Minya,C,companionship,limited_independence;memory_support_need,needs_some_support,Arabic,Fri;Mon;Sun;Thu;Tue,overnight,8,30,426,open,train
+MR00986,MCF0236,Faiyum,Faiyum,C,dementia_care;medication_reminders;personal_care;postoperative_support,diabetes_monitoring,needs_some_support,Arabic,Mon;Tue,overnight,8,15,452,closed,train
+MR00987,MCF0237,Helwan,Cairo,B,mobility_support;wound_dressing_basic,diabetes_monitoring;frailty_support,independent,Arabic,Mon,day,12,20,780,open,train
+MR00988,MCF0238,6th of October,Giza,B,medication_reminders;vital_sign_recording;wound_dressing_basic,diabetes_monitoring;memory_support_need;multiple_medications,independent,Arabic,Sat;Tue,overnight,10,15,731,matched,validation
+MR00989,MCF0239,Zamalek,Cairo,A,dementia_care;postoperative_support;vital_sign_recording,mobility_limitation,independent,Arabic,Tue,overnight,6,20,630,matched,train
+MR00990,MCF0240,Minya,Minya,C,dementia_care;medication_reminders;night_supervision;personal_care,diabetes_monitoring;mobility_limitation;postoperative_recovery,independent,Arabic,Thu,flexible,10,30,609,open,validation
+MR00991,MCF0241,Shubra,Cairo,B,feeding_support;medication_reminders;night_supervision,limited_independence;mobility_limitation;multiple_medications,needs_substantial_support,Arabic,Fri,flexible,12,30,722,open,validation
+MR00992,MCF0242,Heliopolis,Cairo,A,feeding_support;medication_reminders;night_supervision;vital_sign_recording,limited_independence;postoperative_recovery,independent,Arabic;English,Fri;Sat;Thu;Wed,night,12,30,845,closed,train
+MR00993,MCF0243,New Cairo,Cairo,A,dementia_care;night_supervision;postoperative_support,frailty_support;mobility_limitation,needs_some_support,Arabic,Sun;Thu,night,8,10,691,open,test
+MR00994,MCF0244,Dokki,Giza,A,dementia_care;personal_care,diabetes_monitoring;memory_support_need;multiple_medications,independent,Arabic,Fri;Sat;Sun;Wed,day,12,10,883,open,train
+MR00995,MCF0245,Faiyum,Faiyum,C,companionship;dementia_care;medication_reminders;mobility_support,hypertension_monitoring;multiple_medications,needs_substantial_support,Arabic,Fri;Sat;Thu;Tue,flexible,12,30,840,open,train
+MR00996,MCF0246,Mansoura,Dakahlia,B,personal_care;vital_sign_recording;wound_dressing_basic,frailty_support;mobility_limitation;postoperative_recovery,needs_some_support,Arabic,Fri;Mon;Sat;Sun;Tue,overnight,10,20,699,open,train
+MR00997,MCF0247,New Cairo,Cairo,A,dementia_care;wound_dressing_basic,mobility_limitation,needs_substantial_support,Arabic,Sat;Sun;Tue,overnight,12,15,843,matched,train
+MR00998,MCF0248,Zagazig,Sharqia,B,dementia_care;mobility_support;personal_care,frailty_support;multiple_medications,independent,Arabic,Fri;Sat;Sun;Tue,flexible,12,10,639,closed,validation
+MR00999,MCF0249,Faiyum,Faiyum,C,dementia_care;medication_reminders;personal_care;wound_dressing_basic,postoperative_recovery,needs_substantial_support,Arabic,Sat;Sun;Thu;Tue;Wed,overnight,8,30,382,open,validation
+MR01000,MCF0250,Ain Shams,Cairo,B,feeding_support;mobility_support;night_supervision;postoperative_support,frailty_support;limited_independence;memory_support_need,needs_substantial_support,Arabic,Mon;Sat;Sun;Thu,day,8,10,513,open,test

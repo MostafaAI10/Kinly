@@ -1,0 +1,53 @@
+{
+  "care_request_id": "550e8400-e29b-41d4-a716-446655440000",
+  "top_n": 5,
+  "language": "en",
+  "request": {
+    "area": "Nasr City",
+    "governorate": "Cairo",
+    "required_skills": [
+      "medication_reminders",
+      "mobility_support"
+    ],
+    "requested_days": [
+      "Mon",
+      "Wed",
+      "Sat"
+    ],
+    "requested_shift_type": "day",
+    "hours_per_shift": 8,
+    "max_distance_km": 15,
+    "budget_egp": 700,
+    "patient_language": "Arabic"
+  },
+  "candidates": [
+    {
+      "caregiver_id": "660e8400-e29b-41d4-a716-446655440111",
+      "area": "Nasr City",
+      "governorate": "Cairo",
+      "experience_years": 9,
+      "specialties": [
+        "medication_reminders",
+        "mobility_support"
+      ],
+      "available_days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Sat"
+      ],
+      "available_shift_types": [
+        "day",
+        "flexible"
+      ],
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "hourly_fee_egp": 240,
+      "rating": 4.85,
+      "response_rate": 0.92,
+      "past_case_count": 32
+    }
+  ]
+}
