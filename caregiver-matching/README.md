@@ -1,4 +1,4 @@
-# Caregiver Matching and Ranking (Mostafa Abdelhamed)
+# Caregiver Matching and Ranking
 
 Hard filters, then an XGBoost learning-to-rank model, then SHAP-based reasons in English or Arabic. Model `matching-ranker-v1.0.0`. **Synthetic data only; suggestions, not decisions.**
 
