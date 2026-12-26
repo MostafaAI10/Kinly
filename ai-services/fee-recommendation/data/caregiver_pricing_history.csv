@@ -1,0 +1,1001 @@
+pricing_history_id,caregiver_id,area,governorate,area_tier,experience_years,hours_per_shift,shift_type,care_complexity,observed_fee_egp,observation_type,observation_date
+PH0001,CG0218,Zamalek,Cairo,A,13,10,night,low,612,synthetic_historical_offer,2026-02-07
+PH0002,CG0171,Haram,Giza,B,9,4,day,low,250,synthetic_historical_offer,2026-02-24
+PH0003,CG0274,Nasr City,Cairo,A,22,10,overnight,low,844,synthetic_historical_offer,2026-10-20
+PH0004,CG0010,Nasr City,Cairo,A,9,4,overnight,medium,427,synthetic_historical_offer,2026-05-03
+PH0005,CG0221,Faiyum,Faiyum,C,15,4,day,low,250,synthetic_historical_offer,2026-01-24
+PH0006,CG0086,Mansoura,Dakahlia,B,3,24,day,low,1014,synthetic_historical_offer,2026-06-26
+PH0007,CG0261,Alexandria West,Alexandria,B,7,6,night,low,250,synthetic_historical_offer,2026-09-22
+PH0008,CG0164,Sheikh Zayed,Giza,A,3,8,night,low,538,synthetic_historical_offer,2026-10-11
+PH0009,CG0007,Mohandessin,Giza,A,15,8,night,low,631,synthetic_historical_offer,2026-02-04
+PH0010,CG0162,Faiyum,Faiyum,C,5,24,night,medium,1556,synthetic_historical_offer,2026-05-31
+PH0011,CG0108,Faiyum,Faiyum,C,2,24,night,low,1106,synthetic_historical_offer,2026-12-12
+PH0012,CG0118,Ismailia,Ismailia,B,17,4,day,low,250,synthetic_historical_offer,2026-06-01
+PH0013,CG0265,Helwan,Cairo,B,18,12,day,low,599,synthetic_historical_offer,2026-02-10
+PH0014,CG0219,Mansoura,Dakahlia,B,20,10,night,medium,771,synthetic_historical_offer,2026-02-05
+PH0015,CG0015,Sheikh Zayed,Giza,A,6,4,night,medium,300,synthetic_historical_offer,2026-01-28
+PH0016,CG0229,Alexandria West,Alexandria,B,19,10,night,low,579,synthetic_historical_offer,2026-10-24
+PH0017,CG0229,Sheikh Zayed,Giza,A,9,24,night,medium,1841,synthetic_historical_offer,2026-10-28
+PH0018,CG0225,Tanta,Gharbia,B,15,8,night,high,640,synthetic_historical_offer,2026-09-19
+PH0019,CG0017,Ain Shams,Cairo,B,2,6,night,medium,390,synthetic_historical_offer,2026-12-09
+PH0020,CG0300,New Cairo,Cairo,A,15,8,overnight,low,655,synthetic_historical_offer,2026-11-20
+PH0021,CG0034,Dokki,Giza,A,15,10,day,low,552,synthetic_historical_offer,2026-10-09
+PH0022,CG0216,10th of Ramadan,Sharqia,B,1,24,day,medium,1331,synthetic_historical_offer,2026-05-19
+PH0023,CG0094,Heliopolis,Cairo,A,9,12,night,medium,998,synthetic_historical_offer,2026-05-20
+PH0024,CG0251,Nasr City,Cairo,A,13,4,overnight,low,375,synthetic_historical_offer,2026-08-01
+PH0025,CG0099,Ain Shams,Cairo,B,2,12,night,medium,663,synthetic_historical_offer,2026-06-07
+PH0026,CG0094,Ismailia,Ismailia,B,16,12,overnight,low,679,synthetic_historical_offer,2026-04-28
+PH0027,CG0121,Nasr City,Cairo,A,7,24,night,medium,1842,synthetic_historical_offer,2026-05-14
+PH0028,CG0227,Haram,Giza,B,0,8,overnight,medium,458,synthetic_historical_offer,2026-07-13
+PH0029,CG0001,New Cairo,Cairo,A,13,10,night,medium,819,synthetic_historical_offer,2026-02-01
+PH0030,CG0031,Alexandria East,Alexandria,B,12,10,overnight,high,986,synthetic_historical_offer,2026-04-15
+PH0031,CG0294,Faiyum,Faiyum,C,9,12,night,low,574,synthetic_historical_offer,2026-09-06
+PH0032,CG0206,Heliopolis,Cairo,A,18,6,night,high,735,synthetic_historical_offer,2026-08-14
+PH0033,CG0258,Suez,Suez,B,4,4,night,high,293,synthetic_historical_offer,2026-05-31
+PH0034,CG0184,Zagazig,Sharqia,B,22,24,night,low,1527,synthetic_historical_offer,2026-06-21
+PH0035,CG0024,Faiyum,Faiyum,C,22,4,overnight,low,369,synthetic_historical_offer,2026-11-10
+PH0036,CG0022,6th of October,Giza,B,2,10,day,low,375,synthetic_historical_offer,2026-05-05
+PH0037,CG0017,Ain Shams,Cairo,B,4,8,night,medium,464,synthetic_historical_offer,2026-07-31
+PH0038,CG0232,Zagazig,Sharqia,B,1,6,night,medium,434,synthetic_historical_offer,2026-05-10
+PH0039,CG0194,Alexandria East,Alexandria,B,8,24,night,medium,1624,synthetic_historical_offer,2026-02-27
+PH0040,CG0185,Tanta,Gharbia,B,19,12,overnight,high,1215,synthetic_historical_offer,2026-06-07
+PH0041,CG0295,Minya,Minya,C,16,10,overnight,low,600,synthetic_historical_offer,2026-03-18
+PH0042,CG0015,6th of October,Giza,B,15,8,overnight,medium,586,synthetic_historical_offer,2026-04-27
+PH0043,CG0045,Mansoura,Dakahlia,B,7,4,night,high,438,synthetic_historical_offer,2026-11-08
+PH0044,CG0130,Faiyum,Faiyum,C,25,10,overnight,medium,880,synthetic_historical_offer,2026-11-10
+PH0045,CG0121,Haram,Giza,B,17,6,night,high,583,synthetic_historical_offer,2026-02-20
+PH0046,CG0150,Heliopolis,Cairo,A,20,6,overnight,high,791,synthetic_historical_offer,2026-03-09
+PH0047,CG0194,New Cairo,Cairo,A,10,24,overnight,low,1789,synthetic_historical_offer,2026-08-20
+PH0048,CG0079,Suez,Suez,B,8,4,night,high,400,synthetic_historical_offer,2026-03-04
+PH0049,CG0239,Nasr City,Cairo,A,16,24,day,medium,1821,synthetic_historical_offer,2026-09-17
+PH0050,CG0058,Zamalek,Cairo,A,15,8,night,medium,668,synthetic_historical_offer,2026-06-29
+PH0051,CG0094,Sheikh Zayed,Giza,A,23,4,day,medium,345,synthetic_historical_offer,2026-08-29
+PH0052,CG0001,Tanta,Gharbia,B,4,6,night,high,499,synthetic_historical_offer,2026-01-01
+PH0053,CG0268,New Cairo,Cairo,A,5,6,overnight,low,434,synthetic_historical_offer,2026-05-28
+PH0054,CG0089,Shubra,Cairo,B,7,6,day,high,434,synthetic_historical_offer,2026-06-17
+PH0055,CG0121,Heliopolis,Cairo,A,20,12,night,medium,1116,synthetic_historical_offer,2026-08-21
+PH0056,CG0119,Maadi,Cairo,A,0,4,overnight,low,250,synthetic_historical_offer,2026-10-24
+PH0057,CG0276,Zamalek,Cairo,A,23,24,day,low,1698,synthetic_historical_offer,2026-12-11
+PH0058,CG0240,Mansoura,Dakahlia,B,21,4,night,low,298,synthetic_historical_offer,2026-11-05
+PH0059,CG0256,Zagazig,Sharqia,B,9,4,day,low,250,synthetic_historical_offer,2026-12-05
+PH0060,CG0251,Maadi,Cairo,A,10,6,day,medium,480,synthetic_historical_offer,2026-07-26
+PH0061,CG0289,Mohandessin,Giza,A,21,24,overnight,high,2892,synthetic_historical_offer,2026-09-11
+PH0062,CG0186,Helwan,Cairo,B,18,6,overnight,low,358,synthetic_historical_offer,2026-11-15
+PH0063,CG0094,Haram,Giza,B,23,12,overnight,low,778,synthetic_historical_offer,2026-02-19
+PH0064,CG0114,Ain Shams,Cairo,B,21,10,overnight,low,667,synthetic_historical_offer,2026-05-08
+PH0065,CG0187,Faisal,Giza,B,8,8,day,low,339,synthetic_historical_offer,2026-11-03
+PH0066,CG0232,Shubra,Cairo,B,3,10,day,medium,553,synthetic_historical_offer,2026-03-25
+PH0067,CG0116,Suez,Suez,B,9,4,day,high,371,synthetic_historical_offer,2026-05-21
+PH0068,CG0191,Maadi,Cairo,A,10,4,night,medium,352,synthetic_historical_offer,2026-02-08
+PH0069,CG0035,Mansoura,Dakahlia,B,24,24,overnight,low,1706,synthetic_historical_offer,2026-03-04
+PH0070,CG0238,Helwan,Cairo,B,6,4,night,high,341,synthetic_historical_offer,2026-06-15
+PH0071,CG0061,Mansoura,Dakahlia,B,23,6,night,low,347,synthetic_historical_offer,2026-03-18
+PH0072,CG0212,10th of Ramadan,Sharqia,B,19,4,overnight,low,259,synthetic_historical_offer,2026-10-07
+PH0073,CG0024,Zagazig,Sharqia,B,9,10,day,high,744,synthetic_historical_offer,2026-03-18
+PH0074,CG0093,Tanta,Gharbia,B,21,12,day,low,670,synthetic_historical_offer,2026-02-18
+PH0075,CG0180,Ain Shams,Cairo,B,2,8,night,high,673,synthetic_historical_offer,2026-09-08
+PH0076,CG0035,6th of October,Giza,B,12,12,night,high,1028,synthetic_historical_offer,2026-08-27
+PH0077,CG0166,Alexandria West,Alexandria,B,11,4,overnight,high,441,synthetic_historical_offer,2026-03-01
+PH0078,CG0225,Faisal,Giza,B,24,8,night,high,774,synthetic_historical_offer,2026-01-30
+PH0079,CG0152,Ain Shams,Cairo,B,7,6,night,low,276,synthetic_historical_offer,2026-03-06
+PH0080,CG0124,Heliopolis,Cairo,A,17,6,overnight,low,562,synthetic_historical_offer,2026-06-07
+PH0081,CG0039,10th of Ramadan,Sharqia,B,6,24,overnight,high,2153,synthetic_historical_offer,2026-09-18
+PH0082,CG0266,Zamalek,Cairo,A,24,24,overnight,high,2958,synthetic_historical_offer,2026-03-02
+PH0083,CG0206,Maadi,Cairo,A,11,12,overnight,high,1277,synthetic_historical_offer,2026-12-04
+PH0084,CG0292,Alexandria West,Alexandria,B,11,24,day,high,1828,synthetic_historical_offer,2026-01-07
+PH0085,CG0289,Mansoura,Dakahlia,B,19,12,day,low,594,synthetic_historical_offer,2026-10-03
+PH0086,CG0287,Mansoura,Dakahlia,B,12,4,overnight,high,417,synthetic_historical_offer,2026-10-22
+PH0087,CG0007,Helwan,Cairo,B,17,4,night,low,250,synthetic_historical_offer,2026-05-22
+PH0088,CG0083,Mansoura,Dakahlia,B,8,4,day,medium,250,synthetic_historical_offer,2026-12-11
+PH0089,CG0085,Maadi,Cairo,A,17,6,night,medium,503,synthetic_historical_offer,2026-04-30
+PH0090,CG0057,Nasr City,Cairo,A,4,6,night,medium,447,synthetic_historical_offer,2026-08-30
+PH0091,CG0079,Mohandessin,Giza,A,9,12,overnight,high,1196,synthetic_historical_offer,2026-06-30
+PH0092,CG0227,Tanta,Gharbia,B,7,12,overnight,high,1127,synthetic_historical_offer,2026-07-09
+PH0093,CG0131,Ain Shams,Cairo,B,19,4,overnight,low,250,synthetic_historical_offer,2026-05-13
+PH0094,CG0093,Haram,Giza,B,3,8,night,high,695,synthetic_historical_offer,2026-07-24
+PH0095,CG0086,Helwan,Cairo,B,15,6,day,high,552,synthetic_historical_offer,2026-09-20
+PH0096,CG0293,6th of October,Giza,B,5,4,night,low,250,synthetic_historical_offer,2026-03-04
+PH0097,CG0035,New Cairo,Cairo,A,14,24,night,high,2350,synthetic_historical_offer,2026-09-05
+PH0098,CG0058,Zamalek,Cairo,A,1,24,day,medium,1590,synthetic_historical_offer,2026-02-21
+PH0099,CG0096,10th of Ramadan,Sharqia,B,18,12,day,medium,708,synthetic_historical_offer,2026-01-03
+PH0100,CG0237,Mansoura,Dakahlia,B,12,8,night,high,705,synthetic_historical_offer,2026-04-14
+PH0101,CG0242,Faiyum,Faiyum,C,21,8,night,high,754,synthetic_historical_offer,2026-03-12
+PH0102,CG0187,Suez,Suez,B,20,8,night,medium,635,synthetic_historical_offer,2026-10-26
+PH0103,CG0182,Helwan,Cairo,B,2,8,overnight,medium,567,synthetic_historical_offer,2026-10-28
+PH0104,CG0219,Tanta,Gharbia,B,24,10,day,high,871,synthetic_historical_offer,2026-07-21
+PH0105,CG0144,Heliopolis,Cairo,A,19,24,overnight,high,2753,synthetic_historical_offer,2026-08-16
+PH0106,CG0031,Beni Suef,Beni Suef,C,23,6,night,high,622,synthetic_historical_offer,2026-06-19
+PH0107,CG0283,Alexandria East,Alexandria,B,8,12,day,high,905,synthetic_historical_offer,2026-09-17
+PH0108,CG0239,Zagazig,Sharqia,B,1,8,night,high,551,synthetic_historical_offer,2026-05-05
+PH0109,CG0150,Ismailia,Ismailia,B,20,8,night,high,692,synthetic_historical_offer,2026-12-01
+PH0110,CG0258,Minya,Minya,C,2,12,night,medium,633,synthetic_historical_offer,2026-06-10
+PH0111,CG0067,Tanta,Gharbia,B,24,10,overnight,low,654,synthetic_historical_offer,2026-10-12
+PH0112,CG0296,Nasr City,Cairo,A,0,12,day,high,983,synthetic_historical_offer,2026-03-29
+PH0113,CG0283,Suez,Suez,B,24,24,overnight,high,2533,synthetic_historical_offer,2026-09-18
+PH0114,CG0056,Ismailia,Ismailia,B,22,8,day,medium,597,synthetic_historical_offer,2026-12-07
+PH0115,CG0041,Tanta,Gharbia,B,12,4,overnight,low,250,synthetic_historical_offer,2026-05-27
+PH0116,CG0077,Shubra,Cairo,B,20,6,overnight,low,448,synthetic_historical_offer,2026-02-22
+PH0117,CG0025,Heliopolis,Cairo,A,8,8,day,high,644,synthetic_historical_offer,2026-04-15
+PH0118,CG0138,Suez,Suez,B,13,4,day,low,250,synthetic_historical_offer,2026-03-21
+PH0119,CG0139,Minya,Minya,C,23,6,overnight,high,621,synthetic_historical_offer,2026-10-28
+PH0120,CG0210,Zamalek,Cairo,A,18,4,day,high,354,synthetic_historical_offer,2026-11-20
+PH0121,CG0265,Sheikh Zayed,Giza,A,23,6,day,low,349,synthetic_historical_offer,2026-12-14
+PH0122,CG0190,Shubra,Cairo,B,25,8,day,high,649,synthetic_historical_offer,2026-08-09
+PH0123,CG0094,Faiyum,Faiyum,C,2,24,night,medium,1488,synthetic_historical_offer,2026-02-13
+PH0124,CG0044,Minya,Minya,C,16,8,day,medium,492,synthetic_historical_offer,2026-02-05
+PH0125,CG0233,Ain Shams,Cairo,B,6,6,night,high,535,synthetic_historical_offer,2026-10-20
+PH0126,CG0009,Zagazig,Sharqia,B,12,12,night,medium,790,synthetic_historical_offer,2026-11-24
+PH0127,CG0269,Helwan,Cairo,B,14,4,night,high,379,synthetic_historical_offer,2026-11-28
+PH0128,CG0246,Alexandria West,Alexandria,B,1,24,overnight,low,1096,synthetic_historical_offer,2026-09-18
+PH0129,CG0194,Shubra,Cairo,B,0,12,night,medium,704,synthetic_historical_offer,2026-01-22
+PH0130,CG0255,Mansoura,Dakahlia,B,4,12,night,high,953,synthetic_historical_offer,2026-05-24
+PH0131,CG0084,Mohandessin,Giza,A,2,24,night,medium,1873,synthetic_historical_offer,2026-07-31
+PH0132,CG0257,Zagazig,Sharqia,B,6,12,day,medium,634,synthetic_historical_offer,2026-01-18
+PH0133,CG0252,10th of Ramadan,Sharqia,B,1,24,day,high,1713,synthetic_historical_offer,2026-03-26
+PH0134,CG0269,Mohandessin,Giza,A,13,6,day,low,393,synthetic_historical_offer,2026-10-27
+PH0135,CG0243,6th of October,Giza,B,9,4,night,medium,335,synthetic_historical_offer,2026-08-16
+PH0136,CG0112,Beni Suef,Beni Suef,C,4,4,day,high,364,synthetic_historical_offer,2026-10-11
+PH0137,CG0116,6th of October,Giza,B,20,6,day,high,505,synthetic_historical_offer,2026-11-17
+PH0138,CG0011,Maadi,Cairo,A,7,10,night,high,944,synthetic_historical_offer,2026-10-28
+PH0139,CG0058,Ismailia,Ismailia,B,5,4,overnight,low,250,synthetic_historical_offer,2026-06-15
+PH0140,CG0116,Nasr City,Cairo,A,23,4,overnight,low,311,synthetic_historical_offer,2026-11-06
+PH0141,CG0287,6th of October,Giza,B,7,6,night,medium,373,synthetic_historical_offer,2026-10-24
+PH0142,CG0024,Alexandria East,Alexandria,B,12,8,overnight,medium,722,synthetic_historical_offer,2026-03-12
+PH0143,CG0057,Zagazig,Sharqia,B,17,4,overnight,medium,250,synthetic_historical_offer,2026-01-06
+PH0144,CG0073,Zagazig,Sharqia,B,24,12,night,low,764,synthetic_historical_offer,2026-06-09
+PH0145,CG0229,Beni Suef,Beni Suef,C,15,4,overnight,medium,279,synthetic_historical_offer,2026-09-14
+PH0146,CG0272,Tanta,Gharbia,B,21,24,overnight,medium,2034,synthetic_historical_offer,2026-12-02
+PH0147,CG0078,Ismailia,Ismailia,B,12,12,day,medium,759,synthetic_historical_offer,2026-01-02
+PH0148,CG0019,Dokki,Giza,A,16,6,day,medium,448,synthetic_historical_offer,2026-02-06
+PH0149,CG0059,Ismailia,Ismailia,B,5,8,night,low,432,synthetic_historical_offer,2026-08-10
+PH0150,CG0260,Heliopolis,Cairo,A,10,24,overnight,high,2674,synthetic_historical_offer,2026-09-23
+PH0151,CG0120,Zagazig,Sharqia,B,0,8,night,high,647,synthetic_historical_offer,2026-01-23
+PH0152,CG0186,Zamalek,Cairo,A,24,8,overnight,low,657,synthetic_historical_offer,2026-05-17
+PH0153,CG0073,Faiyum,Faiyum,C,12,6,overnight,medium,527,synthetic_historical_offer,2026-12-15
+PH0154,CG0054,Ismailia,Ismailia,B,12,10,overnight,low,600,synthetic_historical_offer,2026-08-13
+PH0155,CG0047,Tanta,Gharbia,B,5,12,overnight,low,708,synthetic_historical_offer,2026-09-19
+PH0156,CG0109,Haram,Giza,B,11,10,overnight,low,552,synthetic_historical_offer,2026-10-28
+PH0157,CG0136,Zamalek,Cairo,A,22,24,night,high,2545,synthetic_historical_offer,2026-01-10
+PH0158,CG0271,Maadi,Cairo,A,10,24,night,high,2368,synthetic_historical_offer,2026-10-04
+PH0159,CG0123,Nasr City,Cairo,A,5,6,night,medium,405,synthetic_historical_offer,2026-08-20
+PH0160,CG0151,Nasr City,Cairo,A,0,8,overnight,high,802,synthetic_historical_offer,2026-06-02
+PH0161,CG0165,Zagazig,Sharqia,B,2,24,overnight,medium,1614,synthetic_historical_offer,2026-01-10
+PH0162,CG0076,Faisal,Giza,B,4,12,overnight,medium,820,synthetic_historical_offer,2026-08-14
+PH0163,CG0075,Alexandria East,Alexandria,B,16,4,day,low,250,synthetic_historical_offer,2026-07-20
+PH0164,CG0233,Tanta,Gharbia,B,9,10,night,medium,643,synthetic_historical_offer,2026-03-31
+PH0165,CG0223,Faisal,Giza,B,10,12,overnight,high,1164,synthetic_historical_offer,2026-11-20
+PH0166,CG0285,Nasr City,Cairo,A,8,6,day,low,346,synthetic_historical_offer,2026-04-07
+PH0167,CG0028,Nasr City,Cairo,A,18,6,night,medium,574,synthetic_historical_offer,2026-08-04
+PH0168,CG0140,Sheikh Zayed,Giza,A,25,10,night,medium,890,synthetic_historical_offer,2026-01-22
+PH0169,CG0021,Sheikh Zayed,Giza,A,19,4,night,high,450,synthetic_historical_offer,2026-10-20
+PH0170,CG0076,Ain Shams,Cairo,B,1,4,overnight,high,282,synthetic_historical_offer,2026-07-31
+PH0171,CG0017,Ismailia,Ismailia,B,19,10,night,low,558,synthetic_historical_offer,2026-05-10
+PH0172,CG0123,Haram,Giza,B,17,6,day,high,441,synthetic_historical_offer,2026-11-29
+PH0173,CG0184,Mansoura,Dakahlia,B,1,10,overnight,low,497,synthetic_historical_offer,2026-06-19
+PH0174,CG0244,Nasr City,Cairo,A,24,8,overnight,medium,846,synthetic_historical_offer,2026-02-06
+PH0175,CG0121,Mansoura,Dakahlia,B,16,4,overnight,high,294,synthetic_historical_offer,2026-03-27
+PH0176,CG0099,New Cairo,Cairo,A,16,10,overnight,medium,880,synthetic_historical_offer,2026-11-21
+PH0177,CG0021,Tanta,Gharbia,B,18,6,day,medium,335,synthetic_historical_offer,2026-03-23
+PH0178,CG0239,Faisal,Giza,B,15,24,day,high,1891,synthetic_historical_offer,2026-08-17
+PH0179,CG0183,Tanta,Gharbia,B,10,4,night,medium,317,synthetic_historical_offer,2026-01-09
+PH0180,CG0115,Tanta,Gharbia,B,3,12,night,high,876,synthetic_historical_offer,2026-06-24
+PH0181,CG0264,Ismailia,Ismailia,B,15,6,night,medium,407,synthetic_historical_offer,2026-06-25
+PH0182,CG0254,Ismailia,Ismailia,B,3,6,overnight,low,277,synthetic_historical_offer,2026-03-23
+PH0183,CG0095,Maadi,Cairo,A,8,6,overnight,high,707,synthetic_historical_offer,2026-08-18
+PH0184,CG0080,Mohandessin,Giza,A,13,12,night,medium,1048,synthetic_historical_offer,2026-03-10
+PH0185,CG0223,Nasr City,Cairo,A,11,10,overnight,low,815,synthetic_historical_offer,2026-07-28
+PH0186,CG0216,10th of Ramadan,Sharqia,B,5,10,night,medium,644,synthetic_historical_offer,2026-01-09
+PH0187,CG0051,Dokki,Giza,A,23,24,night,low,1742,synthetic_historical_offer,2026-02-26
+PH0188,CG0167,Mohandessin,Giza,A,11,6,overnight,medium,541,synthetic_historical_offer,2026-06-18
+PH0189,CG0137,Ain Shams,Cairo,B,0,6,day,medium,385,synthetic_historical_offer,2026-06-12
+PH0190,CG0222,Shubra,Cairo,B,11,6,overnight,medium,329,synthetic_historical_offer,2026-07-24
+PH0191,CG0233,Haram,Giza,B,11,4,day,medium,250,synthetic_historical_offer,2026-01-03
+PH0192,CG0184,Ain Shams,Cairo,B,21,10,night,low,649,synthetic_historical_offer,2026-10-27
+PH0193,CG0128,Zamalek,Cairo,A,15,4,night,medium,328,synthetic_historical_offer,2026-02-05
+PH0194,CG0064,Zagazig,Sharqia,B,8,12,overnight,low,641,synthetic_historical_offer,2026-06-04
+PH0195,CG0244,Faiyum,Faiyum,C,2,12,night,high,1008,synthetic_historical_offer,2026-06-12
+PH0196,CG0250,Sheikh Zayed,Giza,A,21,10,day,high,952,synthetic_historical_offer,2026-10-05
+PH0197,CG0076,Nasr City,Cairo,A,3,10,day,medium,703,synthetic_historical_offer,2026-08-16
+PH0198,CG0220,Tanta,Gharbia,B,22,6,overnight,low,463,synthetic_historical_offer,2026-10-13
+PH0199,CG0012,Sheikh Zayed,Giza,A,14,24,night,medium,1982,synthetic_historical_offer,2026-08-25
+PH0200,CG0258,Faisal,Giza,B,10,10,day,high,873,synthetic_historical_offer,2026-10-18
+PH0201,CG0086,Zagazig,Sharqia,B,13,4,day,medium,250,synthetic_historical_offer,2026-04-09
+PH0202,CG0044,Mohandessin,Giza,A,9,8,overnight,high,817,synthetic_historical_offer,2026-02-11
+PH0203,CG0171,Mansoura,Dakahlia,B,23,4,night,high,396,synthetic_historical_offer,2026-03-23
+PH0204,CG0274,Dokki,Giza,A,9,24,day,high,2091,synthetic_historical_offer,2026-04-11
+PH0205,CG0239,Ismailia,Ismailia,B,13,24,day,medium,1423,synthetic_historical_offer,2026-03-25
+PH0206,CG0199,Zamalek,Cairo,A,24,8,night,high,822,synthetic_historical_offer,2026-10-15
+PH0207,CG0142,Mansoura,Dakahlia,B,10,6,day,low,278,synthetic_historical_offer,2026-06-11
+PH0208,CG0219,Suez,Suez,B,3,6,overnight,low,305,synthetic_historical_offer,2026-12-05
+PH0209,CG0137,Zamalek,Cairo,A,10,12,night,medium,852,synthetic_historical_offer,2026-02-25
+PH0210,CG0092,Alexandria West,Alexandria,B,4,10,night,medium,634,synthetic_historical_offer,2026-09-20
+PH0211,CG0087,Suez,Suez,B,24,6,overnight,medium,537,synthetic_historical_offer,2026-03-27
+PH0212,CG0056,Zamalek,Cairo,A,10,10,day,medium,849,synthetic_historical_offer,2026-09-23
+PH0213,CG0073,Faisal,Giza,B,17,10,overnight,high,1011,synthetic_historical_offer,2026-06-29
+PH0214,CG0132,Faisal,Giza,B,7,4,night,low,250,synthetic_historical_offer,2026-11-13
+PH0215,CG0046,Tanta,Gharbia,B,4,6,overnight,low,290,synthetic_historical_offer,2026-08-06
+PH0216,CG0102,Maadi,Cairo,A,18,12,night,low,741,synthetic_historical_offer,2026-07-11
+PH0217,CG0062,Minya,Minya,C,24,6,day,medium,542,synthetic_historical_offer,2026-07-12
+PH0218,CG0023,Heliopolis,Cairo,A,2,10,overnight,medium,880,synthetic_historical_offer,2026-05-01
+PH0219,CG0261,Ain Shams,Cairo,B,25,24,night,high,2158,synthetic_historical_offer,2026-08-13
+PH0220,CG0045,Mansoura,Dakahlia,B,19,4,day,high,289,synthetic_historical_offer,2026-03-01
+PH0221,CG0242,Helwan,Cairo,B,18,8,day,medium,499,synthetic_historical_offer,2026-12-03
+PH0222,CG0100,Tanta,Gharbia,B,22,12,overnight,low,809,synthetic_historical_offer,2026-03-10
+PH0223,CG0092,New Cairo,Cairo,A,11,12,night,high,1084,synthetic_historical_offer,2026-06-12
+PH0224,CG0178,Shubra,Cairo,B,9,8,day,high,622,synthetic_historical_offer,2026-11-10
+PH0225,CG0062,Helwan,Cairo,B,10,6,night,high,527,synthetic_historical_offer,2026-09-21
+PH0226,CG0240,Mohandessin,Giza,A,0,4,overnight,medium,352,synthetic_historical_offer,2026-09-30
+PH0227,CG0277,Haram,Giza,B,18,4,day,medium,268,synthetic_historical_offer,2026-05-09
+PH0228,CG0254,Zamalek,Cairo,A,8,8,overnight,medium,716,synthetic_historical_offer,2026-05-06
+PH0229,CG0115,10th of Ramadan,Sharqia,B,24,8,day,low,405,synthetic_historical_offer,2026-02-17
+PH0230,CG0148,Tanta,Gharbia,B,18,10,night,medium,693,synthetic_historical_offer,2026-01-12
+PH0231,CG0065,New Cairo,Cairo,A,13,24,night,high,2393,synthetic_historical_offer,2026-07-08
+PH0232,CG0004,Tanta,Gharbia,B,17,8,overnight,low,420,synthetic_historical_offer,2026-02-17
+PH0233,CG0071,Shubra,Cairo,B,0,6,day,medium,336,synthetic_historical_offer,2026-06-29
+PH0234,CG0164,Ain Shams,Cairo,B,9,4,night,medium,250,synthetic_historical_offer,2026-12-12
+PH0235,CG0233,Zamalek,Cairo,A,9,24,day,high,2004,synthetic_historical_offer,2026-01-07
+PH0236,CG0128,Faisal,Giza,B,16,10,overnight,low,581,synthetic_historical_offer,2026-03-06
+PH0237,CG0256,Alexandria East,Alexandria,B,25,10,night,low,535,synthetic_historical_offer,2026-12-10
+PH0238,CG0156,Minya,Minya,C,3,4,overnight,low,250,synthetic_historical_offer,2026-02-10
+PH0239,CG0238,10th of Ramadan,Sharqia,B,17,24,night,medium,1889,synthetic_historical_offer,2026-11-25
+PH0240,CG0045,Maadi,Cairo,A,24,8,day,high,793,synthetic_historical_offer,2026-11-11
+PH0241,CG0130,Tanta,Gharbia,B,9,10,night,high,862,synthetic_historical_offer,2026-05-25
+PH0242,CG0256,Shubra,Cairo,B,3,6,day,low,356,synthetic_historical_offer,2026-02-23
+PH0243,CG0215,Minya,Minya,C,3,6,night,high,462,synthetic_historical_offer,2026-06-06
+PH0244,CG0203,Helwan,Cairo,B,24,12,overnight,high,1281,synthetic_historical_offer,2026-08-30
+PH0245,CG0064,Zagazig,Sharqia,B,11,8,overnight,low,440,synthetic_historical_offer,2026-02-02
+PH0246,CG0186,6th of October,Giza,B,17,4,overnight,medium,322,synthetic_historical_offer,2026-02-23
+PH0247,CG0087,Mohandessin,Giza,A,10,4,day,medium,266,synthetic_historical_offer,2026-10-09
+PH0248,CG0049,Helwan,Cairo,B,5,10,night,high,846,synthetic_historical_offer,2026-02-16
+PH0249,CG0151,Tanta,Gharbia,B,21,4,overnight,high,354,synthetic_historical_offer,2026-03-15
+PH0250,CG0106,Mansoura,Dakahlia,B,21,4,overnight,high,465,synthetic_historical_offer,2026-11-10
+PH0251,CG0140,Suez,Suez,B,24,10,overnight,high,1110,synthetic_historical_offer,2026-07-28
+PH0252,CG0267,6th of October,Giza,B,2,12,overnight,low,656,synthetic_historical_offer,2026-01-21
+PH0253,CG0108,Heliopolis,Cairo,A,3,8,day,low,373,synthetic_historical_offer,2026-01-05
+PH0254,CG0090,Ain Shams,Cairo,B,4,10,overnight,low,411,synthetic_historical_offer,2026-05-12
+PH0255,CG0007,New Cairo,Cairo,A,19,12,day,medium,920,synthetic_historical_offer,2026-11-29
+PH0256,CG0144,Alexandria West,Alexandria,B,7,12,day,high,810,synthetic_historical_offer,2026-10-09
+PH0257,CG0130,Mansoura,Dakahlia,B,4,8,night,high,638,synthetic_historical_offer,2026-02-11
+PH0258,CG0134,Tanta,Gharbia,B,1,6,night,medium,409,synthetic_historical_offer,2026-10-15
+PH0259,CG0288,Helwan,Cairo,B,23,12,day,low,639,synthetic_historical_offer,2026-11-24
+PH0260,CG0284,Mansoura,Dakahlia,B,17,4,overnight,high,392,synthetic_historical_offer,2026-10-20
+PH0261,CG0186,Faiyum,Faiyum,C,9,4,night,high,345,synthetic_historical_offer,2026-09-04
+PH0262,CG0190,Beni Suef,Beni Suef,C,5,4,day,high,290,synthetic_historical_offer,2026-08-07
+PH0263,CG0215,Faiyum,Faiyum,C,10,10,overnight,high,794,synthetic_historical_offer,2026-05-25
+PH0264,CG0021,Zagazig,Sharqia,B,14,8,day,high,572,synthetic_historical_offer,2026-10-30
+PH0265,CG0171,Zamalek,Cairo,A,11,4,overnight,medium,345,synthetic_historical_offer,2026-08-12
+PH0266,CG0060,Ismailia,Ismailia,B,19,8,overnight,high,819,synthetic_historical_offer,2026-09-22
+PH0267,CG0157,Zamalek,Cairo,A,8,8,night,low,464,synthetic_historical_offer,2026-11-29
+PH0268,CG0134,Zamalek,Cairo,A,7,6,night,medium,530,synthetic_historical_offer,2026-02-05
+PH0269,CG0191,Faiyum,Faiyum,C,24,6,overnight,medium,477,synthetic_historical_offer,2026-05-05
+PH0270,CG0077,Faiyum,Faiyum,C,25,12,day,medium,868,synthetic_historical_offer,2026-05-10
+PH0271,CG0057,Shubra,Cairo,B,12,10,day,high,765,synthetic_historical_offer,2026-05-14
+PH0272,CG0077,Tanta,Gharbia,B,13,24,night,high,2111,synthetic_historical_offer,2026-07-29
+PH0273,CG0059,Tanta,Gharbia,B,1,12,day,low,523,synthetic_historical_offer,2026-04-22
+PH0274,CG0009,Alexandria West,Alexandria,B,9,6,overnight,high,556,synthetic_historical_offer,2026-09-05
+PH0275,CG0281,Sheikh Zayed,Giza,A,18,4,day,low,250,synthetic_historical_offer,2026-02-07
+PH0276,CG0226,Zamalek,Cairo,A,14,24,day,high,2222,synthetic_historical_offer,2026-11-11
+PH0277,CG0269,New Cairo,Cairo,A,2,10,overnight,low,620,synthetic_historical_offer,2026-05-13
+PH0278,CG0200,Helwan,Cairo,B,24,24,overnight,low,1762,synthetic_historical_offer,2026-02-18
+PH0279,CG0106,Tanta,Gharbia,B,19,10,day,low,496,synthetic_historical_offer,2026-01-17
+PH0280,CG0183,Tanta,Gharbia,B,10,8,night,high,615,synthetic_historical_offer,2026-05-06
+PH0281,CG0231,10th of Ramadan,Sharqia,B,2,12,night,medium,778,synthetic_historical_offer,2026-08-31
+PH0282,CG0092,Beni Suef,Beni Suef,C,8,12,overnight,high,1059,synthetic_historical_offer,2026-11-01
+PH0283,CG0172,Tanta,Gharbia,B,11,8,day,medium,577,synthetic_historical_offer,2026-12-11
+PH0284,CG0137,Zamalek,Cairo,A,6,8,day,low,487,synthetic_historical_offer,2026-10-30
+PH0285,CG0288,Heliopolis,Cairo,A,2,24,overnight,high,2399,synthetic_historical_offer,2026-10-21
+PH0286,CG0116,Heliopolis,Cairo,A,24,24,overnight,high,2863,synthetic_historical_offer,2026-03-20
+PH0287,CG0072,Suez,Suez,B,2,12,day,low,482,synthetic_historical_offer,2026-04-08
+PH0288,CG0276,Helwan,Cairo,B,18,4,night,medium,270,synthetic_historical_offer,2026-08-13
+PH0289,CG0256,Mohandessin,Giza,A,16,8,night,medium,780,synthetic_historical_offer,2026-02-23
+PH0290,CG0064,Zamalek,Cairo,A,4,8,day,high,672,synthetic_historical_offer,2026-10-12
+PH0291,CG0045,Mansoura,Dakahlia,B,20,10,day,medium,745,synthetic_historical_offer,2026-05-10
+PH0292,CG0148,Maadi,Cairo,A,7,10,overnight,high,1111,synthetic_historical_offer,2026-02-24
+PH0293,CG0282,Shubra,Cairo,B,15,6,day,high,367,synthetic_historical_offer,2026-09-20
+PH0294,CG0233,Maadi,Cairo,A,1,12,night,high,1067,synthetic_historical_offer,2026-06-26
+PH0295,CG0287,Ismailia,Ismailia,B,24,6,overnight,high,686,synthetic_historical_offer,2026-09-18
+PH0296,CG0269,Suez,Suez,B,19,10,overnight,low,719,synthetic_historical_offer,2026-03-12
+PH0297,CG0215,Mansoura,Dakahlia,B,13,8,overnight,medium,575,synthetic_historical_offer,2026-07-15
+PH0298,CG0250,Faisal,Giza,B,1,12,night,medium,710,synthetic_historical_offer,2026-05-09
+PH0299,CG0094,Faisal,Giza,B,4,10,night,low,478,synthetic_historical_offer,2026-06-03
+PH0300,CG0084,Haram,Giza,B,2,10,overnight,low,508,synthetic_historical_offer,2026-02-18
+PH0301,CG0229,Ismailia,Ismailia,B,4,8,day,low,373,synthetic_historical_offer,2026-12-15
+PH0302,CG0055,Alexandria East,Alexandria,B,19,24,night,high,2171,synthetic_historical_offer,2026-02-23
+PH0303,CG0174,Minya,Minya,C,8,24,night,medium,1594,synthetic_historical_offer,2026-02-06
+PH0304,CG0169,Faiyum,Faiyum,C,25,6,night,low,374,synthetic_historical_offer,2026-01-29
+PH0305,CG0036,Minya,Minya,C,25,6,night,high,652,synthetic_historical_offer,2026-10-15
+PH0306,CG0042,Alexandria East,Alexandria,B,25,6,night,medium,577,synthetic_historical_offer,2026-05-15
+PH0307,CG0096,Helwan,Cairo,B,19,4,day,low,250,synthetic_historical_offer,2026-08-28
+PH0308,CG0146,Dokki,Giza,A,1,6,day,medium,375,synthetic_historical_offer,2026-06-01
+PH0309,CG0127,Helwan,Cairo,B,6,8,night,high,601,synthetic_historical_offer,2026-02-08
+PH0310,CG0245,Maadi,Cairo,A,20,24,night,high,2537,synthetic_historical_offer,2026-10-30
+PH0311,CG0068,Alexandria East,Alexandria,B,19,4,night,medium,321,synthetic_historical_offer,2026-08-30
+PH0312,CG0261,Nasr City,Cairo,A,10,6,overnight,medium,593,synthetic_historical_offer,2026-10-12
+PH0313,CG0251,Maadi,Cairo,A,6,4,night,high,340,synthetic_historical_offer,2026-02-02
+PH0314,CG0021,Tanta,Gharbia,B,13,4,night,low,250,synthetic_historical_offer,2026-02-24
+PH0315,CG0105,Alexandria East,Alexandria,B,8,4,day,high,286,synthetic_historical_offer,2026-06-28
+PH0316,CG0203,Nasr City,Cairo,A,11,24,night,high,2345,synthetic_historical_offer,2026-11-19
+PH0317,CG0027,Sheikh Zayed,Giza,A,17,8,overnight,high,922,synthetic_historical_offer,2026-07-22
+PH0318,CG0231,Shubra,Cairo,B,1,10,day,high,627,synthetic_historical_offer,2026-03-02
+PH0319,CG0079,Nasr City,Cairo,A,11,10,overnight,low,727,synthetic_historical_offer,2026-07-11
+PH0320,CG0299,Alexandria East,Alexandria,B,23,6,night,medium,434,synthetic_historical_offer,2026-04-30
+PH0321,CG0039,Tanta,Gharbia,B,11,24,day,medium,1474,synthetic_historical_offer,2026-10-14
+PH0322,CG0296,Shubra,Cairo,B,24,24,day,low,1398,synthetic_historical_offer,2026-08-20
+PH0323,CG0166,Dokki,Giza,A,1,24,overnight,medium,1983,synthetic_historical_offer,2026-05-13
+PH0324,CG0120,Heliopolis,Cairo,A,23,6,night,medium,621,synthetic_historical_offer,2026-08-15
+PH0325,CG0257,10th of Ramadan,Sharqia,B,19,4,night,medium,316,synthetic_historical_offer,2026-08-08
+PH0326,CG0018,Suez,Suez,B,25,10,day,high,954,synthetic_historical_offer,2026-11-06
+PH0327,CG0080,Zagazig,Sharqia,B,22,12,overnight,medium,1038,synthetic_historical_offer,2026-03-10
+PH0328,CG0126,Shubra,Cairo,B,20,8,day,low,394,synthetic_historical_offer,2026-03-08
+PH0329,CG0133,Mohandessin,Giza,A,16,6,overnight,high,614,synthetic_historical_offer,2026-04-21
+PH0330,CG0100,Tanta,Gharbia,B,1,8,night,low,362,synthetic_historical_offer,2026-05-11
+PH0331,CG0127,Faiyum,Faiyum,C,14,6,overnight,low,348,synthetic_historical_offer,2026-03-28
+PH0332,CG0027,Ain Shams,Cairo,B,20,12,night,high,1125,synthetic_historical_offer,2026-06-05
+PH0333,CG0273,Ain Shams,Cairo,B,20,24,overnight,high,2475,synthetic_historical_offer,2026-06-20
+PH0334,CG0020,10th of Ramadan,Sharqia,B,19,12,overnight,medium,957,synthetic_historical_offer,2026-07-18
+PH0335,CG0108,Maadi,Cairo,A,17,6,day,medium,493,synthetic_historical_offer,2026-12-03
+PH0336,CG0004,Faiyum,Faiyum,C,10,24,day,low,1125,synthetic_historical_offer,2026-08-26
+PH0337,CG0049,Dokki,Giza,A,20,10,overnight,low,714,synthetic_historical_offer,2026-10-17
+PH0338,CG0291,Mansoura,Dakahlia,B,0,24,overnight,low,1142,synthetic_historical_offer,2026-08-11
+PH0339,CG0110,Beni Suef,Beni Suef,C,21,24,night,high,2301,synthetic_historical_offer,2026-07-01
+PH0340,CG0275,New Cairo,Cairo,A,20,4,overnight,high,482,synthetic_historical_offer,2026-11-12
+PH0341,CG0021,Heliopolis,Cairo,A,15,24,night,low,1706,synthetic_historical_offer,2026-03-05
+PH0342,CG0022,10th of Ramadan,Sharqia,B,13,12,day,medium,780,synthetic_historical_offer,2026-05-28
+PH0343,CG0089,Helwan,Cairo,B,25,8,day,medium,647,synthetic_historical_offer,2026-12-02
+PH0344,CG0134,Tanta,Gharbia,B,10,10,overnight,medium,762,synthetic_historical_offer,2026-07-03
+PH0345,CG0121,Minya,Minya,C,21,10,overnight,high,1047,synthetic_historical_offer,2026-03-30
+PH0346,CG0185,Helwan,Cairo,B,2,8,day,medium,473,synthetic_historical_offer,2026-01-21
+PH0347,CG0255,Heliopolis,Cairo,A,19,4,night,high,464,synthetic_historical_offer,2026-09-01
+PH0348,CG0166,6th of October,Giza,B,16,6,day,low,284,synthetic_historical_offer,2026-04-24
+PH0349,CG0071,Suez,Suez,B,22,4,night,high,377,synthetic_historical_offer,2026-03-11
+PH0350,CG0022,Nasr City,Cairo,A,24,10,day,low,781,synthetic_historical_offer,2026-11-19
+PH0351,CG0246,Maadi,Cairo,A,14,24,day,high,2122,synthetic_historical_offer,2026-04-23
+PH0352,CG0143,Minya,Minya,C,9,10,day,low,424,synthetic_historical_offer,2026-04-11
+PH0353,CG0195,Helwan,Cairo,B,13,10,day,high,684,synthetic_historical_offer,2026-06-05
+PH0354,CG0174,Maadi,Cairo,A,8,4,day,medium,250,synthetic_historical_offer,2026-02-21
+PH0355,CG0207,Dokki,Giza,A,14,10,night,low,747,synthetic_historical_offer,2026-04-12
+PH0356,CG0099,Maadi,Cairo,A,23,8,overnight,low,634,synthetic_historical_offer,2026-10-17
+PH0357,CG0121,Minya,Minya,C,25,24,night,low,1520,synthetic_historical_offer,2026-03-08
+PH0358,CG0187,Dokki,Giza,A,17,6,day,medium,421,synthetic_historical_offer,2026-06-24
+PH0359,CG0127,Haram,Giza,B,16,4,overnight,medium,264,synthetic_historical_offer,2026-07-10
+PH0360,CG0115,Zagazig,Sharqia,B,22,12,night,medium,965,synthetic_historical_offer,2026-05-15
+PH0361,CG0012,Helwan,Cairo,B,15,8,overnight,low,467,synthetic_historical_offer,2026-09-19
+PH0362,CG0154,Zamalek,Cairo,A,2,24,day,low,1312,synthetic_historical_offer,2026-02-26
+PH0363,CG0255,Alexandria West,Alexandria,B,12,4,day,medium,250,synthetic_historical_offer,2026-10-27
+PH0364,CG0017,New Cairo,Cairo,A,25,10,day,medium,746,synthetic_historical_offer,2026-11-04
+PH0365,CG0105,Sheikh Zayed,Giza,A,0,6,overnight,medium,516,synthetic_historical_offer,2026-11-20
+PH0366,CG0009,Mohandessin,Giza,A,4,24,day,low,1366,synthetic_historical_offer,2026-09-04
+PH0367,CG0290,Faisal,Giza,B,25,4,overnight,medium,362,synthetic_historical_offer,2026-01-03
+PH0368,CG0201,Zamalek,Cairo,A,8,12,day,medium,879,synthetic_historical_offer,2026-10-12
+PH0369,CG0057,Helwan,Cairo,B,12,8,day,medium,540,synthetic_historical_offer,2026-02-09
+PH0370,CG0282,Minya,Minya,C,4,4,overnight,low,270,synthetic_historical_offer,2026-10-22
+PH0371,CG0081,Minya,Minya,C,9,12,overnight,high,1101,synthetic_historical_offer,2026-11-26
+PH0372,CG0240,Helwan,Cairo,B,7,24,overnight,low,1317,synthetic_historical_offer,2026-04-21
+PH0373,CG0021,Zagazig,Sharqia,B,7,24,night,high,1956,synthetic_historical_offer,2026-09-22
+PH0374,CG0211,10th of Ramadan,Sharqia,B,14,4,overnight,medium,385,synthetic_historical_offer,2026-04-27
+PH0375,CG0257,Heliopolis,Cairo,A,13,12,day,medium,963,synthetic_historical_offer,2026-09-01
+PH0376,CG0274,Sheikh Zayed,Giza,A,5,12,overnight,high,1255,synthetic_historical_offer,2026-10-20
+PH0377,CG0208,Maadi,Cairo,A,14,24,overnight,high,2689,synthetic_historical_offer,2026-09-27
+PH0378,CG0003,Shubra,Cairo,B,15,10,day,high,705,synthetic_historical_offer,2026-02-02
+PH0379,CG0166,Beni Suef,Beni Suef,C,17,8,overnight,low,546,synthetic_historical_offer,2026-04-13
+PH0380,CG0246,Suez,Suez,B,8,24,overnight,low,1413,synthetic_historical_offer,2026-05-30
+PH0381,CG0098,Maadi,Cairo,A,19,8,night,medium,674,synthetic_historical_offer,2026-09-15
+PH0382,CG0090,Dokki,Giza,A,18,10,day,medium,868,synthetic_historical_offer,2026-04-16
+PH0383,CG0198,Faisal,Giza,B,4,6,night,low,250,synthetic_historical_offer,2026-03-01
+PH0384,CG0286,Faisal,Giza,B,19,12,day,medium,831,synthetic_historical_offer,2026-10-15
+PH0385,CG0033,Alexandria East,Alexandria,B,3,12,overnight,low,582,synthetic_historical_offer,2026-04-12
+PH0386,CG0180,Dokki,Giza,A,13,8,night,medium,639,synthetic_historical_offer,2026-07-22
+PH0387,CG0094,Shubra,Cairo,B,6,10,overnight,low,503,synthetic_historical_offer,2026-03-05
+PH0388,CG0255,Zamalek,Cairo,A,25,12,day,medium,943,synthetic_historical_offer,2026-05-23
+PH0389,CG0019,Shubra,Cairo,B,7,24,day,medium,1364,synthetic_historical_offer,2026-08-03
+PH0390,CG0234,6th of October,Giza,B,23,4,day,high,373,synthetic_historical_offer,2026-07-24
+PH0391,CG0297,Alexandria East,Alexandria,B,21,10,night,medium,883,synthetic_historical_offer,2026-02-28
+PH0392,CG0094,10th of Ramadan,Sharqia,B,10,4,night,medium,361,synthetic_historical_offer,2026-07-15
+PH0393,CG0042,Maadi,Cairo,A,2,12,day,medium,659,synthetic_historical_offer,2026-11-06
+PH0394,CG0121,Zamalek,Cairo,A,14,10,day,high,891,synthetic_historical_offer,2026-01-30
+PH0395,CG0287,Minya,Minya,C,25,12,day,high,1087,synthetic_historical_offer,2026-11-09
+PH0396,CG0293,Suez,Suez,B,16,10,overnight,high,983,synthetic_historical_offer,2026-11-06
+PH0397,CG0062,Zamalek,Cairo,A,1,24,overnight,high,2428,synthetic_historical_offer,2026-05-02
+PH0398,CG0041,Minya,Minya,C,15,6,day,high,437,synthetic_historical_offer,2026-03-22
+PH0399,CG0014,Sheikh Zayed,Giza,A,14,12,night,low,828,synthetic_historical_offer,2026-02-18
+PH0400,CG0281,Heliopolis,Cairo,A,0,24,night,medium,1758,synthetic_historical_offer,2026-09-22
+PH0401,CG0112,Minya,Minya,C,17,8,day,low,433,synthetic_historical_offer,2026-10-18
+PH0402,CG0262,Minya,Minya,C,11,8,night,high,686,synthetic_historical_offer,2026-04-17
+PH0403,CG0264,10th of Ramadan,Sharqia,B,4,24,day,medium,1342,synthetic_historical_offer,2026-07-14
+PH0404,CG0083,Nasr City,Cairo,A,3,6,day,low,348,synthetic_historical_offer,2026-09-02
+PH0405,CG0300,Helwan,Cairo,B,1,12,overnight,low,565,synthetic_historical_offer,2026-08-01
+PH0406,CG0125,Faisal,Giza,B,5,24,night,medium,1556,synthetic_historical_offer,2026-03-12
+PH0407,CG0195,Dokki,Giza,A,23,24,overnight,high,2882,synthetic_historical_offer,2026-06-09
+PH0408,CG0115,Dokki,Giza,A,21,10,night,low,724,synthetic_historical_offer,2026-10-29
+PH0409,CG0195,Haram,Giza,B,25,12,night,low,802,synthetic_historical_offer,2026-04-16
+PH0410,CG0132,Minya,Minya,C,12,6,night,medium,462,synthetic_historical_offer,2026-06-18
+PH0411,CG0050,Mohandessin,Giza,A,21,8,day,high,729,synthetic_historical_offer,2026-01-19
+PH0412,CG0191,Helwan,Cairo,B,20,24,overnight,low,1673,synthetic_historical_offer,2026-04-01
+PH0413,CG0071,Zamalek,Cairo,A,5,8,day,high,615,synthetic_historical_offer,2026-04-03
+PH0414,CG0148,Minya,Minya,C,16,4,overnight,medium,257,synthetic_historical_offer,2026-04-11
+PH0415,CG0074,Helwan,Cairo,B,4,8,overnight,low,450,synthetic_historical_offer,2026-10-14
+PH0416,CG0249,Beni Suef,Beni Suef,C,9,4,overnight,high,334,synthetic_historical_offer,2026-07-07
+PH0417,CG0228,Ismailia,Ismailia,B,7,24,night,high,1929,synthetic_historical_offer,2026-10-27
+PH0418,CG0034,6th of October,Giza,B,15,4,night,low,250,synthetic_historical_offer,2026-01-21
+PH0419,CG0164,Helwan,Cairo,B,20,12,overnight,high,1216,synthetic_historical_offer,2026-05-16
+PH0420,CG0130,Dokki,Giza,A,13,10,overnight,medium,950,synthetic_historical_offer,2026-10-14
+PH0421,CG0064,Mansoura,Dakahlia,B,2,4,day,medium,250,synthetic_historical_offer,2026-06-05
+PH0422,CG0086,Dokki,Giza,A,6,24,overnight,high,2463,synthetic_historical_offer,2026-10-05
+PH0423,CG0113,Faisal,Giza,B,16,10,night,high,826,synthetic_historical_offer,2026-08-26
+PH0424,CG0007,Haram,Giza,B,12,12,day,medium,807,synthetic_historical_offer,2026-07-20
+PH0425,CG0144,Helwan,Cairo,B,23,12,day,medium,866,synthetic_historical_offer,2026-09-06
+PH0426,CG0119,Maadi,Cairo,A,3,8,overnight,medium,774,synthetic_historical_offer,2026-02-01
+PH0427,CG0038,Heliopolis,Cairo,A,13,8,overnight,high,800,synthetic_historical_offer,2026-08-31
+PH0428,CG0106,Haram,Giza,B,3,24,night,medium,1461,synthetic_historical_offer,2026-04-30
+PH0429,CG0080,Helwan,Cairo,B,22,8,day,medium,564,synthetic_historical_offer,2026-06-01
+PH0430,CG0135,Minya,Minya,C,15,4,night,high,297,synthetic_historical_offer,2026-06-18
+PH0431,CG0100,Faiyum,Faiyum,C,11,12,day,high,883,synthetic_historical_offer,2026-07-09
+PH0432,CG0262,Zamalek,Cairo,A,20,6,overnight,low,590,synthetic_historical_offer,2026-01-09
+PH0433,CG0090,Alexandria West,Alexandria,B,12,10,day,medium,680,synthetic_historical_offer,2026-05-31
+PH0434,CG0298,Beni Suef,Beni Suef,C,6,12,day,high,820,synthetic_historical_offer,2026-09-06
+PH0435,CG0089,Maadi,Cairo,A,16,10,overnight,low,833,synthetic_historical_offer,2026-03-04
+PH0436,CG0220,Alexandria East,Alexandria,B,11,12,day,medium,746,synthetic_historical_offer,2026-06-21
+PH0437,CG0004,Shubra,Cairo,B,10,8,day,high,628,synthetic_historical_offer,2026-05-02
+PH0438,CG0074,Dokki,Giza,A,9,6,overnight,high,704,synthetic_historical_offer,2026-07-12
+PH0439,CG0184,Mansoura,Dakahlia,B,4,8,day,low,382,synthetic_historical_offer,2026-03-17
+PH0440,CG0193,Mansoura,Dakahlia,B,13,12,overnight,low,737,synthetic_historical_offer,2026-08-01
+PH0441,CG0168,Haram,Giza,B,24,8,night,high,755,synthetic_historical_offer,2026-10-05
+PH0442,CG0284,Haram,Giza,B,4,24,day,low,942,synthetic_historical_offer,2026-01-22
+PH0443,CG0276,Faisal,Giza,B,9,4,day,low,250,synthetic_historical_offer,2026-07-06
+PH0444,CG0201,Beni Suef,Beni Suef,C,23,8,overnight,high,794,synthetic_historical_offer,2026-05-09
+PH0445,CG0023,Zamalek,Cairo,A,0,6,day,high,492,synthetic_historical_offer,2026-04-21
+PH0446,CG0111,Zamalek,Cairo,A,22,12,day,high,1100,synthetic_historical_offer,2026-07-09
+PH0447,CG0184,Mohandessin,Giza,A,3,12,overnight,high,1244,synthetic_historical_offer,2026-07-12
+PH0448,CG0160,Alexandria East,Alexandria,B,22,12,day,medium,792,synthetic_historical_offer,2026-02-19
+PH0449,CG0290,Tanta,Gharbia,B,1,8,overnight,high,752,synthetic_historical_offer,2026-04-04
+PH0450,CG0035,Zamalek,Cairo,A,19,24,day,low,1461,synthetic_historical_offer,2026-08-23
+PH0451,CG0280,Heliopolis,Cairo,A,21,8,overnight,medium,760,synthetic_historical_offer,2026-09-30
+PH0452,CG0155,Alexandria West,Alexandria,B,23,10,overnight,medium,798,synthetic_historical_offer,2026-02-12
+PH0453,CG0135,Zamalek,Cairo,A,20,6,overnight,medium,608,synthetic_historical_offer,2026-10-20
+PH0454,CG0275,Mohandessin,Giza,A,6,10,day,high,877,synthetic_historical_offer,2026-08-04
+PH0455,CG0053,Mohandessin,Giza,A,14,24,day,medium,1768,synthetic_historical_offer,2026-11-28
+PH0456,CG0133,Sheikh Zayed,Giza,A,15,10,night,high,981,synthetic_historical_offer,2026-01-14
+PH0457,CG0147,Minya,Minya,C,17,12,overnight,low,804,synthetic_historical_offer,2026-01-26
+PH0458,CG0173,Alexandria West,Alexandria,B,7,6,overnight,medium,404,synthetic_historical_offer,2026-09-21
+PH0459,CG0284,Helwan,Cairo,B,3,8,day,high,525,synthetic_historical_offer,2026-06-09
+PH0460,CG0215,Dokki,Giza,A,15,8,night,high,851,synthetic_historical_offer,2026-03-28
+PH0461,CG0024,Nasr City,Cairo,A,0,8,night,high,731,synthetic_historical_offer,2026-07-17
+PH0462,CG0215,Alexandria East,Alexandria,B,13,12,day,medium,761,synthetic_historical_offer,2026-06-14
+PH0463,CG0199,Ismailia,Ismailia,B,4,6,night,medium,380,synthetic_historical_offer,2026-10-10
+PH0464,CG0234,Sheikh Zayed,Giza,A,22,6,overnight,high,703,synthetic_historical_offer,2026-05-30
+PH0465,CG0275,Dokki,Giza,A,20,4,day,high,336,synthetic_historical_offer,2026-01-22
+PH0466,CG0140,Dokki,Giza,A,13,4,night,medium,388,synthetic_historical_offer,2026-02-25
+PH0467,CG0239,Zamalek,Cairo,A,8,24,overnight,high,2634,synthetic_historical_offer,2026-02-18
+PH0468,CG0087,Helwan,Cairo,B,21,8,night,high,771,synthetic_historical_offer,2026-02-26
+PH0469,CG0004,Zamalek,Cairo,A,3,12,overnight,low,780,synthetic_historical_offer,2026-02-21
+PH0470,CG0292,Haram,Giza,B,0,4,day,high,346,synthetic_historical_offer,2026-01-20
+PH0471,CG0120,Ismailia,Ismailia,B,17,6,night,high,656,synthetic_historical_offer,2026-07-27
+PH0472,CG0014,Sheikh Zayed,Giza,A,8,6,night,medium,431,synthetic_historical_offer,2026-06-11
+PH0473,CG0100,Heliopolis,Cairo,A,18,6,overnight,medium,572,synthetic_historical_offer,2026-03-26
+PH0474,CG0040,Minya,Minya,C,15,12,day,low,553,synthetic_historical_offer,2026-03-14
+PH0475,CG0006,Minya,Minya,C,14,8,day,medium,529,synthetic_historical_offer,2026-05-20
+PH0476,CG0139,Helwan,Cairo,B,20,4,day,high,314,synthetic_historical_offer,2026-05-22
+PH0477,CG0028,Helwan,Cairo,B,22,12,night,medium,867,synthetic_historical_offer,2026-08-26
+PH0478,CG0060,Sheikh Zayed,Giza,A,24,8,day,high,752,synthetic_historical_offer,2026-08-28
+PH0479,CG0005,Nasr City,Cairo,A,10,10,night,high,1058,synthetic_historical_offer,2026-07-10
+PH0480,CG0072,Zamalek,Cairo,A,7,10,overnight,high,1110,synthetic_historical_offer,2026-10-09
+PH0481,CG0185,Maadi,Cairo,A,20,10,day,high,878,synthetic_historical_offer,2026-05-08
+PH0482,CG0092,Minya,Minya,C,6,10,night,low,456,synthetic_historical_offer,2026-08-09
+PH0483,CG0180,Nasr City,Cairo,A,13,12,night,high,1160,synthetic_historical_offer,2026-11-01
+PH0484,CG0089,Sheikh Zayed,Giza,A,10,8,night,medium,700,synthetic_historical_offer,2026-03-23
+PH0485,CG0251,Ain Shams,Cairo,B,13,24,day,high,1847,synthetic_historical_offer,2026-08-17
+PH0486,CG0147,Mohandessin,Giza,A,10,4,night,high,398,synthetic_historical_offer,2026-12-07
+PH0487,CG0124,Alexandria East,Alexandria,B,8,12,overnight,low,676,synthetic_historical_offer,2026-02-14
+PH0488,CG0042,Maadi,Cairo,A,12,4,day,medium,289,synthetic_historical_offer,2026-02-05
+PH0489,CG0100,Alexandria West,Alexandria,B,0,8,day,medium,546,synthetic_historical_offer,2026-10-07
+PH0490,CG0166,Tanta,Gharbia,B,23,4,overnight,high,398,synthetic_historical_offer,2026-04-09
+PH0491,CG0207,Suez,Suez,B,8,6,overnight,low,345,synthetic_historical_offer,2026-12-16
+PH0492,CG0006,Heliopolis,Cairo,A,1,8,overnight,low,558,synthetic_historical_offer,2026-03-02
+PH0493,CG0142,Shubra,Cairo,B,8,6,night,low,364,synthetic_historical_offer,2026-03-26
+PH0494,CG0003,Maadi,Cairo,A,5,4,overnight,medium,332,synthetic_historical_offer,2026-10-11
+PH0495,CG0259,Suez,Suez,B,1,10,day,low,450,synthetic_historical_offer,2026-09-01
+PH0496,CG0195,Haram,Giza,B,9,6,night,high,512,synthetic_historical_offer,2026-03-25
+PH0497,CG0146,Ain Shams,Cairo,B,22,24,night,low,1444,synthetic_historical_offer,2026-01-24
+PH0498,CG0187,Nasr City,Cairo,A,20,10,day,low,733,synthetic_historical_offer,2026-08-17
+PH0499,CG0231,Beni Suef,Beni Suef,C,21,8,day,high,768,synthetic_historical_offer,2026-04-01
+PH0500,CG0056,Ismailia,Ismailia,B,4,6,overnight,medium,463,synthetic_historical_offer,2026-12-12
+PH0501,CG0032,New Cairo,Cairo,A,2,10,overnight,low,704,synthetic_historical_offer,2026-05-13
+PH0502,CG0187,Ismailia,Ismailia,B,3,24,night,high,1878,synthetic_historical_offer,2026-04-02
+PH0503,CG0206,Dokki,Giza,A,0,8,night,high,767,synthetic_historical_offer,2026-07-13
+PH0504,CG0238,Tanta,Gharbia,B,1,4,night,high,311,synthetic_historical_offer,2026-01-28
+PH0505,CG0296,Faisal,Giza,B,14,12,overnight,high,1187,synthetic_historical_offer,2026-05-09
+PH0506,CG0201,Dokki,Giza,A,2,24,night,medium,1836,synthetic_historical_offer,2026-10-24
+PH0507,CG0148,Helwan,Cairo,B,9,12,day,low,624,synthetic_historical_offer,2026-06-03
+PH0508,CG0154,Dokki,Giza,A,8,24,day,high,2050,synthetic_historical_offer,2026-08-17
+PH0509,CG0197,Tanta,Gharbia,B,6,8,day,low,359,synthetic_historical_offer,2026-02-12
+PH0510,CG0175,Zamalek,Cairo,A,22,10,day,medium,804,synthetic_historical_offer,2026-01-03
+PH0511,CG0162,Minya,Minya,C,3,4,overnight,medium,335,synthetic_historical_offer,2026-06-22
+PH0512,CG0069,Shubra,Cairo,B,11,6,overnight,high,480,synthetic_historical_offer,2026-02-26
+PH0513,CG0043,Sheikh Zayed,Giza,A,7,4,night,medium,282,synthetic_historical_offer,2026-02-23
+PH0514,CG0163,Faiyum,Faiyum,C,16,6,overnight,high,542,synthetic_historical_offer,2026-05-04
+PH0515,CG0035,Ismailia,Ismailia,B,6,10,day,low,465,synthetic_historical_offer,2026-07-28
+PH0516,CG0263,Ismailia,Ismailia,B,25,24,overnight,medium,2134,synthetic_historical_offer,2026-03-11
+PH0517,CG0126,Faiyum,Faiyum,C,17,4,day,high,263,synthetic_historical_offer,2026-07-12
+PH0518,CG0188,Suez,Suez,B,5,12,overnight,high,1035,synthetic_historical_offer,2026-07-09
+PH0519,CG0239,Sheikh Zayed,Giza,A,4,8,overnight,low,540,synthetic_historical_offer,2026-02-05
+PH0520,CG0119,Nasr City,Cairo,A,17,24,overnight,high,2801,synthetic_historical_offer,2026-09-16
+PH0521,CG0200,Sheikh Zayed,Giza,A,10,8,night,high,813,synthetic_historical_offer,2026-12-06
+PH0522,CG0191,Alexandria West,Alexandria,B,10,24,day,medium,1567,synthetic_historical_offer,2026-11-05
+PH0523,CG0246,Minya,Minya,C,18,12,overnight,high,1266,synthetic_historical_offer,2026-10-13
+PH0524,CG0082,Shubra,Cairo,B,14,24,day,high,1870,synthetic_historical_offer,2026-12-06
+PH0525,CG0198,Zagazig,Sharqia,B,13,24,night,medium,1692,synthetic_historical_offer,2026-07-16
+PH0526,CG0179,Haram,Giza,B,8,24,day,medium,1458,synthetic_historical_offer,2026-12-16
+PH0527,CG0045,Mansoura,Dakahlia,B,10,12,day,low,557,synthetic_historical_offer,2026-11-14
+PH0528,CG0097,Mansoura,Dakahlia,B,20,8,night,medium,565,synthetic_historical_offer,2026-04-13
+PH0529,CG0228,Alexandria East,Alexandria,B,0,10,overnight,medium,624,synthetic_historical_offer,2026-02-24
+PH0530,CG0044,Ismailia,Ismailia,B,11,8,overnight,low,496,synthetic_historical_offer,2026-05-04
+PH0531,CG0285,Ain Shams,Cairo,B,21,4,day,medium,261,synthetic_historical_offer,2026-03-20
+PH0532,CG0065,Suez,Suez,B,0,12,overnight,high,1058,synthetic_historical_offer,2026-12-16
+PH0533,CG0254,Faisal,Giza,B,1,8,day,medium,467,synthetic_historical_offer,2026-05-12
+PH0534,CG0023,Alexandria West,Alexandria,B,0,8,day,medium,471,synthetic_historical_offer,2026-08-14
+PH0535,CG0012,Tanta,Gharbia,B,14,12,night,low,663,synthetic_historical_offer,2026-02-02
+PH0536,CG0049,Sheikh Zayed,Giza,A,10,6,night,medium,554,synthetic_historical_offer,2026-09-25
+PH0537,CG0110,Dokki,Giza,A,13,6,day,low,364,synthetic_historical_offer,2026-02-20
+PH0538,CG0065,New Cairo,Cairo,A,18,12,night,high,1212,synthetic_historical_offer,2026-09-29
+PH0539,CG0134,New Cairo,Cairo,A,10,12,overnight,medium,1147,synthetic_historical_offer,2026-06-23
+PH0540,CG0142,Helwan,Cairo,B,15,4,day,high,256,synthetic_historical_offer,2026-05-24
+PH0541,CG0166,Shubra,Cairo,B,9,10,day,low,487,synthetic_historical_offer,2026-09-23
+PH0542,CG0148,Dokki,Giza,A,25,10,night,high,1120,synthetic_historical_offer,2026-05-29
+PH0543,CG0234,Alexandria West,Alexandria,B,10,24,overnight,medium,1897,synthetic_historical_offer,2026-07-26
+PH0544,CG0276,Heliopolis,Cairo,A,12,12,night,medium,1011,synthetic_historical_offer,2026-03-09
+PH0545,CG0055,Suez,Suez,B,24,6,day,high,506,synthetic_historical_offer,2026-08-20
+PH0546,CG0274,Shubra,Cairo,B,21,24,day,medium,1583,synthetic_historical_offer,2026-03-12
+PH0547,CG0134,Maadi,Cairo,A,21,24,night,medium,2145,synthetic_historical_offer,2026-06-11
+PH0548,CG0224,Zagazig,Sharqia,B,13,6,overnight,high,595,synthetic_historical_offer,2026-07-21
+PH0549,CG0204,10th of Ramadan,Sharqia,B,9,12,day,high,944,synthetic_historical_offer,2026-08-24
+PH0550,CG0256,Beni Suef,Beni Suef,C,25,8,night,high,794,synthetic_historical_offer,2026-07-31
+PH0551,CG0149,Beni Suef,Beni Suef,C,8,10,day,low,495,synthetic_historical_offer,2026-01-20
+PH0552,CG0123,6th of October,Giza,B,15,6,night,low,317,synthetic_historical_offer,2026-09-20
+PH0553,CG0113,Zagazig,Sharqia,B,5,10,overnight,high,919,synthetic_historical_offer,2026-06-02
+PH0554,CG0141,Ismailia,Ismailia,B,3,4,night,low,250,synthetic_historical_offer,2026-10-26
+PH0555,CG0139,Zamalek,Cairo,A,13,8,day,medium,669,synthetic_historical_offer,2026-08-17
+PH0556,CG0207,Dokki,Giza,A,16,8,overnight,medium,791,synthetic_historical_offer,2026-12-04
+PH0557,CG0065,Alexandria West,Alexandria,B,7,24,overnight,low,1380,synthetic_historical_offer,2026-01-05
+PH0558,CG0131,Alexandria West,Alexandria,B,11,4,overnight,low,265,synthetic_historical_offer,2026-11-27
+PH0559,CG0162,Shubra,Cairo,B,2,6,night,low,250,synthetic_historical_offer,2026-04-08
+PH0560,CG0136,Helwan,Cairo,B,9,8,day,high,579,synthetic_historical_offer,2026-09-18
+PH0561,CG0157,Haram,Giza,B,14,6,overnight,high,618,synthetic_historical_offer,2026-05-24
+PH0562,CG0071,Helwan,Cairo,B,7,8,overnight,low,372,synthetic_historical_offer,2026-07-01
+PH0563,CG0014,Ismailia,Ismailia,B,1,4,night,high,352,synthetic_historical_offer,2026-12-06
+PH0564,CG0250,Faiyum,Faiyum,C,0,12,overnight,medium,807,synthetic_historical_offer,2026-02-26
+PH0565,CG0118,Faiyum,Faiyum,C,20,8,overnight,low,581,synthetic_historical_offer,2026-06-17
+PH0566,CG0281,Alexandria West,Alexandria,B,16,12,night,medium,899,synthetic_historical_offer,2026-01-03
+PH0567,CG0198,Mansoura,Dakahlia,B,5,6,night,low,283,synthetic_historical_offer,2026-08-23
+PH0568,CG0060,Helwan,Cairo,B,3,12,day,low,485,synthetic_historical_offer,2026-11-11
+PH0569,CG0193,Nasr City,Cairo,A,19,4,overnight,low,365,synthetic_historical_offer,2026-12-12
+PH0570,CG0049,Zamalek,Cairo,A,5,4,night,high,416,synthetic_historical_offer,2026-06-09
+PH0571,CG0005,Minya,Minya,C,22,8,night,high,682,synthetic_historical_offer,2026-06-21
+PH0572,CG0101,Faisal,Giza,B,8,4,overnight,high,373,synthetic_historical_offer,2026-11-04
+PH0573,CG0226,Faisal,Giza,B,24,4,night,medium,270,synthetic_historical_offer,2026-11-18
+PH0574,CG0281,Mansoura,Dakahlia,B,1,8,day,low,361,synthetic_historical_offer,2026-01-24
+PH0575,CG0046,Faiyum,Faiyum,C,3,10,day,low,459,synthetic_historical_offer,2026-09-27
+PH0576,CG0105,Beni Suef,Beni Suef,C,19,12,day,low,605,synthetic_historical_offer,2026-07-04
+PH0577,CG0062,Alexandria East,Alexandria,B,0,4,day,low,250,synthetic_historical_offer,2026-12-13
+PH0578,CG0100,Mansoura,Dakahlia,B,1,12,day,medium,631,synthetic_historical_offer,2026-09-26
+PH0579,CG0091,Dokki,Giza,A,13,10,overnight,low,781,synthetic_historical_offer,2026-08-23
+PH0580,CG0135,Shubra,Cairo,B,20,12,night,high,1082,synthetic_historical_offer,2026-11-20
+PH0581,CG0052,Alexandria East,Alexandria,B,2,8,day,high,571,synthetic_historical_offer,2026-07-11
+PH0582,CG0129,Helwan,Cairo,B,6,6,day,medium,389,synthetic_historical_offer,2026-07-17
+PH0583,CG0034,Helwan,Cairo,B,0,4,night,medium,250,synthetic_historical_offer,2026-09-05
+PH0584,CG0184,Faiyum,Faiyum,C,8,12,night,medium,823,synthetic_historical_offer,2026-12-10
+PH0585,CG0173,Zamalek,Cairo,A,22,8,night,high,886,synthetic_historical_offer,2026-09-26
+PH0586,CG0204,Zamalek,Cairo,A,5,10,night,low,640,synthetic_historical_offer,2026-06-08
+PH0587,CG0160,Haram,Giza,B,1,10,overnight,high,827,synthetic_historical_offer,2026-08-14
+PH0588,CG0298,Mansoura,Dakahlia,B,4,4,night,high,408,synthetic_historical_offer,2026-01-20
+PH0589,CG0264,Mohandessin,Giza,A,15,6,overnight,low,410,synthetic_historical_offer,2026-09-07
+PH0590,CG0246,New Cairo,Cairo,A,7,6,day,high,498,synthetic_historical_offer,2026-09-04
+PH0591,CG0095,Ain Shams,Cairo,B,22,12,day,medium,868,synthetic_historical_offer,2026-07-04
+PH0592,CG0258,Zagazig,Sharqia,B,23,24,overnight,high,2604,synthetic_historical_offer,2026-01-28
+PH0593,CG0177,Nasr City,Cairo,A,19,8,day,low,553,synthetic_historical_offer,2026-11-29
+PH0594,CG0093,Zamalek,Cairo,A,10,4,night,low,250,synthetic_historical_offer,2026-02-24
+PH0595,CG0078,Alexandria West,Alexandria,B,2,4,overnight,low,256,synthetic_historical_offer,2026-09-30
+PH0596,CG0101,Ismailia,Ismailia,B,13,12,day,low,599,synthetic_historical_offer,2026-08-20
+PH0597,CG0267,Tanta,Gharbia,B,10,10,night,low,560,synthetic_historical_offer,2026-05-06
+PH0598,CG0233,Mansoura,Dakahlia,B,14,12,overnight,medium,992,synthetic_historical_offer,2026-02-20
+PH0599,CG0185,Faiyum,Faiyum,C,10,4,overnight,medium,348,synthetic_historical_offer,2026-01-05
+PH0600,CG0094,Nasr City,Cairo,A,20,10,day,high,1002,synthetic_historical_offer,2026-03-19
+PH0601,CG0210,Mohandessin,Giza,A,25,24,overnight,medium,2412,synthetic_historical_offer,2026-09-21
+PH0602,CG0298,Minya,Minya,C,15,24,overnight,low,1501,synthetic_historical_offer,2026-03-28
+PH0603,CG0117,Zagazig,Sharqia,B,11,12,overnight,medium,883,synthetic_historical_offer,2026-01-24
+PH0604,CG0220,Alexandria West,Alexandria,B,10,6,day,medium,365,synthetic_historical_offer,2026-10-03
+PH0605,CG0251,Mansoura,Dakahlia,B,0,12,overnight,high,1025,synthetic_historical_offer,2026-04-06
+PH0606,CG0095,Mohandessin,Giza,A,8,10,day,medium,724,synthetic_historical_offer,2026-06-23
+PH0607,CG0084,Alexandria East,Alexandria,B,3,12,day,high,901,synthetic_historical_offer,2026-10-23
+PH0608,CG0205,Suez,Suez,B,19,10,overnight,low,681,synthetic_historical_offer,2026-09-19
+PH0609,CG0184,6th of October,Giza,B,18,24,day,low,1262,synthetic_historical_offer,2026-05-14
+PH0610,CG0204,Minya,Minya,C,7,12,night,high,983,synthetic_historical_offer,2026-11-14
+PH0611,CG0062,Alexandria West,Alexandria,B,20,24,overnight,low,1522,synthetic_historical_offer,2026-10-12
+PH0612,CG0133,Alexandria East,Alexandria,B,20,6,night,high,537,synthetic_historical_offer,2026-12-11
+PH0613,CG0221,Mohandessin,Giza,A,17,12,night,high,1224,synthetic_historical_offer,2026-08-03
+PH0614,CG0213,Beni Suef,Beni Suef,C,3,8,overnight,low,355,synthetic_historical_offer,2026-06-04
+PH0615,CG0175,Helwan,Cairo,B,24,4,day,high,314,synthetic_historical_offer,2026-02-01
+PH0616,CG0087,Faisal,Giza,B,4,24,overnight,low,1395,synthetic_historical_offer,2026-11-19
+PH0617,CG0018,Faiyum,Faiyum,C,22,12,night,high,1127,synthetic_historical_offer,2026-11-27
+PH0618,CG0051,Ismailia,Ismailia,B,2,8,overnight,low,406,synthetic_historical_offer,2026-01-28
+PH0619,CG0170,Suez,Suez,B,9,8,day,medium,560,synthetic_historical_offer,2026-03-02
+PH0620,CG0206,Mohandessin,Giza,A,3,4,night,low,339,synthetic_historical_offer,2026-05-22
+PH0621,CG0111,Alexandria West,Alexandria,B,14,12,day,low,536,synthetic_historical_offer,2026-09-11
+PH0622,CG0071,Heliopolis,Cairo,A,0,10,night,low,580,synthetic_historical_offer,2026-01-04
+PH0623,CG0177,Ain Shams,Cairo,B,22,6,day,high,425,synthetic_historical_offer,2026-05-21
+PH0624,CG0129,Minya,Minya,C,9,24,overnight,low,1447,synthetic_historical_offer,2026-08-11
+PH0625,CG0172,Faisal,Giza,B,1,4,night,low,250,synthetic_historical_offer,2026-11-04
+PH0626,CG0105,Sheikh Zayed,Giza,A,4,10,day,medium,632,synthetic_historical_offer,2026-01-02
+PH0627,CG0247,Mohandessin,Giza,A,13,6,day,low,416,synthetic_historical_offer,2026-10-13
+PH0628,CG0275,Mohandessin,Giza,A,3,12,night,low,725,synthetic_historical_offer,2026-02-12
+PH0629,CG0052,Suez,Suez,B,13,24,overnight,high,2339,synthetic_historical_offer,2026-08-28
+PH0630,CG0207,Mohandessin,Giza,A,10,6,day,medium,405,synthetic_historical_offer,2026-03-14
+PH0631,CG0288,Suez,Suez,B,15,24,overnight,low,1642,synthetic_historical_offer,2026-06-23
+PH0632,CG0278,Minya,Minya,C,9,10,night,high,762,synthetic_historical_offer,2026-02-07
+PH0633,CG0099,6th of October,Giza,B,23,10,day,low,650,synthetic_historical_offer,2026-10-24
+PH0634,CG0251,Sheikh Zayed,Giza,A,0,12,day,high,920,synthetic_historical_offer,2026-07-31
+PH0635,CG0027,Minya,Minya,C,25,4,night,low,277,synthetic_historical_offer,2026-04-26
+PH0636,CG0002,Helwan,Cairo,B,21,24,overnight,high,2521,synthetic_historical_offer,2026-02-11
+PH0637,CG0150,Dokki,Giza,A,15,12,overnight,medium,1065,synthetic_historical_offer,2026-03-07
+PH0638,CG0171,Ain Shams,Cairo,B,1,8,day,low,270,synthetic_historical_offer,2026-03-02
+PH0639,CG0109,Ain Shams,Cairo,B,12,4,overnight,medium,341,synthetic_historical_offer,2026-01-19
+PH0640,CG0125,New Cairo,Cairo,A,24,10,day,medium,778,synthetic_historical_offer,2026-09-12
+PH0641,CG0176,Heliopolis,Cairo,A,23,12,overnight,high,1474,synthetic_historical_offer,2026-10-01
+PH0642,CG0296,Faisal,Giza,B,12,4,day,medium,250,synthetic_historical_offer,2026-07-15
+PH0643,CG0103,Sheikh Zayed,Giza,A,6,4,night,high,425,synthetic_historical_offer,2026-09-28
+PH0644,CG0122,Zamalek,Cairo,A,12,8,overnight,high,899,synthetic_historical_offer,2026-08-21
+PH0645,CG0146,Mansoura,Dakahlia,B,12,12,day,medium,764,synthetic_historical_offer,2026-01-17
+PH0646,CG0090,Suez,Suez,B,17,24,day,medium,1518,synthetic_historical_offer,2026-08-30
+PH0647,CG0215,Suez,Suez,B,15,10,day,medium,622,synthetic_historical_offer,2026-05-30
+PH0648,CG0149,Alexandria West,Alexandria,B,1,8,overnight,low,373,synthetic_historical_offer,2026-08-23
+PH0649,CG0137,Heliopolis,Cairo,A,4,10,overnight,low,661,synthetic_historical_offer,2026-02-25
+PH0650,CG0043,Suez,Suez,B,0,10,overnight,high,833,synthetic_historical_offer,2026-05-19
+PH0651,CG0109,Minya,Minya,C,5,10,day,low,543,synthetic_historical_offer,2026-03-01
+PH0652,CG0105,Tanta,Gharbia,B,17,4,day,high,313,synthetic_historical_offer,2026-03-15
+PH0653,CG0291,Helwan,Cairo,B,10,4,day,low,250,synthetic_historical_offer,2026-05-24
+PH0654,CG0163,Haram,Giza,B,22,4,overnight,low,308,synthetic_historical_offer,2026-10-04
+PH0655,CG0212,Nasr City,Cairo,A,9,6,night,medium,514,synthetic_historical_offer,2026-01-01
+PH0656,CG0056,Maadi,Cairo,A,9,12,overnight,high,1228,synthetic_historical_offer,2026-09-07
+PH0657,CG0166,Tanta,Gharbia,B,7,6,night,medium,466,synthetic_historical_offer,2026-02-08
+PH0658,CG0162,Ain Shams,Cairo,B,24,4,day,low,344,synthetic_historical_offer,2026-06-09
+PH0659,CG0043,Tanta,Gharbia,B,18,4,overnight,medium,357,synthetic_historical_offer,2026-11-12
+PH0660,CG0137,Zamalek,Cairo,A,12,4,overnight,medium,325,synthetic_historical_offer,2026-02-02
+PH0661,CG0117,6th of October,Giza,B,15,4,day,high,405,synthetic_historical_offer,2026-01-07
+PH0662,CG0208,Ismailia,Ismailia,B,10,24,night,high,1961,synthetic_historical_offer,2026-03-09
+PH0663,CG0269,Maadi,Cairo,A,23,8,overnight,low,681,synthetic_historical_offer,2026-08-04
+PH0664,CG0129,Zagazig,Sharqia,B,23,6,overnight,high,645,synthetic_historical_offer,2026-05-26
+PH0665,CG0113,Zagazig,Sharqia,B,4,12,night,medium,807,synthetic_historical_offer,2026-04-04
+PH0666,CG0150,Suez,Suez,B,5,6,overnight,high,434,synthetic_historical_offer,2026-03-14
+PH0667,CG0126,Maadi,Cairo,A,14,12,night,high,1241,synthetic_historical_offer,2026-03-08
+PH0668,CG0117,Haram,Giza,B,11,24,day,medium,1515,synthetic_historical_offer,2026-02-18
+PH0669,CG0292,Ain Shams,Cairo,B,1,8,day,high,529,synthetic_historical_offer,2026-02-23
+PH0670,CG0029,Suez,Suez,B,19,10,night,medium,690,synthetic_historical_offer,2026-04-21
+PH0671,CG0195,Beni Suef,Beni Suef,C,11,6,day,high,493,synthetic_historical_offer,2026-02-25
+PH0672,CG0169,Tanta,Gharbia,B,13,8,overnight,high,756,synthetic_historical_offer,2026-06-13
+PH0673,CG0039,Zamalek,Cairo,A,23,4,overnight,medium,506,synthetic_historical_offer,2026-07-17
+PH0674,CG0047,Alexandria West,Alexandria,B,21,10,day,medium,659,synthetic_historical_offer,2026-08-07
+PH0675,CG0021,Maadi,Cairo,A,5,6,overnight,medium,530,synthetic_historical_offer,2026-09-18
+PH0676,CG0110,6th of October,Giza,B,22,4,night,high,363,synthetic_historical_offer,2026-07-02
+PH0677,CG0094,Mohandessin,Giza,A,12,4,night,low,266,synthetic_historical_offer,2026-10-10
+PH0678,CG0246,Sheikh Zayed,Giza,A,3,4,day,low,250,synthetic_historical_offer,2026-09-10
+PH0679,CG0002,Ismailia,Ismailia,B,25,24,overnight,medium,2177,synthetic_historical_offer,2026-07-08
+PH0680,CG0218,Alexandria East,Alexandria,B,21,24,overnight,high,2509,synthetic_historical_offer,2026-07-22
+PH0681,CG0035,Shubra,Cairo,B,2,10,night,medium,690,synthetic_historical_offer,2026-08-07
+PH0682,CG0060,Beni Suef,Beni Suef,C,0,4,day,medium,250,synthetic_historical_offer,2026-07-13
+PH0683,CG0248,Alexandria East,Alexandria,B,2,6,night,low,250,synthetic_historical_offer,2026-01-09
+PH0684,CG0261,Sheikh Zayed,Giza,A,10,12,overnight,high,1331,synthetic_historical_offer,2026-05-27
+PH0685,CG0121,Helwan,Cairo,B,2,4,night,high,279,synthetic_historical_offer,2026-01-03
+PH0686,CG0134,Beni Suef,Beni Suef,C,11,24,night,high,2064,synthetic_historical_offer,2026-03-03
+PH0687,CG0055,Alexandria West,Alexandria,B,9,12,night,low,640,synthetic_historical_offer,2026-11-24
+PH0688,CG0097,Beni Suef,Beni Suef,C,22,8,night,medium,608,synthetic_historical_offer,2026-02-09
+PH0689,CG0085,Maadi,Cairo,A,23,12,overnight,medium,1212,synthetic_historical_offer,2026-02-22
+PH0690,CG0073,Heliopolis,Cairo,A,0,10,night,low,616,synthetic_historical_offer,2026-11-14
+PH0691,CG0053,Maadi,Cairo,A,23,12,day,low,873,synthetic_historical_offer,2026-08-11
+PH0692,CG0203,Tanta,Gharbia,B,5,8,overnight,low,478,synthetic_historical_offer,2026-05-01
+PH0693,CG0134,Suez,Suez,B,7,4,overnight,medium,250,synthetic_historical_offer,2026-06-28
+PH0694,CG0264,Tanta,Gharbia,B,13,4,overnight,low,250,synthetic_historical_offer,2026-02-16
+PH0695,CG0054,Ain Shams,Cairo,B,17,8,night,medium,507,synthetic_historical_offer,2026-05-25
+PH0696,CG0124,Nasr City,Cairo,A,22,8,night,high,850,synthetic_historical_offer,2026-03-28
+PH0697,CG0030,Alexandria West,Alexandria,B,14,4,overnight,high,420,synthetic_historical_offer,2026-09-07
+PH0698,CG0186,Helwan,Cairo,B,0,24,day,low,1006,synthetic_historical_offer,2026-11-24
+PH0699,CG0241,Maadi,Cairo,A,11,6,night,high,550,synthetic_historical_offer,2026-02-25
+PH0700,CG0102,10th of Ramadan,Sharqia,B,1,6,night,low,274,synthetic_historical_offer,2026-11-27
+PH0701,CG0062,Heliopolis,Cairo,A,5,6,night,medium,476,synthetic_historical_offer,2026-04-06
+PH0702,CG0049,Dokki,Giza,A,5,6,day,low,475,synthetic_historical_offer,2026-09-07
+PH0703,CG0090,Zamalek,Cairo,A,9,12,night,high,1190,synthetic_historical_offer,2026-06-07
+PH0704,CG0217,Zagazig,Sharqia,B,4,10,overnight,high,951,synthetic_historical_offer,2026-07-01
+PH0705,CG0134,Ismailia,Ismailia,B,12,4,night,low,281,synthetic_historical_offer,2026-04-17
+PH0706,CG0123,6th of October,Giza,B,15,12,overnight,high,1206,synthetic_historical_offer,2026-10-06
+PH0707,CG0155,Haram,Giza,B,6,8,day,high,586,synthetic_historical_offer,2026-11-20
+PH0708,CG0178,Faisal,Giza,B,20,24,night,medium,1745,synthetic_historical_offer,2026-09-12
+PH0709,CG0060,Faisal,Giza,B,13,10,day,low,441,synthetic_historical_offer,2026-02-15
+PH0710,CG0088,10th of Ramadan,Sharqia,B,22,4,day,medium,250,synthetic_historical_offer,2026-09-03
+PH0711,CG0215,Zagazig,Sharqia,B,4,10,overnight,high,813,synthetic_historical_offer,2026-12-14
+PH0712,CG0142,New Cairo,Cairo,A,4,6,night,high,618,synthetic_historical_offer,2026-10-05
+PH0713,CG0074,Faiyum,Faiyum,C,22,10,day,high,805,synthetic_historical_offer,2026-03-16
+PH0714,CG0195,Sheikh Zayed,Giza,A,10,6,day,low,333,synthetic_historical_offer,2026-07-24
+PH0715,CG0290,Beni Suef,Beni Suef,C,15,8,night,medium,575,synthetic_historical_offer,2026-01-09
+PH0716,CG0174,6th of October,Giza,B,0,8,night,high,583,synthetic_historical_offer,2026-03-08
+PH0717,CG0016,Heliopolis,Cairo,A,17,8,overnight,medium,801,synthetic_historical_offer,2026-06-02
+PH0718,CG0272,Dokki,Giza,A,23,24,day,medium,1945,synthetic_historical_offer,2026-03-29
+PH0719,CG0114,Ain Shams,Cairo,B,12,6,overnight,low,368,synthetic_historical_offer,2026-05-17
+PH0720,CG0170,Maadi,Cairo,A,25,10,overnight,low,940,synthetic_historical_offer,2026-03-01
+PH0721,CG0095,Suez,Suez,B,5,4,night,high,270,synthetic_historical_offer,2026-02-11
+PH0722,CG0110,Minya,Minya,C,14,24,night,low,1345,synthetic_historical_offer,2026-04-02
+PH0723,CG0281,Haram,Giza,B,16,12,night,high,1121,synthetic_historical_offer,2026-06-11
+PH0724,CG0028,New Cairo,Cairo,A,4,12,overnight,medium,1067,synthetic_historical_offer,2026-10-18
+PH0725,CG0290,Zamalek,Cairo,A,20,6,overnight,high,700,synthetic_historical_offer,2026-07-08
+PH0726,CG0293,Alexandria West,Alexandria,B,15,8,overnight,medium,694,synthetic_historical_offer,2026-10-20
+PH0727,CG0261,Ismailia,Ismailia,B,2,8,day,high,509,synthetic_historical_offer,2026-03-03
+PH0728,CG0228,Sheikh Zayed,Giza,A,9,4,night,medium,250,synthetic_historical_offer,2026-10-05
+PH0729,CG0209,10th of Ramadan,Sharqia,B,19,6,night,low,432,synthetic_historical_offer,2026-04-03
+PH0730,CG0160,10th of Ramadan,Sharqia,B,21,10,night,medium,721,synthetic_historical_offer,2026-09-15
+PH0731,CG0030,Minya,Minya,C,4,24,day,low,900,synthetic_historical_offer,2026-09-05
+PH0732,CG0100,Ain Shams,Cairo,B,0,6,night,medium,376,synthetic_historical_offer,2026-11-10
+PH0733,CG0118,Faiyum,Faiyum,C,19,24,day,high,1955,synthetic_historical_offer,2026-06-14
+PH0734,CG0013,Zamalek,Cairo,A,5,10,day,high,756,synthetic_historical_offer,2026-07-28
+PH0735,CG0187,Zagazig,Sharqia,B,8,8,overnight,high,778,synthetic_historical_offer,2026-03-26
+PH0736,CG0012,Shubra,Cairo,B,6,24,overnight,low,1340,synthetic_historical_offer,2026-04-01
+PH0737,CG0253,Heliopolis,Cairo,A,15,8,day,high,665,synthetic_historical_offer,2026-04-13
+PH0738,CG0132,Zagazig,Sharqia,B,22,10,overnight,low,721,synthetic_historical_offer,2026-04-16
+PH0739,CG0049,Beni Suef,Beni Suef,C,14,10,day,high,746,synthetic_historical_offer,2026-09-02
+PH0740,CG0297,Maadi,Cairo,A,9,6,overnight,high,595,synthetic_historical_offer,2026-11-18
+PH0741,CG0019,Sheikh Zayed,Giza,A,17,12,overnight,high,1316,synthetic_historical_offer,2026-04-20
+PH0742,CG0055,Tanta,Gharbia,B,14,4,day,medium,289,synthetic_historical_offer,2026-05-01
+PH0743,CG0262,Heliopolis,Cairo,A,7,4,overnight,medium,443,synthetic_historical_offer,2026-11-24
+PH0744,CG0189,Mohandessin,Giza,A,17,6,overnight,medium,578,synthetic_historical_offer,2026-04-14
+PH0745,CG0092,Heliopolis,Cairo,A,22,8,day,low,484,synthetic_historical_offer,2026-07-19
+PH0746,CG0077,Alexandria East,Alexandria,B,15,12,night,medium,813,synthetic_historical_offer,2026-02-03
+PH0747,CG0236,Minya,Minya,C,1,10,day,low,397,synthetic_historical_offer,2026-03-05
+PH0748,CG0223,Dokki,Giza,A,25,6,day,medium,440,synthetic_historical_offer,2026-04-25
+PH0749,CG0299,Faiyum,Faiyum,C,13,12,overnight,high,1155,synthetic_historical_offer,2026-07-12
+PH0750,CG0206,10th of Ramadan,Sharqia,B,1,4,night,high,281,synthetic_historical_offer,2026-01-15
+PH0751,CG0140,Suez,Suez,B,5,4,night,medium,250,synthetic_historical_offer,2026-07-08
+PH0752,CG0209,Dokki,Giza,A,19,12,night,medium,1057,synthetic_historical_offer,2026-08-08
+PH0753,CG0172,Minya,Minya,C,8,4,day,medium,250,synthetic_historical_offer,2026-02-24
+PH0754,CG0069,New Cairo,Cairo,A,2,8,overnight,low,488,synthetic_historical_offer,2026-09-07
+PH0755,CG0068,Nasr City,Cairo,A,12,4,night,high,362,synthetic_historical_offer,2026-03-18
+PH0756,CG0143,Ismailia,Ismailia,B,3,6,overnight,low,294,synthetic_historical_offer,2026-07-03
+PH0757,CG0089,Faiyum,Faiyum,C,6,4,night,low,265,synthetic_historical_offer,2026-08-16
+PH0758,CG0006,Ain Shams,Cairo,B,3,24,day,medium,1365,synthetic_historical_offer,2026-11-03
+PH0759,CG0236,Ismailia,Ismailia,B,22,8,overnight,high,872,synthetic_historical_offer,2026-03-23
+PH0760,CG0212,Heliopolis,Cairo,A,11,10,night,medium,840,synthetic_historical_offer,2026-09-22
+PH0761,CG0253,Alexandria West,Alexandria,B,7,12,night,medium,731,synthetic_historical_offer,2026-09-22
+PH0762,CG0232,Ismailia,Ismailia,B,12,6,day,high,468,synthetic_historical_offer,2026-09-04
+PH0763,CG0165,New Cairo,Cairo,A,4,24,day,high,1911,synthetic_historical_offer,2026-06-01
+PH0764,CG0049,Suez,Suez,B,4,12,night,high,906,synthetic_historical_offer,2026-09-13
+PH0765,CG0184,Ain Shams,Cairo,B,1,12,night,high,1008,synthetic_historical_offer,2026-10-10
+PH0766,CG0189,Mansoura,Dakahlia,B,18,6,overnight,low,403,synthetic_historical_offer,2026-10-25
+PH0767,CG0063,Ismailia,Ismailia,B,13,12,night,medium,741,synthetic_historical_offer,2026-07-02
+PH0768,CG0119,Suez,Suez,B,10,6,overnight,low,295,synthetic_historical_offer,2026-10-12
+PH0769,CG0020,Shubra,Cairo,B,17,8,overnight,low,523,synthetic_historical_offer,2026-09-02
+PH0770,CG0196,Alexandria East,Alexandria,B,1,4,night,medium,354,synthetic_historical_offer,2026-07-30
+PH0771,CG0131,Ain Shams,Cairo,B,12,10,overnight,medium,742,synthetic_historical_offer,2026-07-14
+PH0772,CG0069,Faiyum,Faiyum,C,8,12,day,low,576,synthetic_historical_offer,2026-06-12
+PH0773,CG0214,10th of Ramadan,Sharqia,B,10,4,night,low,250,synthetic_historical_offer,2026-07-08
+PH0774,CG0224,Nasr City,Cairo,A,13,10,day,low,598,synthetic_historical_offer,2026-04-26
+PH0775,CG0108,Zagazig,Sharqia,B,8,10,night,high,794,synthetic_historical_offer,2026-08-13
+PH0776,CG0101,Alexandria East,Alexandria,B,25,4,night,medium,292,synthetic_historical_offer,2026-10-21
+PH0777,CG0199,Helwan,Cairo,B,25,12,day,medium,770,synthetic_historical_offer,2026-01-04
+PH0778,CG0155,Ismailia,Ismailia,B,10,12,overnight,medium,974,synthetic_historical_offer,2026-11-23
+PH0779,CG0058,Suez,Suez,B,1,6,overnight,medium,494,synthetic_historical_offer,2026-01-16
+PH0780,CG0050,Dokki,Giza,A,12,24,overnight,high,2754,synthetic_historical_offer,2026-07-25
+PH0781,CG0104,Alexandria West,Alexandria,B,5,24,day,medium,1355,synthetic_historical_offer,2026-08-26
+PH0782,CG0234,Ismailia,Ismailia,B,1,6,night,medium,341,synthetic_historical_offer,2026-09-05
+PH0783,CG0089,Suez,Suez,B,13,4,day,medium,334,synthetic_historical_offer,2026-06-06
+PH0784,CG0087,Dokki,Giza,A,3,24,overnight,high,2456,synthetic_historical_offer,2026-05-15
+PH0785,CG0226,Suez,Suez,B,25,6,night,high,606,synthetic_historical_offer,2026-10-30
+PH0786,CG0043,Suez,Suez,B,3,6,overnight,medium,450,synthetic_historical_offer,2026-12-04
+PH0787,CG0166,New Cairo,Cairo,A,15,12,night,low,898,synthetic_historical_offer,2026-02-02
+PH0788,CG0055,Haram,Giza,B,14,6,day,medium,351,synthetic_historical_offer,2026-01-18
+PH0789,CG0213,6th of October,Giza,B,17,8,overnight,medium,589,synthetic_historical_offer,2026-05-01
+PH0790,CG0172,Mansoura,Dakahlia,B,20,24,night,low,1453,synthetic_historical_offer,2026-06-29
+PH0791,CG0059,Nasr City,Cairo,A,10,6,day,medium,462,synthetic_historical_offer,2026-03-20
+PH0792,CG0239,Zamalek,Cairo,A,15,8,night,high,869,synthetic_historical_offer,2026-04-05
+PH0793,CG0204,Nasr City,Cairo,A,15,12,day,medium,883,synthetic_historical_offer,2026-11-26
+PH0794,CG0078,10th of Ramadan,Sharqia,B,0,10,day,medium,545,synthetic_historical_offer,2026-03-28
+PH0795,CG0064,Zagazig,Sharqia,B,22,6,day,high,470,synthetic_historical_offer,2026-11-06
+PH0796,CG0299,Mansoura,Dakahlia,B,24,4,day,low,250,synthetic_historical_offer,2026-01-21
+PH0797,CG0237,Helwan,Cairo,B,15,12,day,low,631,synthetic_historical_offer,2026-12-07
+PH0798,CG0191,Mohandessin,Giza,A,10,24,overnight,low,1712,synthetic_historical_offer,2026-08-29
+PH0799,CG0262,Alexandria East,Alexandria,B,9,24,overnight,medium,1764,synthetic_historical_offer,2026-12-10
+PH0800,CG0148,Mansoura,Dakahlia,B,7,12,night,high,949,synthetic_historical_offer,2026-02-05
+PH0801,CG0174,Alexandria West,Alexandria,B,22,8,overnight,medium,600,synthetic_historical_offer,2026-03-01
+PH0802,CG0097,Mohandessin,Giza,A,17,6,overnight,medium,533,synthetic_historical_offer,2026-03-05
+PH0803,CG0089,Minya,Minya,C,5,8,day,low,294,synthetic_historical_offer,2026-10-24
+PH0804,CG0285,Faiyum,Faiyum,C,11,12,overnight,high,1130,synthetic_historical_offer,2026-03-03
+PH0805,CG0091,Beni Suef,Beni Suef,C,14,12,day,high,1005,synthetic_historical_offer,2026-08-27
+PH0806,CG0066,Alexandria East,Alexandria,B,19,6,night,low,352,synthetic_historical_offer,2026-04-17
+PH0807,CG0070,Ain Shams,Cairo,B,22,8,overnight,high,913,synthetic_historical_offer,2026-04-02
+PH0808,CG0264,Dokki,Giza,A,1,8,day,low,424,synthetic_historical_offer,2026-02-09
+PH0809,CG0151,Faiyum,Faiyum,C,22,12,day,high,1101,synthetic_historical_offer,2026-08-14
+PH0810,CG0167,Alexandria East,Alexandria,B,9,6,day,low,257,synthetic_historical_offer,2026-10-20
+PH0811,CG0011,Sheikh Zayed,Giza,A,20,4,day,high,420,synthetic_historical_offer,2026-05-04
+PH0812,CG0132,Sheikh Zayed,Giza,A,10,6,day,medium,474,synthetic_historical_offer,2026-04-20
+PH0813,CG0102,Ain Shams,Cairo,B,21,6,overnight,medium,516,synthetic_historical_offer,2026-08-04
+PH0814,CG0044,Zagazig,Sharqia,B,3,4,overnight,low,250,synthetic_historical_offer,2026-04-24
+PH0815,CG0088,Heliopolis,Cairo,A,7,8,overnight,high,834,synthetic_historical_offer,2026-07-14
+PH0816,CG0052,Helwan,Cairo,B,8,4,overnight,medium,250,synthetic_historical_offer,2026-07-12
+PH0817,CG0184,Haram,Giza,B,19,12,night,medium,920,synthetic_historical_offer,2026-06-02
+PH0818,CG0021,Faiyum,Faiyum,C,14,24,overnight,medium,1901,synthetic_historical_offer,2026-11-04
+PH0819,CG0055,Shubra,Cairo,B,7,8,day,low,381,synthetic_historical_offer,2026-05-09
+PH0820,CG0055,Suez,Suez,B,9,6,night,low,250,synthetic_historical_offer,2026-12-10
+PH0821,CG0007,Zagazig,Sharqia,B,9,24,day,low,1064,synthetic_historical_offer,2026-01-23
+PH0822,CG0262,Tanta,Gharbia,B,12,6,day,medium,365,synthetic_historical_offer,2026-08-22
+PH0823,CG0104,6th of October,Giza,B,21,12,overnight,high,1237,synthetic_historical_offer,2026-05-26
+PH0824,CG0051,Ismailia,Ismailia,B,1,6,overnight,high,555,synthetic_historical_offer,2026-06-30
+PH0825,CG0138,10th of Ramadan,Sharqia,B,21,8,overnight,medium,682,synthetic_historical_offer,2026-04-10
+PH0826,CG0282,Faisal,Giza,B,13,8,overnight,high,764,synthetic_historical_offer,2026-11-03
+PH0827,CG0267,Minya,Minya,C,5,10,day,low,436,synthetic_historical_offer,2026-09-19
+PH0828,CG0194,Heliopolis,Cairo,A,21,24,day,high,2211,synthetic_historical_offer,2026-07-30
+PH0829,CG0201,Minya,Minya,C,4,12,day,medium,745,synthetic_historical_offer,2026-11-24
+PH0830,CG0290,10th of Ramadan,Sharqia,B,11,4,overnight,medium,348,synthetic_historical_offer,2026-06-24
+PH0831,CG0083,Suez,Suez,B,16,24,day,medium,1537,synthetic_historical_offer,2026-12-09
+PH0832,CG0167,Faisal,Giza,B,12,10,day,high,674,synthetic_historical_offer,2026-08-04
+PH0833,CG0161,Minya,Minya,C,19,6,day,high,415,synthetic_historical_offer,2026-02-23
+PH0834,CG0266,Tanta,Gharbia,B,20,8,night,medium,681,synthetic_historical_offer,2026-05-05
+PH0835,CG0054,Ain Shams,Cairo,B,17,12,day,low,575,synthetic_historical_offer,2026-02-11
+PH0836,CG0244,Suez,Suez,B,24,8,day,medium,492,synthetic_historical_offer,2026-05-17
+PH0837,CG0008,Alexandria West,Alexandria,B,13,24,overnight,medium,1854,synthetic_historical_offer,2026-09-26
+PH0838,CG0095,Shubra,Cairo,B,5,4,day,high,399,synthetic_historical_offer,2026-08-16
+PH0839,CG0232,Helwan,Cairo,B,21,24,overnight,low,1651,synthetic_historical_offer,2026-05-19
+PH0840,CG0206,Mohandessin,Giza,A,7,12,day,high,1056,synthetic_historical_offer,2026-07-12
+PH0841,CG0206,Shubra,Cairo,B,21,6,day,medium,434,synthetic_historical_offer,2026-11-19
+PH0842,CG0124,Faisal,Giza,B,23,4,overnight,low,302,synthetic_historical_offer,2026-05-11
+PH0843,CG0071,Minya,Minya,C,18,24,night,high,2156,synthetic_historical_offer,2026-08-01
+PH0844,CG0286,Zamalek,Cairo,A,9,24,overnight,low,1716,synthetic_historical_offer,2026-10-25
+PH0845,CG0011,Nasr City,Cairo,A,4,24,day,high,1917,synthetic_historical_offer,2026-01-20
+PH0846,CG0051,Zagazig,Sharqia,B,11,4,night,medium,250,synthetic_historical_offer,2026-08-21
+PH0847,CG0268,Nasr City,Cairo,A,5,24,day,medium,1719,synthetic_historical_offer,2026-04-23
+PH0848,CG0274,Tanta,Gharbia,B,25,4,night,low,250,synthetic_historical_offer,2026-07-21
+PH0849,CG0150,Ismailia,Ismailia,B,10,10,day,medium,669,synthetic_historical_offer,2026-07-21
+PH0850,CG0151,Haram,Giza,B,22,24,night,medium,1883,synthetic_historical_offer,2026-06-26
+PH0851,CG0154,Zagazig,Sharqia,B,6,8,night,medium,561,synthetic_historical_offer,2026-11-10
+PH0852,CG0180,Beni Suef,Beni Suef,C,4,4,overnight,high,372,synthetic_historical_offer,2026-10-31
+PH0853,CG0287,New Cairo,Cairo,A,16,4,overnight,medium,456,synthetic_historical_offer,2026-05-03
+PH0854,CG0045,Helwan,Cairo,B,19,10,night,high,869,synthetic_historical_offer,2026-09-22
+PH0855,CG0128,Heliopolis,Cairo,A,6,12,day,medium,751,synthetic_historical_offer,2026-08-04
+PH0856,CG0106,Tanta,Gharbia,B,5,10,night,medium,636,synthetic_historical_offer,2026-06-25
+PH0857,CG0180,Tanta,Gharbia,B,1,4,day,low,250,synthetic_historical_offer,2026-09-26
+PH0858,CG0273,Faisal,Giza,B,5,24,night,medium,1522,synthetic_historical_offer,2026-10-13
+PH0859,CG0191,Sheikh Zayed,Giza,A,22,12,night,high,1323,synthetic_historical_offer,2026-02-25
+PH0860,CG0218,New Cairo,Cairo,A,15,4,night,low,270,synthetic_historical_offer,2026-11-21
+PH0861,CG0196,Maadi,Cairo,A,11,4,night,high,398,synthetic_historical_offer,2026-10-18
+PH0862,CG0006,Nasr City,Cairo,A,3,24,overnight,high,2449,synthetic_historical_offer,2026-09-20
+PH0863,CG0205,Zamalek,Cairo,A,17,24,night,medium,2115,synthetic_historical_offer,2026-05-03
+PH0864,CG0266,Tanta,Gharbia,B,5,6,night,medium,358,synthetic_historical_offer,2026-07-06
+PH0865,CG0013,Dokki,Giza,A,16,8,overnight,medium,833,synthetic_historical_offer,2026-03-31
+PH0866,CG0129,Heliopolis,Cairo,A,0,10,day,low,600,synthetic_historical_offer,2026-07-01
+PH0867,CG0013,Beni Suef,Beni Suef,C,15,6,night,low,297,synthetic_historical_offer,2026-09-17
+PH0868,CG0106,Tanta,Gharbia,B,9,4,night,medium,250,synthetic_historical_offer,2026-07-24
+PH0869,CG0046,Dokki,Giza,A,8,4,overnight,low,310,synthetic_historical_offer,2026-10-25
+PH0870,CG0037,Minya,Minya,C,13,24,night,high,2085,synthetic_historical_offer,2026-02-20
+PH0871,CG0216,Zamalek,Cairo,A,13,4,day,medium,250,synthetic_historical_offer,2026-04-03
+PH0872,CG0194,10th of Ramadan,Sharqia,B,14,24,overnight,low,1559,synthetic_historical_offer,2026-11-24
+PH0873,CG0144,Mansoura,Dakahlia,B,15,4,overnight,high,343,synthetic_historical_offer,2026-03-13
+PH0874,CG0290,Zagazig,Sharqia,B,13,10,night,high,918,synthetic_historical_offer,2026-04-09
+PH0875,CG0283,Zamalek,Cairo,A,21,8,overnight,low,696,synthetic_historical_offer,2026-11-03
+PH0876,CG0086,Faisal,Giza,B,11,8,day,high,647,synthetic_historical_offer,2026-10-30
+PH0877,CG0123,Heliopolis,Cairo,A,0,4,overnight,medium,279,synthetic_historical_offer,2026-12-03
+PH0878,CG0196,Sheikh Zayed,Giza,A,7,8,overnight,high,826,synthetic_historical_offer,2026-08-04
+PH0879,CG0015,Faisal,Giza,B,13,8,night,low,534,synthetic_historical_offer,2026-08-14
+PH0880,CG0252,Maadi,Cairo,A,0,4,day,high,302,synthetic_historical_offer,2026-01-25
+PH0881,CG0251,Haram,Giza,B,3,12,overnight,high,1051,synthetic_historical_offer,2026-06-29
+PH0882,CG0279,Minya,Minya,C,23,6,overnight,low,423,synthetic_historical_offer,2026-11-19
+PH0883,CG0094,Mansoura,Dakahlia,B,6,12,overnight,high,992,synthetic_historical_offer,2026-04-11
+PH0884,CG0062,Faisal,Giza,B,15,6,day,medium,369,synthetic_historical_offer,2026-03-30
+PH0885,CG0160,Minya,Minya,C,11,24,overnight,medium,1772,synthetic_historical_offer,2026-10-15
+PH0886,CG0115,Zagazig,Sharqia,B,8,8,day,medium,438,synthetic_historical_offer,2026-04-20
+PH0887,CG0159,Faisal,Giza,B,5,12,night,medium,749,synthetic_historical_offer,2026-12-08
+PH0888,CG0122,Minya,Minya,C,25,4,overnight,medium,338,synthetic_historical_offer,2026-06-19
+PH0889,CG0055,Helwan,Cairo,B,18,12,night,medium,835,synthetic_historical_offer,2026-09-07
+PH0890,CG0057,6th of October,Giza,B,7,24,day,high,1697,synthetic_historical_offer,2026-03-26
+PH0891,CG0040,Alexandria West,Alexandria,B,23,10,overnight,low,750,synthetic_historical_offer,2026-10-18
+PH0892,CG0275,Nasr City,Cairo,A,25,10,overnight,high,1123,synthetic_historical_offer,2026-12-02
+PH0893,CG0166,Nasr City,Cairo,A,2,24,night,high,2163,synthetic_historical_offer,2026-03-20
+PH0894,CG0233,Suez,Suez,B,3,6,overnight,low,267,synthetic_historical_offer,2026-05-02
+PH0895,CG0298,Faisal,Giza,B,21,24,day,high,1959,synthetic_historical_offer,2026-08-07
+PH0896,CG0182,Sheikh Zayed,Giza,A,2,10,day,high,790,synthetic_historical_offer,2026-07-05
+PH0897,CG0129,Ain Shams,Cairo,B,2,4,night,high,250,synthetic_historical_offer,2026-06-30
+PH0898,CG0083,Beni Suef,Beni Suef,C,21,12,day,high,942,synthetic_historical_offer,2026-04-26
+PH0899,CG0065,Faisal,Giza,B,21,8,day,medium,508,synthetic_historical_offer,2026-11-03
+PH0900,CG0123,Faiyum,Faiyum,C,9,6,overnight,medium,452,synthetic_historical_offer,2026-08-21
+PH0901,CG0162,Heliopolis,Cairo,A,19,6,overnight,low,445,synthetic_historical_offer,2026-09-25
+PH0902,CG0187,Alexandria East,Alexandria,B,13,8,day,low,420,synthetic_historical_offer,2026-02-11
+PH0903,CG0079,Mohandessin,Giza,A,17,8,overnight,high,990,synthetic_historical_offer,2026-08-23
+PH0904,CG0028,6th of October,Giza,B,20,12,overnight,high,1296,synthetic_historical_offer,2026-06-27
+PH0905,CG0121,10th of Ramadan,Sharqia,B,12,10,overnight,low,649,synthetic_historical_offer,2026-05-07
+PH0906,CG0295,Suez,Suez,B,7,10,night,high,760,synthetic_historical_offer,2026-11-27
+PH0907,CG0191,Alexandria East,Alexandria,B,5,12,day,low,444,synthetic_historical_offer,2026-02-01
+PH0908,CG0130,Tanta,Gharbia,B,22,6,night,medium,507,synthetic_historical_offer,2026-08-26
+PH0909,CG0220,Minya,Minya,C,2,6,overnight,medium,383,synthetic_historical_offer,2026-04-23
+PH0910,CG0041,Ismailia,Ismailia,B,0,10,night,low,485,synthetic_historical_offer,2026-09-12
+PH0911,CG0088,Minya,Minya,C,15,12,overnight,high,1150,synthetic_historical_offer,2026-02-23
+PH0912,CG0008,Dokki,Giza,A,4,8,overnight,low,527,synthetic_historical_offer,2026-02-05
+PH0913,CG0141,New Cairo,Cairo,A,14,24,overnight,low,1777,synthetic_historical_offer,2026-04-09
+PH0914,CG0033,Heliopolis,Cairo,A,21,6,overnight,low,456,synthetic_historical_offer,2026-10-22
+PH0915,CG0003,Ismailia,Ismailia,B,14,12,night,medium,791,synthetic_historical_offer,2026-08-22
+PH0916,CG0063,10th of Ramadan,Sharqia,B,18,24,overnight,low,1555,synthetic_historical_offer,2026-06-04
+PH0917,CG0186,Dokki,Giza,A,16,24,night,medium,2106,synthetic_historical_offer,2026-11-17
+PH0918,CG0219,Alexandria East,Alexandria,B,20,12,night,high,1072,synthetic_historical_offer,2026-12-01
+PH0919,CG0164,Ismailia,Ismailia,B,4,24,night,high,1851,synthetic_historical_offer,2026-10-05
+PH0920,CG0103,Zamalek,Cairo,A,17,10,night,medium,996,synthetic_historical_offer,2026-01-21
+PH0921,CG0189,Heliopolis,Cairo,A,6,4,overnight,high,326,synthetic_historical_offer,2026-06-11
+PH0922,CG0272,Zamalek,Cairo,A,11,24,night,medium,2049,synthetic_historical_offer,2026-03-02
+PH0923,CG0020,Mansoura,Dakahlia,B,15,10,overnight,medium,796,synthetic_historical_offer,2026-01-11
+PH0924,CG0261,Ismailia,Ismailia,B,24,10,day,medium,699,synthetic_historical_offer,2026-10-21
+PH0925,CG0145,Suez,Suez,B,17,4,overnight,medium,260,synthetic_historical_offer,2026-09-07
+PH0926,CG0117,Nasr City,Cairo,A,1,4,night,high,404,synthetic_historical_offer,2026-06-30
+PH0927,CG0116,Minya,Minya,C,18,8,night,high,784,synthetic_historical_offer,2026-11-18
+PH0928,CG0060,Haram,Giza,B,10,10,day,medium,579,synthetic_historical_offer,2026-12-04
+PH0929,CG0076,Mansoura,Dakahlia,B,10,6,overnight,low,360,synthetic_historical_offer,2026-09-29
+PH0930,CG0279,Ain Shams,Cairo,B,9,6,night,high,502,synthetic_historical_offer,2026-08-10
+PH0931,CG0142,Maadi,Cairo,A,19,10,day,medium,834,synthetic_historical_offer,2026-10-29
+PH0932,CG0177,Mansoura,Dakahlia,B,4,10,day,high,789,synthetic_historical_offer,2026-03-16
+PH0933,CG0106,6th of October,Giza,B,1,24,day,medium,1169,synthetic_historical_offer,2026-09-10
+PH0934,CG0097,Heliopolis,Cairo,A,6,24,night,low,1495,synthetic_historical_offer,2026-02-26
+PH0935,CG0007,Suez,Suez,B,22,4,overnight,high,397,synthetic_historical_offer,2026-09-06
+PH0936,CG0164,Heliopolis,Cairo,A,13,12,night,medium,918,synthetic_historical_offer,2026-03-16
+PH0937,CG0205,Mohandessin,Giza,A,9,12,night,high,1164,synthetic_historical_offer,2026-05-16
+PH0938,CG0076,Helwan,Cairo,B,14,8,day,medium,501,synthetic_historical_offer,2026-05-07
+PH0939,CG0089,Shubra,Cairo,B,8,10,night,high,790,synthetic_historical_offer,2026-10-26
+PH0940,CG0264,Faisal,Giza,B,16,6,night,low,311,synthetic_historical_offer,2026-09-20
+PH0941,CG0130,Zagazig,Sharqia,B,18,4,overnight,high,328,synthetic_historical_offer,2026-01-23
+PH0942,CG0227,Helwan,Cairo,B,24,24,day,low,1394,synthetic_historical_offer,2026-07-04
+PH0943,CG0105,Maadi,Cairo,A,14,24,overnight,low,1801,synthetic_historical_offer,2026-11-28
+PH0944,CG0006,Heliopolis,Cairo,A,2,6,night,low,345,synthetic_historical_offer,2026-02-02
+PH0945,CG0081,Haram,Giza,B,2,12,day,medium,741,synthetic_historical_offer,2026-09-03
+PH0946,CG0268,Mohandessin,Giza,A,11,8,day,medium,549,synthetic_historical_offer,2026-07-21
+PH0947,CG0204,Zamalek,Cairo,A,25,12,day,high,1193,synthetic_historical_offer,2026-01-03
+PH0948,CG0133,Heliopolis,Cairo,A,8,6,night,low,445,synthetic_historical_offer,2026-04-17
+PH0949,CG0164,Heliopolis,Cairo,A,5,24,night,medium,1982,synthetic_historical_offer,2026-01-05
+PH0950,CG0074,Ismailia,Ismailia,B,7,24,day,medium,1389,synthetic_historical_offer,2026-06-21
+PH0951,CG0078,Ain Shams,Cairo,B,18,8,overnight,medium,589,synthetic_historical_offer,2026-04-11
+PH0952,CG0156,Alexandria East,Alexandria,B,17,24,overnight,medium,1951,synthetic_historical_offer,2026-09-16
+PH0953,CG0282,Mohandessin,Giza,A,16,10,night,high,1022,synthetic_historical_offer,2026-01-28
+PH0954,CG0049,Mansoura,Dakahlia,B,22,24,day,medium,1627,synthetic_historical_offer,2026-01-30
+PH0955,CG0194,Suez,Suez,B,9,4,day,medium,250,synthetic_historical_offer,2026-10-10
+PH0956,CG0151,Shubra,Cairo,B,22,24,day,medium,1718,synthetic_historical_offer,2026-01-13
+PH0957,CG0269,Helwan,Cairo,B,0,24,day,high,1599,synthetic_historical_offer,2026-08-13
+PH0958,CG0178,Mohandessin,Giza,A,2,12,day,high,983,synthetic_historical_offer,2026-01-14
+PH0959,CG0121,Faiyum,Faiyum,C,9,4,overnight,low,254,synthetic_historical_offer,2026-09-27
+PH0960,CG0192,Helwan,Cairo,B,19,10,night,low,571,synthetic_historical_offer,2026-10-01
+PH0961,CG0251,Ismailia,Ismailia,B,15,12,day,low,625,synthetic_historical_offer,2026-01-17
+PH0962,CG0279,Ain Shams,Cairo,B,4,12,day,low,523,synthetic_historical_offer,2026-06-23
+PH0963,CG0027,Suez,Suez,B,23,12,overnight,low,826,synthetic_historical_offer,2026-05-26
+PH0964,CG0040,Maadi,Cairo,A,10,12,night,medium,1026,synthetic_historical_offer,2026-03-26
+PH0965,CG0153,Minya,Minya,C,22,10,overnight,low,752,synthetic_historical_offer,2026-02-06
+PH0966,CG0085,Zagazig,Sharqia,B,7,10,overnight,low,480,synthetic_historical_offer,2026-01-02
+PH0967,CG0193,Ain Shams,Cairo,B,16,6,day,low,311,synthetic_historical_offer,2026-04-30
+PH0968,CG0135,Haram,Giza,B,0,4,overnight,high,387,synthetic_historical_offer,2026-06-24
+PH0969,CG0221,Haram,Giza,B,1,6,day,high,464,synthetic_historical_offer,2026-11-17
+PH0970,CG0133,Zagazig,Sharqia,B,20,24,overnight,medium,2131,synthetic_historical_offer,2026-04-03
+PH0971,CG0073,Tanta,Gharbia,B,9,12,overnight,low,671,synthetic_historical_offer,2026-06-05
+PH0972,CG0224,Zagazig,Sharqia,B,13,24,overnight,low,1412,synthetic_historical_offer,2026-09-20
+PH0973,CG0018,Faiyum,Faiyum,C,21,6,day,medium,283,synthetic_historical_offer,2026-09-01
+PH0974,CG0037,Minya,Minya,C,23,4,overnight,medium,345,synthetic_historical_offer,2026-11-28
+PH0975,CG0004,Minya,Minya,C,25,24,night,low,1585,synthetic_historical_offer,2026-11-08
+PH0976,CG0100,Alexandria East,Alexandria,B,13,4,day,high,377,synthetic_historical_offer,2026-06-21
+PH0977,CG0062,Alexandria East,Alexandria,B,7,10,night,medium,591,synthetic_historical_offer,2026-08-16
+PH0978,CG0178,Alexandria West,Alexandria,B,7,8,overnight,medium,554,synthetic_historical_offer,2026-03-10
+PH0979,CG0059,Sheikh Zayed,Giza,A,16,6,night,medium,480,synthetic_historical_offer,2026-04-07
+PH0980,CG0048,Maadi,Cairo,A,21,12,overnight,medium,1163,synthetic_historical_offer,2026-06-25
+PH0981,CG0210,Nasr City,Cairo,A,9,4,day,low,291,synthetic_historical_offer,2026-08-15
+PH0982,CG0082,Suez,Suez,B,18,4,overnight,low,254,synthetic_historical_offer,2026-07-17
+PH0983,CG0128,Zagazig,Sharqia,B,0,10,night,high,729,synthetic_historical_offer,2026-12-13
+PH0984,CG0195,Mansoura,Dakahlia,B,11,4,night,high,328,synthetic_historical_offer,2026-05-09
+PH0985,CG0142,Beni Suef,Beni Suef,C,23,12,night,high,1125,synthetic_historical_offer,2026-11-08
+PH0986,CG0219,Maadi,Cairo,A,21,24,overnight,high,2853,synthetic_historical_offer,2026-06-09
+PH0987,CG0036,10th of Ramadan,Sharqia,B,8,24,day,low,1117,synthetic_historical_offer,2026-07-07
+PH0988,CG0186,Shubra,Cairo,B,14,6,overnight,high,531,synthetic_historical_offer,2026-04-06
+PH0989,CG0287,Suez,Suez,B,12,8,overnight,high,750,synthetic_historical_offer,2026-09-25
+PH0990,CG0296,Tanta,Gharbia,B,12,24,night,high,2025,synthetic_historical_offer,2026-06-29
+PH0991,CG0225,Ain Shams,Cairo,B,19,10,overnight,low,713,synthetic_historical_offer,2026-01-10
+PH0992,CG0218,Haram,Giza,B,21,6,overnight,high,704,synthetic_historical_offer,2026-08-03
+PH0993,CG0198,Maadi,Cairo,A,25,10,night,high,1063,synthetic_historical_offer,2026-07-14
+PH0994,CG0132,Ismailia,Ismailia,B,10,8,night,medium,465,synthetic_historical_offer,2026-05-23
+PH0995,CG0169,Heliopolis,Cairo,A,16,10,night,low,705,synthetic_historical_offer,2026-11-18
+PH0996,CG0058,Mohandessin,Giza,A,0,12,overnight,high,1269,synthetic_historical_offer,2026-02-11
+PH0997,CG0124,Faiyum,Faiyum,C,24,24,overnight,medium,2108,synthetic_historical_offer,2026-09-05
+PH0998,CG0031,Dokki,Giza,A,4,10,night,high,917,synthetic_historical_offer,2026-01-01
+PH0999,CG0136,Tanta,Gharbia,B,18,10,overnight,high,984,synthetic_historical_offer,2026-12-12
+PH1000,CG0259,Haram,Giza,B,6,12,overnight,high,1086,synthetic_historical_offer,2026-10-19

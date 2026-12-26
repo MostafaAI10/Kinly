@@ -1,0 +1,11 @@
+{
+  "defaults": {
+    "caregiver_experience_years": 13.0,
+    "certification_count": 1.0
+  },
+  "hours_seen": [
+    2.0,
+    24.0
+  ],
+  "mean_hours": 9.0036
+}
