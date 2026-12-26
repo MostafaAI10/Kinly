@@ -17,7 +17,7 @@ Suggests a fair **low / median / high** fee (EGP per shift) for a care request a
 | Range coverage | 80.4% (target 80%) |
 | Average range width | about 126 EGP |
 
-Known weak spot: 24h shifts (rare in the data) have lower coverage. Details are in the notebook (sections 8 and 12).
+Known limitation: on the test set, 24h shifts show lower coverage (65%), but there are only 40 such requests. A larger cross-validated check on 245 24h requests gives about 79%, so this is likely small-sample noise. Recheck with real data. Details are in the notebook (sections 8 and 12).
 
 ## Folder structure
 ```text
