@@ -1,16 +1,14 @@
 {
-  "dataset_version": "1.0.0",
-  "random_seed": 20261218,
-  "canonical_root": "datasets/",
-  "line_endings": "LF",
+  "dataset_version": "1.1.0",
+  "seed": 20261218,
   "sha256": {
     "fee_recommendation/area_pricing.csv": "221cc58a96a2d6e23a2dad654948c9c4602f9e2f816dec4a1e8c8f3454b7595c",
     "fee_recommendation/caregiver_pricing_history.csv": "20afca48998945f3366c5ca585be36aa11d48fea445274b38ef77147fc0e06df",
     "fee_recommendation/fee_requests.csv": "0ad52d87fc7e4136c744219585a683fbf593143936953deda2b6591d2b74c77c",
     "handoff/care_files.csv": "22103132956ee91ec9abce5bb17265365a04be49ece7e8e42e00c10c540fee4f",
-    "handoff/handoff_evaluations.csv": "7241198dda64446165bcb18a86e4481ef3716eb6cb9c257f74c7508a75a0f9c3",
-    "handoff/medication_records.csv": "51ef19fb91fcdbeeb9bf3ed539564ed2763fd9b63b7388c974c103bd3890f7b4",
-    "handoff/visit_notes.csv": "20403f48ffb26e0aa62c8c5f9249e202101b6a7e5a9810adb5acdc8463831a83",
+    "handoff/handoff_evaluations.csv": "0aab665082d44a875aae25feff6133fd962573d0a85a67d7c93827201cf7e24a",
+    "handoff/medication_records.csv": "e1c42f0c3648d68b0b79e8ab41cc86fff9a3dd825c4da8fe3f42c52a3afceec8",
+    "handoff/visit_notes.csv": "2531d67083ad27bada8d5c3c8755894645ce7d00c2a1d08b647a4a0fde2d17c9",
     "matching/care_requests.csv": "57d9f6870cf5f31803ae5f49f60d2f1a122887ba5e459e0efdbb7be9517cf90e",
     "matching/caregivers.csv": "c2c2c43c0d517c32c9a87d45702243c4071f19ce3b482fa86405ff08d15479bd",
     "matching/matching_pairs.csv": "c7320c146f249fecce505d73cdd84bb79a35d28ab174412413e16f1721ca3dcd"

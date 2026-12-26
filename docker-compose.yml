@@ -111,6 +111,25 @@ services:
     networks:
       - kinly_net
 
+  handoff:
+    build:
+      context: ./ai-services/handoff-summary
+      dockerfile: Dockerfile
+    container_name: kinly-handoff
+    profiles: ["handoff-llm"]
+    restart: unless-stopped
+    environment:
+      KINLY_DATASET_PATH: /datasets
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-gpt-4o-mini}
+      LLM_BASE_URL: ${LLM_API_BASE_URL:-}
+    volumes:
+      - ./datasets:/datasets:ro
+    ports:
+      - "${HANDOFF_PORT:-8002}:8000"
+    networks:
+      - kinly_net
+
   backend:
     build:
       context: .
