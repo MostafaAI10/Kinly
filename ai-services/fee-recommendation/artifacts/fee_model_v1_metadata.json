@@ -1,0 +1,83 @@
+{
+  "name": "fee_recommendation",
+  "version": "1.0.0",
+  "approach": "LightGBM quantile regression on EGP/hour (alphas 0.1/0.5/0.9) + conformal calibration (CQR)",
+  "artifact_file": "fee_model_v1.joblib",
+  "artifact_sha256": "dd04a47672df46ddf9fa93013f2822cbda35ff80c6f2453acf390f41db79c1c4",
+  "training_data": {
+    "file": "fee_requests.csv",
+    "canonical_path": "datasets/fee_recommendation/",
+    "rows": 5000,
+    "label_source": "synthetic_pricing_function_v1",
+    "note": "synthetic EGP estimates, not verified market prices",
+    "dataset_version": "1.0.0",
+    "data_card": "datasets/metadata/data_card.json (canonical copy of Datasets branch v1.0.0)",
+    "sha256": {
+      "fee_requests.csv": "0ad52d87fc7e4136c744219585a683fbf593143936953deda2b6591d2b74c77c",
+      "area_pricing.csv": "221cc58a96a2d6e23a2dad654948c9c4602f9e2f816dec4a1e8c8f3454b7595c",
+      "caregiver_pricing_history.csv": "20afca48998945f3366c5ca585be36aa11d48fea445274b38ef77147fc0e06df"
+    },
+    "note_canonical_formatting": "Canonical datasets/fee_recommendation/fee_requests.csv has identical numeric values to the branch copy (307 rows differed only in integer vs .0 text formatting)."
+  },
+  "feature_schema": {
+    "features": [
+      "hours_per_shift",
+      "shift_type_code",
+      "care_complexity_score",
+      "medication_count",
+      "specialized_skill_required",
+      "caregiver_experience_years",
+      "certification_count",
+      "urgency_code",
+      "area_tier_code"
+    ],
+    "version": "1.0"
+  },
+  "params": {
+    "low": {
+      "learning_rate": 0.03,
+      "num_leaves": 7,
+      "trees": 735
+    },
+    "median": {
+      "learning_rate": 0.03,
+      "num_leaves": 7,
+      "trees": 623
+    },
+    "high": {
+      "learning_rate": 0.1,
+      "num_leaves": 7,
+      "trees": 262
+    }
+  },
+  "calibration": {
+    "qhat_egp_per_hour": 0.917,
+    "target_coverage": 0.8
+  },
+  "created": "2026-12-19",
+  "evaluation_test": {
+    "baseline_mae": 95.5,
+    "model_mae": 39.34,
+    "model_mape_pct": 5.08,
+    "coverage_raw_pct": 71.6,
+    "coverage_calibrated_pct": 80.4,
+    "avg_width_egp": 125.7
+  },
+  "runtime": {
+    "python": "3.12",
+    "lightgbm": "4.6.0",
+    "scikit-learn": "1.6.1",
+    "shap": "0.54.1",
+    "joblib": "1.6.0",
+    "pandas": "2.3.3",
+    "numpy": "2.1.3",
+    "trained_with": {
+      "python": "3.13.18",
+      "lightgbm": "4.6.0",
+      "scikit-learn": "1.6.1",
+      "shap": "0.54.1",
+      "pandas": "2.3.3",
+      "numpy": "2.1.3"
+    }
+  }
+}

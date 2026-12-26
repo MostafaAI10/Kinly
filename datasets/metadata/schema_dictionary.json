@@ -1,0 +1,60 @@
+{
+  "matching/caregivers.csv": {
+    "primary_key": "caregiver_id",
+    "description": "Synthetic caregiver profile and eligibility attributes."
+  },
+  "matching/care_requests.csv": {
+    "primary_key": "request_id",
+    "foreign_keys": [
+      "care_file_id (synthetic matching seed reference)"
+    ],
+    "description": "Synthetic care requests and matching features; split grouped by request."
+  },
+  "matching/matching_pairs.csv": {
+    "primary_key": "request_id + caregiver_id",
+    "foreign_keys": [
+      "request_id -> care_requests.request_id",
+      "caregiver_id -> caregivers.caregiver_id"
+    ],
+    "description": "Candidate pair features and noisy ordinal relevance label."
+  },
+  "handoff/care_files.csv": {
+    "primary_key": "care_file_id",
+    "description": "Pseudonymous synthetic care-file context; no direct identifiers."
+  },
+  "handoff/visit_notes.csv": {
+    "primary_key": "visit_note_id",
+    "foreign_keys": [
+      "care_file_id -> care_files.care_file_id"
+    ],
+    "description": "Synthetic bilingual visit observations with source IDs."
+  },
+  "handoff/medication_records.csv": {
+    "primary_key": "medication_record_id",
+    "foreign_keys": [
+      "care_file_id -> care_files.care_file_id",
+      "source_note_id -> visit_notes.visit_note_id"
+    ],
+    "description": "Generic placeholder medication records; not real prescriptions."
+  },
+  "handoff/handoff_evaluations.csv": {
+    "primary_key": "evaluation_id",
+    "foreign_keys": [
+      "care_file_id -> care_files.care_file_id",
+      "source_note_ids -> visit_notes.visit_note_id (semicolon-separated)"
+    ],
+    "description": "Synthetic evaluation examples; rubric targets are not expert annotations."
+  },
+  "fee_recommendation/fee_requests.csv": {
+    "primary_key": "fee_request_id",
+    "description": "Synthetic fee features and regression targets, all EGP."
+  },
+  "fee_recommendation/area_pricing.csv": {
+    "primary_key": "area_pricing_id",
+    "description": "Synthetic quarterly area median baselines; not market observations."
+  },
+  "fee_recommendation/caregiver_pricing_history.csv": {
+    "primary_key": "pricing_history_id",
+    "description": "Synthetic historical offer examples."
+  }
+}

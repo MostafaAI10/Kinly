@@ -36,6 +36,7 @@ COPY --from=builder /opt/venv /opt/venv
 COPY alembic.ini /app/alembic.ini
 COPY backend /app/backend
 COPY database /app/database
+COPY datasets /app/datasets
 COPY docker/backend/entrypoint.sh /entrypoint.sh
 
 # Normalize line endings (Windows checkout safety) & set non-root ownership

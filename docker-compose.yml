@@ -64,10 +64,50 @@ services:
       MINIO_ROOT_USER: ${S3_ACCESS_KEY:-kinly_minio_admin}
       MINIO_ROOT_PASSWORD: ${S3_SECRET_KEY:-kinly_minio_secret_change_me}
     ports:
-      - "9000:9000"
-      - "9001:9001"
+      - "${MINIO_API_PORT:-9000}:9000"
+      - "${MINIO_CONSOLE_PORT:-9001}:9001"
     volumes:
       - kinly_minio_data:/data
+    networks:
+      - kinly_net
+
+  matching:
+    build:
+      context: ./ai-services/caregiver-matching
+      dockerfile: Dockerfile
+    container_name: kinly-matching
+    restart: unless-stopped
+    environment:
+      ML_INTERNAL_API_KEY: ${ML_INTERNAL_API_KEY:-kinly_internal_ml_dev_key}
+      ALLOW_UNAUTHENTICATED: "0"
+    ports:
+      - "${MATCHING_PORT:-8001}:8001"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 15s
+    networks:
+      - kinly_net
+
+  fee:
+    build:
+      context: ./ai-services/fee-recommendation
+      dockerfile: Dockerfile
+    container_name: kinly-fee
+    restart: unless-stopped
+    environment:
+      ML_INTERNAL_API_KEY: ${ML_INTERNAL_API_KEY:-kinly_internal_ml_dev_key}
+      ALLOW_UNAUTHENTICATED: "0"
+    ports:
+      - "${FEE_PORT:-8003}:8003"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8003/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 15s
     networks:
       - kinly_net
 
@@ -84,6 +124,10 @@ services:
         condition: service_healthy
       minio:
         condition: service_started
+      matching:
+        condition: service_healthy
+      fee:
+        condition: service_healthy
     environment:
       APP_NAME: ${APP_NAME:-Kinly API}
       APP_ENV: ${APP_ENV:-development}
@@ -109,9 +153,11 @@ services:
       S3_VERIFICATION_BUCKET: ${S3_VERIFICATION_BUCKET:-kinly-verification-docs}
       S3_PRESIGNED_URL_EXPIRES_SECONDS: ${S3_PRESIGNED_URL_EXPIRES_SECONDS:-300}
       RETENTION_DELETE_VERIFICATION_DOCS_ON_FINAL_DECISION: ${RETENTION_DELETE_VERIFICATION_DOCS_ON_FINAL_DECISION:-true}
-      MATCHING_SERVICE_URL: ${MATCHING_SERVICE_URL:-}
+      # Connected to internal ML microservices by default; pass empty string to force baseline fallback
+      MATCHING_SERVICE_URL: ${MATCHING_SERVICE_URL-http://matching:8001}
+      FEE_SERVICE_URL: ${FEE_SERVICE_URL-http://fee:8003}
+      # Handoff stays on built-in grounded extractive fallback unless an external service/LLM is configured
       HANDOFF_SERVICE_URL: ${HANDOFF_SERVICE_URL:-}
-      FEE_SERVICE_URL: ${FEE_SERVICE_URL:-}
       ML_INTERNAL_API_KEY: ${ML_INTERNAL_API_KEY:-kinly_internal_ml_dev_key}
       LLM_API_BASE_URL: ${LLM_API_BASE_URL:-}
       LLM_API_KEY: ${LLM_API_KEY:-}
@@ -125,6 +171,26 @@ services:
       timeout: 5s
       retries: 10
       start_period: 15s
+    networks:
+      - kinly_net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: kinly-frontend
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "${FRONTEND_PORT:-3000}:3000"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3000/"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
     networks:
       - kinly_net
 

@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import uuid
-from datetime import UTC, datetime, time
+from datetime import UTC, datetime, time, timedelta
 
 from fastapi import APIRouter, Query, Request, status
 from sqlalchemy import and_, func, or_, select, update
@@ -547,7 +547,64 @@ async def accept_offer(
             message_ar="يمكن قبول العروض المعلقة فقط.",
         )
 
+    # Lock caregiver profile row to prevent cross-request overlapping double-bookings (Step 8)
+    winning_cg = (
+        await db.execute(
+            select(CaregiverProfile).where(CaregiverProfile.id == offer.caregiver_id).with_for_update()
+        )
+    ).scalar_one_or_none()
+    if winning_cg is None or winning_cg.verification_status != "verified":
+        raise AppError(
+            status_code=status.HTTP_409_CONFLICT,
+            code="caregiver_unavailable",
+            message="Selected caregiver is no longer verified or available.",
+            message_ar="مقدم الرعاية المختار لم يعد موثقًا أو متاحًا.",
+        )
+
     now = datetime.now(UTC)
+
+    # Compute exact booking & time-limited care-file access window (Step 8):
+    # Future-dated requests MUST NOT grant immediate care-file access before start_date!
+    req_start = datetime.combine(care_req.start_date, time.min, tzinfo=UTC)
+    req_end = datetime.combine(care_req.end_date, time(23, 59, 59), tzinfo=UTC)
+    if care_req.start_date > now.date():
+        start_at = req_start
+        end_at = req_end
+    else:
+        start_at = now
+        end_at = max(req_end, now + timedelta(hours=max(1, care_req.hours_per_shift)))
+
+    # Block overlapping active bookings for this caregiver across ANY care request (Step 8)
+    overlap = (
+        await db.execute(
+            select(Booking).where(
+                Booking.caregiver_id == offer.caregiver_id,
+                Booking.status.in_(("confirmed", "in_progress")),
+                Booking.start_at < end_at,
+                Booking.end_at > start_at,
+            )
+        )
+    ).scalar_one_or_none()
+    if overlap is not None:
+        raise AppError(
+            status_code=status.HTTP_409_CONFLICT,
+            code="caregiver_schedule_conflict",
+            message="This caregiver already has an overlapping confirmed or active booking in the requested period.",
+            message_ar="لدى مقدم الرعاية هذا حجز مؤكد أو نشط يتعارض مع الفترة المطلوبة.",
+            details={
+                "conflicting_booking_id": str(overlap.id),
+                "conflict_start_at": overlap.start_at.isoformat(),
+                "conflict_end_at": overlap.end_at.isoformat(),
+            },
+        )
+
+    # Preserve caregiver's proposed_schedule on the confirmed booking (Step 8)
+    agreed_schedule = (
+        offer.proposed_schedule.strip()
+        if offer.proposed_schedule and offer.proposed_schedule.strip()
+        else f"{', '.join(care_req.requested_days)} · {care_req.requested_shift_type} ({care_req.hours_per_shift}h/shift)"
+    )
+
     offer.status = "accepted"
     offer.responded_at = now
     care_req.status = "matched"
@@ -570,14 +627,6 @@ async def accept_offer(
         other.status = "declined"
         other.responded_at = now
 
-    # Compute booking & time-limited access window (start immediately or on start_date -> end of end_date)
-    req_start = datetime.combine(care_req.start_date, time.min, tzinfo=UTC)
-    req_end = datetime.combine(care_req.end_date, time(23, 59, 59), tzinfo=UTC)
-    start_at = min(now, req_start)
-    end_at = max(req_end, now.replace(hour=23, minute=59, second=59))
-    if end_at <= start_at:
-        end_at = datetime.fromtimestamp(start_at.timestamp() + 86400, tz=UTC)
-
     booking = Booking(
         request_id=care_req.id,
         offer_id=offer.id,
@@ -587,12 +636,13 @@ async def accept_offer(
         start_at=start_at,
         end_at=end_at,
         agreed_rate_egp=offer.rate_egp,
+        agreed_schedule=agreed_schedule,
         status="confirmed",
     )
     db.add(booking)
     await db.flush()
 
-    # Grant time-limited case-based access to the care file (Section 9.3 #3 & 11.1)
+    # Grant time-limited case-based access strictly for [start_at, end_at] (Section 9.3 #3 & Step 8)
     grant = CareFileAccessGrant(
         care_file_id=care_req.care_file_id,
         caregiver_id=offer.caregiver_id,
@@ -646,19 +696,25 @@ async def accept_offer(
         )
     )
 
-    winning_cg = await db.get(CaregiverProfile, offer.caregiver_id)
-    if winning_cg is not None:
-        await notify_user(
-            db,
-            user_id=winning_cg.user_id,
-            notification_type="offer_accepted",
-            title_en="Offer Accepted — Booking Confirmed",
-            title_ar="تم قبول عرضك وتأكيد الحجز",
-            body_en="Your offer was accepted. You now have time-limited access to the care file and can generate a handoff summary.",
-            body_ar="تم قبول عرضك. لديك الآن صلاحية محددة المدة للوصول إلى ملف الرعاية وإنشاء ملخص التسليم.",
-            entity_type="booking",
-            entity_id=booking.id,
-        )
+    await notify_user(
+        db,
+        user_id=winning_cg.user_id,
+        notification_type="offer_accepted",
+        title_en="Offer Accepted — Booking Confirmed",
+        title_ar="تم قبول عرضك وتأكيد الحجز",
+        body_en=(
+            "Your offer was accepted. Care-file access is scheduled for the confirmed booking window."
+            if care_req.start_date > now.date()
+            else "Your offer was accepted. You now have time-limited access to the care file and can generate a handoff summary."
+        ),
+        body_ar=(
+            "تم قبول عرضك. ستُفعل صلاحية الوصول إلى ملف الرعاية تلقائيًا عند بدء موعد الحجز."
+            if care_req.start_date > now.date()
+            else "تم قبول عرضك. لديك الآن صلاحية محددة المدة للوصول إلى ملف الرعاية وإنشاء ملخص التسليم."
+        ),
+        entity_type="booking",
+        entity_id=booking.id,
+    )
 
     for other in other_offers:
         other_cg = await db.get(CaregiverProfile, other.caregiver_id)
@@ -698,6 +754,7 @@ async def accept_offer(
         booking=BookingOut.model_validate(booking),
         offer=OfferOut.model_validate(offer),
         access_grant_id=grant.id,
+        access_starts_at=start_at,
         access_expires_at=end_at,
         conversation_id=conv.id,
     )

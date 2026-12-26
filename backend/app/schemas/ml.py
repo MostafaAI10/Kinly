@@ -36,10 +36,11 @@ class MatchCandidateResult(BaseModel):
 class MatchResponse(BaseModel):
     care_request_id: uuid.UUID
     model_version: str
-    source_mode: Literal["external_service", "baseline_fallback"]
+    source_mode: Literal["external_service", "external_rule_fallback", "baseline_fallback"]
     eligible_count: int
     total_verified_evaluated: int
     disclaimer: str
+    fallback_reason: str | None = None
     results: list[MatchCandidateResult]
 
 
@@ -141,6 +142,8 @@ class PriceResponse(BaseModel):
     compared_amount_egp: float | None = None
     area_median_baseline_egp: float | None = None
     drivers: list[PriceDriver]
+    notes: list[str] = Field(default_factory=list)
     model_version: str
-    source_mode: Literal["external_service", "baseline_fallback"]
+    source_mode: Literal["external_service", "external_rule_fallback", "baseline_fallback"]
+    fallback_reason: str | None = None
     disclaimer: str

@@ -112,6 +112,7 @@ class BookingOut(ORMModel):
     start_at: datetime
     end_at: datetime
     agreed_rate_egp: Decimal
+    agreed_schedule: str | None = None
     status: str
     completed_at: datetime | None
     cancelled_at: datetime | None
@@ -124,6 +125,7 @@ class BookingAcceptResponse(BaseModel):
     booking: BookingOut
     offer: OfferOut
     access_grant_id: uuid.UUID
+    access_starts_at: datetime
     access_expires_at: datetime
     conversation_id: uuid.UUID
 

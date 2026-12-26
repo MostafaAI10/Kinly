@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Load synthetic seed data directly from the team's `Datasets` Git branch or a local CSV directory.
+"""Load synthetic seed data from the packaged canonical `datasets/` directory (or an explicit git ref).
 
 Usage:
-    python database/seeds/seed_from_datasets.py --git-ref origin/Datasets --limit-caregivers 50 --limit-care-files 30
-    python database/seeds/seed_from_datasets.py --data-dir /path/to/datasets
+    python database/seeds/seed_from_datasets.py --limit-caregivers 60 --limit-care-files 30
+    python database/seeds/seed_from_datasets.py --data-dir /app/datasets
+    python database/seeds/seed_from_datasets.py --git-ref origin/Datasets
 """
 
 from __future__ import annotations
@@ -37,10 +38,11 @@ from app.db.models import (  # noqa: E402
 from app.db.session import dispose_engine, get_session_factory  # noqa: E402
 
 
-def _read_csv_rows(rel_path: str, *, data_dir: Path | None, git_ref: str) -> list[dict[str, str]]:
-    if data_dir is not None:
-        raw = (data_dir / rel_path).read_text(encoding="utf-8")
-    else:
+DEFAULT_DATASETS_DIR = Path(__file__).resolve().parents[2] / "datasets"
+
+
+def _read_csv_rows(rel_path: str, *, data_dir: Path | None, git_ref: str | None) -> list[dict[str, str]]:
+    if git_ref:
         proc = subprocess.run(
             ["git", "show", f"{git_ref}:{rel_path}"],
             check=True,
@@ -49,6 +51,14 @@ def _read_csv_rows(rel_path: str, *, data_dir: Path | None, git_ref: str) -> lis
             encoding="utf-8",
         )
         raw = proc.stdout
+    else:
+        base_dir = data_dir or DEFAULT_DATASETS_DIR
+        target = base_dir / rel_path
+        if not target.exists():
+            raise FileNotFoundError(
+                f"Canonical dataset file not found at {target}. Pass --data-dir or --git-ref."
+            )
+        raw = target.read_text(encoding="utf-8")
     return list(csv.DictReader(io.StringIO(raw)))
 
 
@@ -61,7 +71,7 @@ def _split_semi(val: str | None) -> list[str]:
 async def seed_from_datasets(
     *,
     data_dir: Path | None,
-    git_ref: str,
+    git_ref: str | None,
     limit_caregivers: int,
     limit_care_files: int,
     limit_requests: int,
@@ -278,9 +288,19 @@ async def seed_from_datasets(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Seed PostgreSQL from Kinly Datasets branch CSVs.")
-    parser.add_argument("--data-dir", type=Path, default=None, help="Optional local path to Datasets CSV directory")
-    parser.add_argument("--git-ref", type=str, default="origin/Datasets", help="Git ref containing Datasets CSVs")
+    parser = argparse.ArgumentParser(description="Seed PostgreSQL from packaged canonical datasets/ CSVs.")
+    parser.add_argument(
+        "--data-dir",
+        type=Path,
+        default=DEFAULT_DATASETS_DIR,
+        help="Path to canonical datasets/ directory (default: packaged datasets/)",
+    )
+    parser.add_argument(
+        "--git-ref",
+        type=str,
+        default=None,
+        help="Optional git ref override (e.g., origin/Datasets) when running outside container",
+    )
     parser.add_argument("--limit-caregivers", type=int, default=60)
     parser.add_argument("--limit-care-files", type=int, default=30)
     parser.add_argument("--limit-requests", type=int, default=30)

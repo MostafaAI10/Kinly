@@ -146,7 +146,7 @@ class MLInvocationLog(UUIDPrimaryKeyMixin, Base):
     __table_args__ = (
         CheckConstraint("feature IN ('matching', 'handoff', 'fee')", name="valid_ml_feature"),
         CheckConstraint(
-            "source_mode IN ('external_service', 'external_llm', 'baseline_fallback')",
+            "source_mode IN ('external_service', 'external_rule_fallback', 'external_llm', 'baseline_fallback')",
             name="valid_ml_source_mode",
         ),
         Index("ix_ml_logs_feature_created", "feature", "created_at"),

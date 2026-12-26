@@ -1,42 +1,50 @@
 {
   "service": "fee-recommendation",
   "owner": "Omar Nasr",
-  "endpoint": "POST /api/v1/price",
-  "compatibility_alias": "POST /price",
+  "public_backend_endpoint": "POST /api/v1/price",
+  "public_compatibility_alias": "POST /price",
+  "internal_microservice_endpoint": "POST http://fee:8003/price",
+  "service_directory": "ai-services/fee-recommendation",
+  "artifact": "ai-services/fee-recommendation/artifacts/fee_model_v1.joblib",
   "external_integration_env": "FEE_SERVICE_URL",
   "internal_auth_header": "X-Internal-API-Key",
-  "datasets_branch_files": [
-    "fee_recommendation/fee_requests.csv",
-    "fee_recommendation/area_pricing.csv",
-    "fee_recommendation/caregiver_pricing_history.csv"
+  "canonical_datasets_files": [
+    "datasets/fee_recommendation/fee_requests.csv",
+    "datasets/fee_recommendation/area_pricing.csv",
+    "datasets/fee_recommendation/caregiver_pricing_history.csv"
   ],
-  "request_schema_example": {
+  "backend_to_fee_field_mapping": {
+    "compared_amount_egp": "proposed_rate",
+    "shift_type='flexible'": "Evaluated natively by fee service as midpoint of day and night shifts with an explicit assumption note.",
+    "omitted caregiver_experience_years / certification_count": "Passed as null so fee service applies training defaults and returns explicit assumption notes."
+  },
+  "public_request_example": {
     "care_request_id": "550e8400-e29b-41d4-a716-446655440000",
     "offer_rate_egp": 650,
     "language": "en"
   },
-  "response_schema_example": {
-    "low": 556.16,
-    "median": 632.0,
-    "high": 720.48,
+  "public_response_example": {
+    "low": 584.0,
+    "median": 658.0,
+    "high": 732.0,
     "currency": "EGP",
     "signal": "within",
     "compared_amount_egp": 650.0,
     "area_median_baseline_egp": 420.0,
     "drivers": [
       {
-        "factor": "hours_per_shift",
-        "impact_egp": 304.0,
-        "description": "8h base shift duration"
-      },
-      {
-        "factor": "care_complexity",
-        "impact_egp": 112.0,
-        "description": "Care complexity level: medium"
+        "factor": "shift_duration",
+        "impact_egp": 115.0,
+        "description": "Shift duration (8) raises the fee by about 115 EGP vs. an average request"
       }
     ],
-    "model_version": "fee-baseline-v1.0.0",
-    "source_mode": "baseline_fallback",
+    "notes": [
+      "Caregiver experience not provided: assumed typical value 12.",
+      "Caregiver certifications not provided: assumed typical value 1."
+    ],
+    "model_version": "1.0.0",
+    "source_mode": "external_service",
+    "fallback_reason": null,
     "disclaimer": "Synthetic MVP guidance range in EGP, not a binding price. Final rates are agreed directly between the family and caregiver."
   }
 }

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 import time
 import uuid
 from decimal import Decimal
@@ -29,6 +30,29 @@ _SPECIALIZED_SKILLS = {
     "wound_dressing_basic",
     "vital_sign_recording",
 }
+
+
+_SHAP_SENTENCE_RE = re.compile(
+    r"^(?P<label>.+?)\s+\(.*?\)\s+(?P<dir>raises|lowers)\s+the fee by about\s+(?P<amt>\d+(?:\.\d+)?)\s+EGP",
+    re.IGNORECASE,
+)
+
+
+def _parse_external_driver(entry: object) -> PriceDriver:
+    if isinstance(entry, dict):
+        return PriceDriver(
+            factor=str(entry.get("factor", "shap_driver")),
+            impact_egp=float(entry.get("impact_egp", 0.0)),
+            description=str(entry.get("description", "")),
+        )
+    text = str(entry)
+    m = _SHAP_SENTENCE_RE.search(text)
+    if m:
+        raw_amt = float(m.group("amt"))
+        signed = raw_amt if m.group("dir").lower() == "raises" else -raw_amt
+        factor = re.sub(r"[^a-z0-9]+", "_", m.group("label").strip().lower()).strip("_")
+        return PriceDriver(factor=factor or "shap_driver", impact_egp=signed, description=text)
+    return PriceDriver(factor="shap_driver", impact_egp=0.0, description=text)
 
 
 def compute_fee_signal(amount_egp: float, low: float, high: float) -> str:
@@ -106,30 +130,40 @@ async def estimate_fee_recommendation(
     certification_count = payload.certification_count if payload.certification_count is not None else 1
     area_median = await _lookup_area_baseline(db, area)
 
-    features = {
+    # Explicit field mapping to ai-services/fee-recommendation contract (Step 4):
+    # - compared_amount_egp -> proposed_rate
+    # - pass caregiver_experience_years & certification_count as None when omitted so the
+    #   fee model applies its own training defaults and returns explicit assumption notes
+    external_payload = {
         "care_request_id": str(care_request.id) if care_request else None,
-        "area": area,
-        "governorate": governorate,
-        "area_tier": area_tier,
-        "hours_per_shift": hours,
+        "hours_per_shift": float(hours),
         "shift_type": shift_type,
-        "care_complexity": care_complexity,
         "care_complexity_score": {"low": 1, "medium": 2, "high": 3}[care_complexity],
-        "medication_count": medication_count,
+        "medication_count": min(int(medication_count), 30),
         "specialized_skill_required": int(specialized),
-        "caregiver_experience_years": experience_years,
-        "certification_count": certification_count,
         "urgency": urgency,
-        "compared_amount_egp": compared_amount,
+        "area_tier": area_tier,
+        "caregiver_experience_years": (
+            float(payload.caregiver_experience_years)
+            if payload.caregiver_experience_years is not None
+            else None
+        ),
+        "certification_count": (
+            int(payload.certification_count)
+            if payload.certification_count is not None
+            else None
+        ),
+        "proposed_rate": compared_amount,
     }
 
     # Try external Fee Recommendation microservice (Omar Nasr) if configured
+    fallback_reason: str | None = None
     if settings.fee_service_url:
         try:
             async with httpx.AsyncClient(timeout=settings.fee_service_timeout_seconds) as client:
                 resp = await client.post(
                     f"{settings.fee_service_url.rstrip('/')}/price",
-                    json=features,
+                    json=external_payload,
                     headers={"X-Internal-API-Key": settings.ml_internal_api_key},
                 )
                 resp.raise_for_status()
@@ -140,16 +174,13 @@ async def estimate_fee_recommendation(
                 signal = ext.get("signal") or (
                     compute_fee_signal(compared_amount, low, high) if compared_amount is not None else "within"
                 )
-                drivers = [
-                    PriceDriver(
-                        factor=str(d.get("factor", "feature")),
-                        impact_egp=float(d.get("impact_egp", 0.0)),
-                        description=str(d.get("description", "")),
-                    )
-                    if isinstance(d, dict)
-                    else PriceDriver(factor="driver", impact_egp=0.0, description=str(d))
-                    for d in ext.get("drivers", [])
-                ]
+                drivers = [_parse_external_driver(d) for d in ext.get("drivers", [])]
+                notes = [str(n) for n in ext.get("notes", []) if str(n).strip()]
+                resolved_mode = (
+                    "external_service"
+                    if ext.get("source_mode", "learned_model") == "learned_model"
+                    else "external_rule_fallback"
+                )
                 result = PriceResponse(
                     low=low,
                     median=median,
@@ -159,23 +190,40 @@ async def estimate_fee_recommendation(
                     compared_amount_egp=compared_amount,
                     area_median_baseline_egp=area_median,
                     drivers=drivers,
+                    notes=notes,
                     model_version=str(ext.get("model_version", "external-fee-model")),
-                    source_mode="external_service",
+                    source_mode=resolved_mode,  # type: ignore[arg-type]
+                    fallback_reason=None,
                     disclaimer=FEE_DISCLAIMER[lang],
                 )
                 await _log_fee_invocation(
                     db,
                     enabled=log_invocation,
                     model_version=result.model_version,
-                    source_mode="external_service",
+                    source_mode=resolved_mode,
                     actor_user_id=actor_user_id,
                     entity_id=str(care_request.id) if care_request else None,
                     latency_ms=(time.perf_counter() - t0) * 1000,
                     success=True,
-                    summary={"low": low, "median": median, "high": high, "signal": signal},
+                    summary={
+                        "low": low,
+                        "median": median,
+                        "high": high,
+                        "signal": signal,
+                        "notes_count": len(notes),
+                    },
                 )
                 return result
+        except httpx.HTTPStatusError as exc:
+            detail = exc.response.text[:240]
+            fallback_reason = f"External fee HTTP {exc.response.status_code}: {detail}"
+            logger.warning(
+                "external_fee_service_http_error",
+                status_code=exc.response.status_code,
+                detail=detail,
+            )
         except Exception as exc:
+            fallback_reason = f"External fee unreachable ({type(exc).__name__}): {exc}"
             logger.warning("external_fee_service_fallback", error=str(exc))
 
     # Calibrated baseline matching the Datasets synthetic pricing function (Section 6.3)
@@ -263,6 +311,14 @@ async def estimate_fee_recommendation(
         if abs(impact) > 0
     ][:5]
 
+    baseline_notes: list[str] = []
+    if payload.caregiver_experience_years is None:
+        baseline_notes.append(f"Caregiver experience not provided: baseline assumed {experience_years} years.")
+    if payload.certification_count is None:
+        baseline_notes.append(f"Certifications not provided: baseline assumed {certification_count}.")
+    if fallback_reason:
+        baseline_notes.append("External fee model unavailable; returned calibrated local baseline estimate.")
+
     result = PriceResponse(
         low=low,
         median=median,
@@ -272,8 +328,10 @@ async def estimate_fee_recommendation(
         compared_amount_egp=compared_amount,
         area_median_baseline_egp=area_median,
         drivers=drivers,
+        notes=baseline_notes,
         model_version=FEE_BASELINE_VERSION,
         source_mode="baseline_fallback",
+        fallback_reason=fallback_reason,
         disclaimer=FEE_DISCLAIMER[lang],
     )
 
@@ -285,8 +343,9 @@ async def estimate_fee_recommendation(
         actor_user_id=actor_user_id,
         entity_id=str(care_request.id) if care_request else None,
         latency_ms=(time.perf_counter() - t0) * 1000,
-        success=True,
+        success=fallback_reason is None,
         summary={"low": low, "median": median, "high": high, "signal": signal},
+        error_message=fallback_reason,
     )
     return result
 

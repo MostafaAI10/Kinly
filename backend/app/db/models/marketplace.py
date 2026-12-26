@@ -156,6 +156,7 @@ class Booking(UUIDPrimaryKeyMixin, TimestampMixin, Base):
         ),
         Index("ix_bookings_family_status", "family_id", "status"),
         Index("ix_bookings_caregiver_status", "caregiver_id", "status"),
+        Index("ix_bookings_caregiver_window", "caregiver_id", "status", "start_at", "end_at"),
         Index("ix_bookings_care_file_status", "care_file_id", "status"),
     )
 
@@ -190,6 +191,7 @@ class Booking(UUIDPrimaryKeyMixin, TimestampMixin, Base):
     start_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
     end_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
     agreed_rate_egp: Mapped[Decimal] = mapped_column(Numeric(10, 2), nullable=False)
+    agreed_schedule: Mapped[str | None] = mapped_column(Text, nullable=True)
     status: Mapped[str] = mapped_column(String(24), nullable=False, default="confirmed")
     completed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
     cancelled_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)

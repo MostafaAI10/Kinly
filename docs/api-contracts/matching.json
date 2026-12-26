@@ -1,60 +1,37 @@
 {
   "service": "caregiver-matching",
   "owner": "Mostafa Abdelhamed",
-  "endpoint": "POST /api/v1/match",
-  "compatibility_alias": "POST /match",
+  "public_backend_endpoint": "POST /api/v1/match",
+  "public_compatibility_alias": "POST /match",
+  "internal_microservice_endpoint": "POST http://matching:8001/match",
+  "service_directory": "ai-services/caregiver-matching",
+  "artifact": "ai-services/caregiver-matching/artifacts/matching-ranker-v1.0.0/model.json",
   "external_integration_env": "MATCHING_SERVICE_URL",
   "internal_auth_header": "X-Internal-API-Key",
-  "datasets_branch_files": [
-    "matching/caregivers.csv",
-    "matching/care_requests.csv",
-    "matching/matching_pairs.csv"
+  "canonical_datasets_files": [
+    "datasets/matching/caregivers.csv",
+    "datasets/matching/care_requests.csv",
+    "datasets/matching/matching_pairs.csv"
   ],
-  "request_schema_example": {
+  "source_mode_semantics": {
+    "external_service": "Internal matching service loaded and executed XGBoost ranker (source_mode='learned_model').",
+    "external_rule_fallback": "Internal matching service returned 200 via its own degraded rule fallback (source_mode='rule_fallback').",
+    "baseline_fallback": "Backend executed its local rule baseline because MATCHING_SERVICE_URL was unset or failed."
+  },
+  "public_request_example": {
     "care_request_id": "550e8400-e29b-41d4-a716-446655440000",
     "top_n": 10,
     "language": "en",
     "record_impressions": true
   },
-  "backend_to_ml_service_payload_example": {
+  "public_response_example": {
     "care_request_id": "550e8400-e29b-41d4-a716-446655440000",
-    "top_n": 10,
-    "language": "en",
-    "request": {
-      "area": "Nasr City",
-      "governorate": "Cairo",
-      "required_skills": ["medication_reminders", "mobility_support"],
-      "requested_days": ["Mon", "Wed", "Sat"],
-      "requested_shift_type": "day",
-      "hours_per_shift": 8,
-      "max_distance_km": 15,
-      "budget_egp": 700.0,
-      "patient_language": "Arabic"
-    },
-    "candidates": [
-      {
-        "caregiver_id": "660e8400-e29b-41d4-a716-446655440111",
-        "area": "Nasr City",
-        "governorate": "Cairo",
-        "experience_years": 9,
-        "specialties": ["medication_reminders", "mobility_support"],
-        "available_days": ["Mon", "Tue", "Wed", "Sat"],
-        "available_shift_types": ["day", "flexible"],
-        "languages": ["Arabic", "English"],
-        "hourly_fee_egp": 240.0,
-        "rating": 4.85,
-        "response_rate": 0.92,
-        "past_case_count": 32
-      }
-    ]
-  },
-  "response_schema_example": {
-    "care_request_id": "550e8400-e29b-41d4-a716-446655440000",
-    "model_version": "matching-rule-baseline-v1.0.0",
-    "source_mode": "baseline_fallback",
-    "eligible_count": 1,
-    "total_verified_evaluated": 3,
-    "disclaimer": "AI/ML ranking suggestions are decision support only (trained/evaluated on synthetic MVP data). Families make the final selection.",
+    "model_version": "matching-ranker-v1.0.0",
+    "source_mode": "external_service",
+    "eligible_count": 14,
+    "total_verified_evaluated": 50,
+    "fallback_reason": null,
+    "disclaimer": "Ranking suggestions are decision support only (trained on synthetic data). People make the final choice.",
     "results": [
       {
         "caregiver_id": "660e8400-e29b-41d4-a716-446655440111",
@@ -67,8 +44,8 @@
         "rank": 1,
         "reasons": [
           "Covers 2 of 2 required skills",
-          "Available for 100% of requested days",
-          "Matches day shift schedule"
+          "Available on 3 of 3 requested days",
+          "Speaks the patient's preferred language"
         ]
       }
     ]

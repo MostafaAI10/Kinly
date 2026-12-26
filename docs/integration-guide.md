@@ -1,26 +1,18 @@
-# Kinly Team Integration Guide (Frontend & AI/ML Services)
+# Kinly Integration Guide (Frontend, Backend & AI/ML Microservices)
 
-## 1. Frontend Integration (React / Tailwind / Arabic RTL & English)
+## 1. Public vs. Internal Contract Boundary
 
-- **Base URL (local Docker):** `http://localhost:8000/api/v1`
-- **Interactive OpenAPI / Swagger UI:** `http://localhost:8000/docs`
-- **ReDoc:** `http://localhost:8000/redoc`
-- **Authentication:** Bearer JWT in `Authorization: Bearer <access_token>` header; refresh via `POST /api/v1/auth/refresh` (rotating tokens — always persist the newly returned `refresh_token` immediately; replaying an old token revokes the entire session family).
-- **Bilingual Support:** Send `Accept-Language: ar` or `en`, and pass `"language": "ar" | "en"` on ML endpoints (`/match`, `/price`, `/handoff/{care_file_id}`). All domain error responses include both `error.message` (EN) and `error.message_ar` (AR), and all notifications include `title_en/title_ar` and `body_en/body_ar`.
-- **Mandatory Disclaimers:** Display the `disclaimer` field returned by `/match`, `/price`, and `/handoff/{care_file_id}` verbatim in the UI. Never display raw verification documents to family accounts.
+- **Public Client Surface (`frontend/` -> `backend:8000` via `/api/v1/*`):** The React + Tailwind SPA (Arabic RTL & English LTR) speaks **only** to the FastAPI platform API (`/api/v1/*`, proxied via Nginx `/api/`). The browser never receives `ML_INTERNAL_API_KEY`, S3 root credentials, PostgreSQL credentials, or direct URLs to `matching:8001` / `fee:8003`.
+- **Internal Microservice Surface (`backend:8000` -> `matching:8001` & `fee:8003`):** Both ML containers enforce `X-Internal-API-Key` (`hmac.compare_digest`, `ALLOW_UNAUTHENTICATED=0` in Compose) on all prediction and model-info routes.
 
-## 2. Plugging In External AI/ML Microservices
+## 2. Execution Paths & Honest `source_mode` Reporting
 
-The backend acts as the trusted API gateway and enforces all authentication, role/case authorization, PII redaction, schema validation, audit logging, and telemetry before and after calling any AI/ML service.
+| Feature | Real Learned-Model Path (Default in Compose) | Service Internal Fallback | Backend Local Baseline Fallback |
+|---|---|---|---|
+| **Caregiver Matching** | `backend` -> `http://matching:8001/match` (XGBoost `matching-ranker-v1.0.0`, TreeSHAP) -> `source_mode: "external_service"` | If matching artifact fails SHA-256/load, service returns `source_mode: "rule_fallback"` -> backend surfaces `source_mode: "external_rule_fallback"` | If `MATCHING_SERVICE_URL=""` or HTTP/auth fails -> backend local rule ranker (`source_mode: "baseline_fallback"`, `fallback_reason` set) |
+| **Fee Recommendation** | `backend` -> `http://fee:8003/price` (LightGBM CQR `1.0.0`, TreeExplainer SHAP, `proposed_rate` mapped, `flexible` supported) -> `source_mode: "external_service"` | N/A (artifact validated on container startup) | If `FEE_SERVICE_URL=""` or HTTP/auth fails -> backend calibrated baseline (`source_mode: "baseline_fallback"`, `fallback_reason` & note set) |
+| **Care-History Handoff** | No external handoff microservice branch exists yet (`HANDOFF_SERVICE_URL=""`) | Optional server-side LLM API when `LLM_API_BASE_URL` + `LLM_API_KEY` set (`source_mode: "external_llm"`) | **Active MVP default:** 5-stage PII-redacted grounded extractive synthesizer with strict source-ID validation (`source_mode: "baseline_fallback"`) |
 
-| Workstream | Owner | Env Var | Expected Downstream Route | Fallback Behavior |
-|---|---|---|---|---|
-| Caregiver Matching | Mostafa Abdelhamed | `MATCHING_SERVICE_URL` | `POST /match` | Two-stage hard-filter + weighted rule-based ranker |
-| Care-History Handoff | Nayra Ahmed | `HANDOFF_SERVICE_URL` (or `LLM_API_BASE_URL` + `LLM_API_KEY`) | `POST /handoff/{care_file_id}` | Grounded extractive synthesizer with strict source-ID gate |
-| Fee Recommendation | Omar Nasr | `FEE_SERVICE_URL` | `POST /price` | Calibrated area-tier + complexity baseline |
+## 3. Canonical Datasets (`datasets/`)
 
-Every downstream call carries `X-Internal-API-Key: <ML_INTERNAL_API_KEY>`. See JSON contract schemas in [docs/api-contracts/](api-contracts/).
-
-## 3. Dataset Alignment (`Datasets` Branch)
-
-All controlled vocabularies (`EGYPT_AREAS`, `SKILLS`, `CONDITIONS`, `CERTIFICATIONS`, `SHIFT_TYPES`, `MOBILITY_LEVELS`, `CARE_COMPLEXITY_LEVELS`) are defined in `backend/app/core/vocabularies.py` to match `origin/Datasets/scripts/generate_dataset.py` 1:1. Run `python database/seeds/seed_from_datasets.py` to populate PostgreSQL directly from the `Datasets` Git branch.
+All synthetic CSVs (`v1.0.0`, seed `20261218`) are packaged once under `datasets/` with SHA-256 checksums in `datasets/metadata/checksums.json` and referenced by both model metadata files and `database/seeds/seed_from_datasets.py` (copied into `/app/datasets` inside the backend image so container seeding requires neither `.git` nor `git`).

@@ -442,16 +442,21 @@ async def get_ml_monitoring(admin_user: AdminUser, db: DBSession) -> dict:
         latencies = sorted(r.latency_ms for r in rows)
         total = len(rows)
         val_failures = sum(1 for r in rows if r.validation_failed)
+        external_learned_count = sum(1 for r in rows if r.source_mode == "external_service")
+        external_rule_count = sum(1 for r in rows if r.source_mode == "external_rule_fallback")
         fallback_count = sum(1 for r in rows if r.source_mode == "baseline_fallback")
         error_count = sum(1 for r in rows if not r.success)
         summary[feature] = {
             "total_invocations": total,
+            "external_learned_count": external_learned_count,
+            "external_rule_fallback_count": external_rule_count,
+            "baseline_fallback_count": fallback_count,
             "latency_ms_p50": _percentile(latencies, 50),
             "latency_ms_p95": _percentile(latencies, 95),
             "latency_ms_p99": _percentile(latencies, 99),
             "validation_failure_count": val_failures,
             "validation_failure_rate": round(val_failures / total, 4) if total else 0.0,
-            "fallback_rate": round(fallback_count / total, 4) if total else 0.0,
+            "fallback_rate": round((fallback_count + external_rule_count) / total, 4) if total else 0.0,
             "error_rate": round(error_count / total, 4) if total else 0.0,
         }
 

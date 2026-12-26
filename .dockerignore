@@ -15,3 +15,8 @@
 pgdata
 minio_data
 redis_data
+frontend/node_modules
+frontend/dist
+ai-services
+*.mp4
+*.png

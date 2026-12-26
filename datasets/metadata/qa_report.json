@@ -1,0 +1,59 @@
+{
+  "seed": 20261218,
+  "row_counts": {
+    "handoff/medication_records.csv": 750,
+    "handoff/visit_notes.csv": 2500,
+    "handoff/care_files.csv": 250,
+    "handoff/handoff_evaluations.csv": 250,
+    "fee_recommendation/caregiver_pricing_history.csv": 1000,
+    "fee_recommendation/area_pricing.csv": 100,
+    "fee_recommendation/fee_requests.csv": 5000,
+    "matching/caregivers.csv": 300,
+    "matching/care_requests.csv": 1000,
+    "matching/matching_pairs.csv": 10000
+  },
+  "unique_ids": {
+    "caregivers": true,
+    "requests": true,
+    "care_files": true,
+    "visit_notes": true
+  },
+  "foreign_key_checks": {
+    "matching_pairs_request_ids": true,
+    "matching_pairs_caregiver_ids": true,
+    "visit_notes_care_file_ids": true,
+    "medication_care_file_ids": true,
+    "medication_source_note_ids": true,
+    "handoff_eval_care_file_ids": true
+  },
+  "matching_pairs_per_request": {
+    "10": 1000
+  },
+  "split_counts": {
+    "matching_requests": {
+      "train": 700,
+      "test": 150,
+      "validation": 150
+    },
+    "matching_pairs": {
+      "train": 7000,
+      "test": 1500,
+      "validation": 1500
+    },
+    "handoff_evaluations": {
+      "train": 175,
+      "test": 38,
+      "validation": 37
+    },
+    "fee_requests": {
+      "train": 3500,
+      "validation": 750,
+      "test": 750
+    }
+  },
+  "notes_language_counts": {
+    "ar": 1810,
+    "en": 690
+  },
+  "synthetic_only": true
+}

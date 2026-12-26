@@ -1,15 +1,13 @@
-# Kinly Backend Architecture Overview
+# Kinly Integrated Architecture Overview
 
-For the complete, authoritative backend architecture, database schema, security access matrix, API catalog, Docker orchestration, and live performance benchmark report, see the root [README.md](../README.md).
+For the complete product scope, backend implementation report, database schema, security matrix, API catalog, Docker orchestration, and live verification results, see the unified root [README.md](../README.md).
 
-## Architectural Layers
+## Four-Layer Architecture
 
-1. **Presentation Layer (React / Tailwind, Arabic RTL & English)**: Communicates strictly over HTTPS/REST with the FastAPI gateway. Never touches PostgreSQL, private S3 storage, model artifacts, or external LLM credentials directly.
-2. **Application & Integration Gateway (`backend/app/`)**: Async FastAPI server running under Gunicorn + Uvicorn workers inside a non-root Python 3.12 container. Enforces Argon2id/JWT authentication, rotating refresh tokens with replay detection, Redis rate limiting, Section 4.5 RBAC/case-based/time-limited authorization, immutable audit logging, and bilingual localization.
-3. **Persistence & Infrastructure Layer (`docker-compose.yml`)**:
-   - **PostgreSQL 16** (22 normalized relational tables, GIN array indexes, JSONB telemetry/vitals, transactional row-locking via `SELECT ... FOR UPDATE`).
-   - **Redis 7** (atomic Lua sliding/fixed-window rate limiting + access-token JTI revocation denylist).
-   - **Private S3 Storage (Chainguard MinIO)** (strictly private bucket `kinly-verification-docs` for Egyptian Nursing Syndicate ID & National ID images, accessed solely by admins via 300s SigV4 presigned URLs and auto-purged upon final verification decision).
-4. **AI/ML & LLM Gateway Layer (`backend/app/services/ml_*.py`)**:
-   - Pluggable HTTP gateway to Mostafa's Matching service, Nayra's Handoff service (or server-side LLM API), and Omar's Fee Recommendation service.
-   - Server-side bilingual Arabic/English PII redaction (`pii_redactor.py`), strict source-ID validation against hallucination (`validate_and_ground_handoff_payload`), deterministic cold-start baselines, and `ml_invocation_logs` telemetry.
+1. **Presentation Layer (`frontend/` — React 18, TypeScript, Tailwind CSS, Arabic RTL / English LTR):** Served via Nginx on port `3000`, proxying `/api/` strictly to the FastAPI backend (`backend:8000`). Supports Family, Caregiver, and Platform Administrator workflows.
+2. **Trusted API Gateway & Core Platform (`backend/` — FastAPI, Gunicorn + Uvicorn, Python 3.12):** Enforces Argon2id + JWT + rotating refresh token replay detection, Redis Lua rate limiting, Section 4.5 RBAC/case-based/time-limited care-file authorization, atomic booking & caregiver overlap locking, private S3 verification document handling, and immutable audit logging.
+3. **Learned ML Microservices (`ai-services/` — Internal Network `kinly_net` Only, `X-Internal-API-Key` Protected):**
+   - `ai-services/caregiver-matching` (port `8001`): XGBoost `rank:ndcg` (`matching-ranker-v1.0.0`) with exact TreeSHAP explanations and full `eligible_count` reporting.
+   - `ai-services/fee-recommendation` (port `8003`): LightGBM quantile regression + Conformalized Quantile Regression (`1.0.0`) with SHAP drivers, `flexible` shift support, and assumption notes.
+   - Handoff Summary runs inside `backend/` on the 5-stage PII-redacted grounded extractive pipeline (ready for future `HANDOFF_SERVICE_URL` or server-side `LLM_API_KEY`).
+4. **Persistence & Storage Layer (`docker-compose.yml`):** PostgreSQL 16 (22 normalized tables + 2 Alembic migrations), Redis 7, Chainguard distroless MinIO private bucket, and canonical `datasets/` v1.0.0 packaged once at repo root.

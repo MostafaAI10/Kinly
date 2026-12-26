@@ -179,6 +179,7 @@ async def rank_caregivers_for_request(
     cg_by_id = {cg.id: cg for cg in verified_caregivers}
 
     # Try external Matching microservice (Mostafa Abdelhamed) if configured
+    fallback_reason: str | None = None
     if settings.matching_service_url:
         try:
             ext_payload = {
@@ -210,6 +211,7 @@ async def rank_caregivers_for_request(
                         "rating": float(cg.rating_avg),
                         "response_rate": float(cg.response_rate),
                         "past_case_count": cg.past_case_count,
+                        "verification_status": cg.verification_status,
                     }
                     for cg in verified_caregivers
                 ],
@@ -242,12 +244,21 @@ async def rank_caregivers_for_request(
                         )
                     )
                 model_ver = str(ext.get("model_version", "external-ranker"))
+                # Preserve full eligible_count BEFORE top_n truncation (Step 3 contract fix)
+                full_eligible_count = int(ext.get("eligible_count", len(ext_results)))
+                # Distinguish learned_model vs internal service rule_fallback honestly
+                downstream_mode = ext.get("source_mode")
+                resolved_mode = (
+                    "external_service"
+                    if downstream_mode == "learned_model"
+                    else "external_rule_fallback"
+                )
                 await _record_match_telemetry(
                     db,
                     care_request_id=care_request.id,
                     actor_user_id=actor_user_id,
                     model_version=model_ver,
-                    source_mode="external_service",
+                    source_mode=resolved_mode,
                     results=ext_results,
                     latency_ms=(time.perf_counter() - t0) * 1000,
                     record_impressions=payload.record_impressions,
@@ -255,13 +266,27 @@ async def rank_caregivers_for_request(
                 return MatchResponse(
                     care_request_id=care_request.id,
                     model_version=model_ver,
-                    source_mode="external_service",
-                    eligible_count=len(ext_results),
+                    source_mode=resolved_mode,  # type: ignore[arg-type]
+                    eligible_count=full_eligible_count,
                     total_verified_evaluated=len(verified_caregivers),
-                    disclaimer=MATCHING_DISCLAIMER[lang],
+                    disclaimer=str(ext.get("disclaimer") or MATCHING_DISCLAIMER[lang]),
+                    fallback_reason=(
+                        "External matching service ran internal rule fallback"
+                        if resolved_mode == "external_rule_fallback"
+                        else None
+                    ),
                     results=ext_results,
                 )
+        except httpx.HTTPStatusError as exc:
+            detail = exc.response.text[:240]
+            fallback_reason = f"External matching HTTP {exc.response.status_code}: {detail}"
+            logger.warning(
+                "external_matching_service_http_error",
+                status_code=exc.response.status_code,
+                detail=detail,
+            )
         except Exception as exc:
+            fallback_reason = f"External matching unreachable ({type(exc).__name__}): {exc}"
             logger.warning("external_matching_service_fallback", error=str(exc))
 
     # Built-in two-stage pipeline (Hard filters -> Rule-based scoring -> Explainable reasons)
@@ -313,6 +338,7 @@ async def rank_caregivers_for_request(
         results=results,
         latency_ms=(time.perf_counter() - t0) * 1000,
         record_impressions=payload.record_impressions,
+        error_message=fallback_reason,
     )
 
     return MatchResponse(
@@ -322,6 +348,7 @@ async def rank_caregivers_for_request(
         eligible_count=len(scored_candidates),
         total_verified_evaluated=len(verified_caregivers),
         disclaimer=MATCHING_DISCLAIMER[lang],
+        fallback_reason=fallback_reason,
         results=results,
     )
 
@@ -336,6 +363,7 @@ async def _record_match_telemetry(
     results: list[MatchCandidateResult],
     latency_ms: float,
     record_impressions: bool,
+    error_message: str | None = None,
 ) -> None:
     if record_impressions:
         for cand in results:
@@ -366,8 +394,9 @@ async def _record_match_telemetry(
             actor_user_id=actor_user_id,
             entity_id=str(care_request_id),
             latency_ms=round(latency_ms, 2),
-            success=True,
+            success=error_message is None,
             validation_failed=False,
             score_summary_json=summary,
+            error_message=error_message,
         )
     )
