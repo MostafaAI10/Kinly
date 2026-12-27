@@ -161,11 +161,6 @@ The 3.41 is then converted to 0.703 on a 0 to 1 scale.
 
 Output: *"Covers 2 of 3 required skills"*, *"About 7 km from the patient's area (estimate)"* and *"Available on 1 of 1 requested days"*.
 
-**Note for the discussion:** SHAP explains **how the model reasoned**, not what is correct in real life.
+**Note:** SHAP explains **how the model reasoned**, not what is correct in real life.
 
-## Questions to prepare
-
-- **Why ranking and not classification?** The task is to order candidates for the same request.
-- **Why XGBoost?** It suits tabular data and supports ranking and constraints.
-- **What matters most?** Fee and skills, then days.
 - **What is the biggest limitation?** The data is synthetic.
