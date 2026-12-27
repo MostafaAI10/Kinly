@@ -161,6 +161,20 @@ The 3.41 is then converted to 0.703 on a 0 to 1 scale.
 
 Output: *"Covers 2 of 3 required skills"*, *"About 7 km from the patient's area (estimate)"* and *"Available on 1 of 1 requested days"*.
 
+## What drives the ranking (SHAP)
+| Feature | Mean abs. SHAP |
+|---|---:|
+| `fee_ratio` | 1.280 |
+| `specialty_coverage` | 1.268 |
+| `availability_overlap` | 0.768 |
+| `shift_match` | 0.247 |
+| `experience_years` | 0.218 |
+| `distance_ratio` | 0.184 |
+| `distance_km` | 0.137 |
+| `rating` | 0.132 |
+| `language_fit` | 0.049 |
+| `response_rate` | 0.028 |
+
 **Note:** SHAP explains **how the model reasoned**, not what is correct in real life.
 
 - **What is the biggest limitation?** The data is synthetic.
