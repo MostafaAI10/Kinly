@@ -24,6 +24,18 @@
 
 ### One-Command Full-Stack Quickstart
 
+```powershell
+# Windows (PowerShell) — creates .env if missing, builds & starts all 7 services, waits for readiness:
+.\run.ps1
+```
+
+```bash
+# macOS / Linux (Bash):
+chmod +x run.sh && ./run.sh
+```
+
+Or run Docker Compose manually:
+
 ```bash
 # 1. Copy environment template (never commit .env)
 cp .env.example .env
