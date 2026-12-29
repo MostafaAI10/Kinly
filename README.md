@@ -5,10 +5,16 @@
 > An AI-powered bilingual (Arabic RTL / English) home-care platform connecting families in Egypt with admin-verified nurses and caregivers through shared, permission-controlled care records.
 
 **Project:** NGO - 
-**Institution:** Elsewedy University of Technology  
+**Institution:** SUTECH  
 **Active Branch:** `main` / `integration` (uniting the platform backend, official bilingual React 19 + TanStack Start frontend, canonical `datasets/` v1.1.0, XGBoost Caregiver Matching service, LightGBM CQR Fee Recommendation service, and LLM Care-History Handoff Summary service)
 
-> **Important:** All MVP datasets, seeded accounts, care records, visit notes, and model training tables are **100% synthetic**. Kinly provides decision support only — never medical diagnosis, treatment advice, emergency response, or binding market prices. Final decisions always remain with people.
+> **Important:** All MVP datasets, seeded accounts, care records, visit notes, and model training tables are **100% synthetic**. Kinly provides decision support only - never medical diagnosis, treatment advice, emergency response, or binding market prices. Final decisions always remain with people.
+
+
+
+https://github.com/user-attachments/assets/de4feaf3-b649-466c-af1b-f4ccd08ab31b
+
+
 
 ---
 
