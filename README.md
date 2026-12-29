@@ -1,10 +1,11 @@
-# Kinly — Trusted Home Care, Continuous Care Records
+# Kinly - Trusted Home Care, Continuous Care Records
+
+![image alt](https://github.com/MostafaAI10/Deployment-Architecture-Benchmark/blob/199bb659963111685a0e4faf7aa844c3ceda3eb7/Banner.png)
 
 > An AI-powered bilingual (Arabic RTL / English) home-care platform connecting families in Egypt with admin-verified nurses and caregivers through shared, permission-controlled care records.
 
-**Project:** ML Graduation Project  
+**Project:** NGO
 **Institution:** Elsewedy University of Technology  
-**Date:** December 2026  
 **Active Branch:** `main` / `integration` (uniting the platform backend, official bilingual React 19 + TanStack Start frontend, canonical `datasets/` v1.1.0, XGBoost Caregiver Matching service, LightGBM CQR Fee Recommendation service, and LLM Care-History Handoff Summary service)
 
 > **Important:** All MVP datasets, seeded accounts, care records, visit notes, and model training tables are **100% synthetic**. Kinly provides decision support only — never medical diagnosis, treatment advice, emergency response, or binding market prices. Final decisions always remain with people.
