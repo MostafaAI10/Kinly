@@ -99,13 +99,13 @@ Three AI/ML capabilities support the platform:
 
 ### 2.2 Team & Responsibilities
 
-| Team Member | Student ID | Role | Main Responsibilities & Deliverables |
-|---|---:|---|---|
-| **Mostafa Abdelhamed** | `240101077` | **Team Lead — Caregiver Matching and Ranking** | Lead project coordination and own caregiver matching/ranking: preprocessing & feature pipeline, rule baseline, XGBoost `rank:ndcg` model (`matching-ranker-v1.0.0`), TreeSHAP EN/AR reasons, evaluation (`NDCG@5`, `P@1`), versioned artifacts, FastAPI service (`ai-services/caregiver-matching/`), and integration docs. |
-| **Nayra Ahmed** | `240103182` | **Care-History Handoff Summary** | Own the handoff-summary pipeline: retrieval, direct-identifier redaction, LLM generation, structured-output validation (`not recorded` + source-note-ID verification), completeness/faithfulness evaluation, prompts/schemas, and API service. *(Currently served by the backend's grounded extractive pipeline until a dedicated handoff service branch is delivered.)* |
-| **Omar Nasr** | `240102682` | **Fee Recommendation** | Own fee recommendation: feature engineering, area-median baseline, LightGBM quantile regression with conformal calibration (`fee_model_v1.joblib`), SHAP pricing drivers, MAE & coverage evaluation, versioned artifacts, FastAPI service (`ai-services/fee-recommendation/`), and integration docs. |
-| **Momen Ayman** | `240100371` | **Platform Development — Front End, Back End, Database & Docker** | Work with Steven on the complete platform foundation: bilingual React/Tailwind frontend, FastAPI backend, PostgreSQL schema/migrations, Redis/MinIO security, Docker Compose orchestration, AI/ML integration, tests & benchmarks. |
-| **Steven Wael** | `240102586` | **Platform Development — Front End, Back End, Database & Docker** | Work with Momen on the complete platform foundation: bilingual React/Tailwind frontend, system/business logic, database design and integration, Docker configuration, and end-to-end testing & documentation. |
+| Team Member | Role | Main Responsibilities & Deliverables |
+|---|---|---|
+| **Mostafa Abdelhamed** | **Team Lead - Caregiver Matching and Ranking** | Lead project coordination and own caregiver matching/ranking: preprocessing & feature pipeline, rule baseline, XGBoost `rank:ndcg` model (`matching-ranker-v1.0.0`), TreeSHAP EN/AR reasons, evaluation (`NDCG@5`, `P@1`), versioned artifacts, FastAPI service (`ai-services/caregiver-matching/`), and integration docs. |
+| **Nayra Ahmed** | **Care-History Handoff Summary** | Own the handoff-summary pipeline: retrieval, direct-identifier redaction, LLM generation, structured-output validation (`not recorded` + source-note-ID verification), completeness/faithfulness evaluation, prompts/schemas, and API service. *(Currently served by the backend's grounded extractive pipeline until a dedicated handoff service branch is delivered.)* |
+| **Omar Nasr** | **Fee Recommendation** | Own fee recommendation: feature engineering, area-median baseline, LightGBM quantile regression with conformal calibration (`fee_model_v1.joblib`), SHAP pricing drivers, MAE & coverage evaluation, versioned artifacts, FastAPI service (`ai-services/fee-recommendation/`), and integration docs. |
+| **Momen Ayman** | **Platform Development - Front End, Back End, Database & Docker** | Work with Steven on the complete platform foundation: bilingual React/Tailwind frontend, FastAPI backend, PostgreSQL schema/migrations, Redis/MinIO security, Docker Compose orchestration, AI/ML integration, tests & benchmarks. |
+| **Steven Wael** | **Platform Development - Front End, Back End, Database & Docker** | Work with Momen on the complete platform foundation: bilingual React/Tailwind frontend, system/business logic, database design and integration, Docker configuration, and end-to-end testing & documentation. |
 
 ### 2.3 Product Scope Boundaries
 
